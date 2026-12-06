@@ -292,7 +292,7 @@ export default function RenewableEnergyAgencyPage() {
           </div>
 
           {/* Sidebar */}
-          <div className="lg:col-span-4 space-y-8">
+          <div className="lg:col-span-4 space-y-8 lg:sticky lg:top-28 lg:self-start">
             <div className="bg-gradient-to-r from-black/80 to-[#3c3c3c] text-white p-6 rounded-2xl shadow-md border border-slate-200 mt-0 lg:mt-6">
               <Zap className="text-[#F7D774] w-10 h-10 mb-4 animate-pulse" />
               <h3 className="text-white text-xl font-bold mb-2">Need Staff Now?</h3>

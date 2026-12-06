@@ -74,7 +74,8 @@ export default function ITTechSectorPageClient() {
               </span>
 
               <h1 className="text-black text-[38px] md:text-[54px] font-extrabold leading-[1.15] tracking-[-0.02em] mb-4">
-                IT & Technology Professionals | IT Recruitment Agency
+                IT Recruitment Agency UK
+                <span className="block mt-3 text-[22px] md:text-[28px] font-bold text-[#8a6417] tracking-normal">IT & Technology Professionals</span>
               </h1>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
@@ -354,7 +355,7 @@ export default function ITTechSectorPageClient() {
           </div>
 
           {/* Sidebar */}
-          <div className="lg:col-span-4 space-y-8">
+          <div className="lg:col-span-4 space-y-8 lg:sticky lg:top-28 lg:self-start">
             <div className="bg-gradient-to-r from-black/80 to-[#3c3c3c] text-white p-6 rounded-2xl shadow-md border border-slate-200 mt-0 lg:mt-6">
               <Cpu className="text-[#F7D774] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Tech Staff?</h3>
