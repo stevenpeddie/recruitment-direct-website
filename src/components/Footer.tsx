@@ -833,7 +833,7 @@ export default function Footer() {
             {/* Constructionline Gold */}
             <div className="rd-card standard-card">
               <div className="rd-card-logo">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/compliance/constructionline-gold.png"
                   alt="Constructionline Gold"
                   width="180"
@@ -860,7 +860,7 @@ export default function Footer() {
             {/* Cyber Essentials */}
             <div className="rd-card standard-card">
               <div className="rd-card-logo">
-                <img
+                <img loading="lazy" decoding="async"
                   src="/assets/compliance/cyber-essentials.png"
                   alt="Cyber Essentials"
                   width="180"
@@ -887,7 +887,7 @@ export default function Footer() {
             {/* ISO 9001:2015 */}
             <div className="rd-card standard-card">
               <div className="rd-card-logo">
-                <img src="/assets/compliance/cqs-iso9001.png" alt="ISO 9001:2015" width="180" height="92" />
+                <img loading="lazy" decoding="async" src="/assets/compliance/cqs-iso9001.png" alt="ISO 9001:2015" width="180" height="92" />
               </div>
               <h3>ISO <br className="rd-desktop-br" />9001:2015</h3>
               <p className="rd-sub">Quality Management</p>
@@ -909,7 +909,7 @@ export default function Footer() {
             {/* REC Membership */}
             <div className="rd-card standard-card">
               <div className="rd-card-logo">
-                <img src="/rec_logo_new.png" alt="REC Membership" width="180" height="92" />
+                <img loading="lazy" decoding="async" src="/assets/compliance/rec-member.png" alt="REC Corporate Member logo" width="180" height="60" />
               </div>
               <h3>REC <br className="rd-desktop-br" />Membership</h3>
               <p className="rd-sub">Corporate Member</p>
@@ -983,8 +983,8 @@ export default function Footer() {
                       </div>
                     </button>
                     <div className={`footer-col-links ${openMobileSections.aiPlatform ? "open" : ""}`}>
-                      <a href="/hire-now">HIRE NOW</a>
-                      <a href="/screening-call-statement">Automated Screening Call</a>
+                      <a href="/hire-now">Hire Now</a>
+                      <a href="/screening-call-statement">Screening Call Statement</a>
                       <a href="/integrations">Integrations</a>
                       <a href="/security">Security</a>
                       <a href="/accreditations">Accreditations</a>
@@ -1101,7 +1101,6 @@ export default function Footer() {
 
                       <div>
                         <h3>Ask Steve</h3>
-                        <p className="rd-live"><span></span> Live Now</p>
                         <p className="rd-ai-text text-white">Instant answers.</p>
                       </div>
                     </div>
@@ -1145,7 +1144,7 @@ export default function Footer() {
                   <div className="text-xs sm:text-sm text-[#CFCFCB] leading-relaxed">
                     Registered Office: Herkimer House, Mill Road Industrial Estate, Linlithgow, EH49 7SF
                   </div>
-                  <div className="mt-2 max-w-3xl text-xs text-white/40 font-normal italic leading-relaxed">
+                  <div className="mt-2 max-w-3xl text-xs text-white/70 font-normal italic leading-relaxed">
                     Recruitment Direct UK Ltd acts as an employment agency for permanent vacancies and an employment business for temporary and contract roles.
                   </div>
                 </div>
@@ -1160,7 +1159,7 @@ export default function Footer() {
       <Dialog open={isVideoOpen} onOpenChange={setIsVideoOpen}>
         <DialogContent className="max-w-4xl p-0 overflow-hidden bg-black border-gray-800">
           <DialogHeader className="sr-only">
-            <DialogTitle>Automated Screening Call Demo</DialogTitle>
+            <DialogTitle>Screening Call Demo</DialogTitle>
           </DialogHeader>
           <div className="aspect-video w-full">
             {isVideoOpen && (

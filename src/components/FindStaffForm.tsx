@@ -433,7 +433,7 @@ export default function FindStaffForm({
               {/* <p className="text-[11px] text-slate-400 mt-1">Picking a role here sets the sector automatically.</p> */}
             </div>
 
-            <div className="flex items-center gap-3 text-xs font-mono font-bold text-slate-400 uppercase py-1">
+            <div className="flex items-center gap-3 text-xs font-mono font-bold text-slate-600 uppercase py-1">
               <span className="flex-grow h-px bg-slate-200" />
               or browse by sector
               <span className="flex-grow h-px bg-slate-200" />
@@ -722,7 +722,7 @@ export default function FindStaffForm({
                   className="w-full min-h-[38px] px-3 py-1.5 flex flex-wrap items-center justify-between text-left bg-white border border-slate-300 rounded-lg focus:border-slate-800 outline-none cursor-pointer gap-1.5 transition-all shadow-sm hover:border-slate-400"
                 >
                   {selectedDays.length === 0 ? (
-                    <span className="text-slate-400 text-sm">Select Working Days</span>
+                    <span className="text-slate-600 text-sm">Select Working Days</span>
                   ) : (
                     <div className="flex flex-wrap gap-1">
                       {selectedDays.map((day) => (
@@ -888,7 +888,7 @@ export default function FindStaffForm({
               </div>
               <div>
                 <label className="block text-xs font-bold text-slate-700 mb-1">
-                  Website <span className="text-slate-400 font-normal">(optional)</span>
+                  Website <span className="text-slate-600 font-normal">(optional)</span>
                 </label>
                 <input
                   type="text"
@@ -948,7 +948,7 @@ export default function FindStaffForm({
                 </span>
               </button>
             </div>
-            <p className="text-center text-[11px] text-slate-400">
+            <p className="text-center text-[11px] text-slate-600">
               Fill in all fields with valid information (including first & last name, email, and phone) to enable sending.
             </p>
           </div>

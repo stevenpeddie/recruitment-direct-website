@@ -347,7 +347,7 @@ export default function AccreditationsPage() {
                   <div className="flex items-center gap-4 mb-6">
                     <div className="w-14 h-14 rounded-xl bg-gray-50 flex items-center justify-center p-2 flex-shrink-0">
                       <img
-                        src="/rec_logo_new.png"
+                        src="/assets/compliance/rec-member.png"
                         alt="REC Membership"
                         className="max-h-full max-w-full object-contain text-black"
                       />

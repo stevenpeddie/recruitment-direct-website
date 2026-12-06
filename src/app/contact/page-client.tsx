@@ -35,7 +35,7 @@ export default function ContactPage() {
             <h1 className="text-[32px] md:text-[52px] font-bold text-white mb-[10px]">
               Speak to Our Team
             </h1>
-            <p className="text-lg text-gray-400">
+            <p className="text-lg text-gray-300">
               Call us or send a quick enquiry — we’ll respond fast
             </p>
           </motion.div>
