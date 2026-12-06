@@ -5,11 +5,11 @@ import { useEffect, useRef } from "react";
 // Animated figures band for the homepage. Numbers count up the first time the
 // band scrolls into view (requestAnimationFrame, no library). Visitors who
 // prefer reduced motion see the final figures straight away.
-const STATS = [
+const STATS: { value: number; suffix: string; label: string; fixed?: boolean }[] = [
   { value: 20, suffix: "+", label: "Years Supplying UK Employers" },
   { value: 350, suffix: "+", label: "Towns and Cities Covered" },
   { value: 10, suffix: "", label: "Specialist Sectors" },
-  { value: 24, suffix: "/7", label: "Online Staff Ordering" },
+  { value: 24, suffix: "/7", label: "Online Staff Ordering", fixed: true },
 ];
 
 const BADGES = [
@@ -70,7 +70,7 @@ export default function StatsBand() {
         {STATS.map((s) => (
           <div key={s.label} className="rd-stat">
             <div className="rd-stat-value">
-              <span data-count={s.value}>{s.value}</span>
+              {s.fixed ? <span>{s.value}</span> : <span data-count={s.value}>{s.value}</span>}
               <span className="rd-stat-suffix">{s.suffix}</span>
             </div>
             <div className="rd-stat-label">{s.label}</div>
