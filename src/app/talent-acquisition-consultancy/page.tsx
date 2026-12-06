@@ -352,8 +352,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details open className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>What is talent acquisition consultancy?</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   Talent acquisition consultancy is hands on recruitment support such as sourcing, screening, shortlisting and hiring process advice, provided by an external specialist on a paid for time basis rather than a percentage placement fee or a full outsourced HR contract.
@@ -363,8 +363,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>How is Recruitment Direct UK&apos;s talent acquisition consultancy billed?</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   It&apos;s billed hourly, half day or full day depending on the scope of the work, with exact terms confirmed at quote stage.
@@ -374,8 +374,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>Does this include full HR outsourcing?</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   No. It covers talent acquisition only, including sourcing, screening and hiring support. It does not include employee relations, payroll, disciplinary or grievance handling, or HR policy management.
@@ -385,8 +385,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>Is Recruitment Direct UK accredited?</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   Yes. Recruitment Direct UK holds REC Corporate Membership, ISO 9001:2015 certification, Constructionline Gold and Cyber Essentials accreditation.
@@ -396,8 +396,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>Is this service available UK wide?</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   Yes. Recruitment Direct UK&apos;s talent acquisition consultancy is available to organisations across the UK and is not limited to any one region.
@@ -407,8 +407,8 @@ export default function TalentAcquisitionConsultancyPage() {
               <details className="py-4 group">
                 <summary className="cursor-pointer font-heading font-bold text-[16.5px] text-[#121212] list-none flex justify-between items-center select-none">
                   <span>Who is talent acquisition consultancy for?</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none group-open:hidden">+</span>
-                  <span className="text-[#0A7CFF] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none group-open:hidden">+</span>
+                  <span className="text-[#c9ced6] text-2xl font-light leading-none hidden group-open:inline">&minus;</span>
                 </summary>
                 <p className="mt-3 max-w-[720px] text-[#444444] leading-relaxed">
                   Organisations that need experienced recruitment support for a defined period or project, such as a hiring surge, a restructure or a benchmarking exercise, without committing to a full RPO or HR outsourcing contract.

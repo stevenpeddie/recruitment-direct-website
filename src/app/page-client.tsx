@@ -250,7 +250,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
               <div className="rd-hero-inner">
                 <div className="rd-hero-text-col flex flex-col text-center items-center lg:text-left lg:items-start">
                   <h1 className="standard-h1 text-center lg:text-left w-full !text-[#121212]">
-                    UK Staffing You Can <span className="rd-gold-text">Rely On</span>
+                    UK Staffing You Can Rely On
                   </h1>
                   <p className="standard-body-p text-center lg:text-left !text-[#686868] mt-2">
                     Established in 2006, Recruitment Direct UK supplies temporary, contract and permanent staff to employers across the UK. From skilled trades and site managers to engineering and facilities teams, our consultants check every applicant’s experience and qualifications before putting them forward.

@@ -351,7 +351,7 @@ export default function Navbar() {
                                       : ""
                                   }`}
                                 >
-                                  <div className={`dropdown-icon ${subItem.isNew ? "!bg-gradient-to-br !from-[#0B2A4A] !to-[#2b2110] !border-[#0A7CFF] !text-[#0A7CFF]" : ""}`}>
+                                  <div className={`dropdown-icon ${subItem.isNew ? "!bg-gradient-to-br !from-[#0B2A4A] !to-[#2b2110] !border-[#0A7CFF] !text-[#c9ced6]" : ""}`}>
                                     {subItem.isImage ? (
                                       <Image src={subItem.icon} alt={subItem.title} className="object-contain" unoptimized />
                                     ) : (
@@ -500,7 +500,7 @@ export default function Navbar() {
                                       subItem.isNew ? "bg-[rgba(10, 124, 255,0.10)] border border-[rgba(10, 124, 255,0.55)]" : ""
                                     }`}
                                   >
-                                    <div className={`dropdown-icon ${subItem.isNew ? "!bg-gradient-to-br !from-[#0B2A4A] !to-[#2b2110] !border-[#0A7CFF] !text-[#0A7CFF]" : ""}`}>
+                                    <div className={`dropdown-icon ${subItem.isNew ? "!bg-gradient-to-br !from-[#0B2A4A] !to-[#2b2110] !border-[#0A7CFF] !text-[#c9ced6]" : ""}`}>
                                       {subItem.isImage ? (
                                         <Image src={subItem.icon} alt={subItem.title} className="object-contain" unoptimized />
                                       ) : (

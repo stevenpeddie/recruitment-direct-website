@@ -70,7 +70,7 @@ export default function LocationsPage() {
                   <Link href="/" className="hover:text-white transition-colors">Home</Link>
                 </li>
                 <span className="separator text-white/40">/</span>
-                <li className="current text-[#0A7CFF] font-semibold">Locations</li>
+                <li className="current text-[#c9ced6] font-semibold">Locations</li>
               </ol>
             </nav>
 
@@ -92,7 +92,7 @@ export default function LocationsPage() {
 
               {/* Countries Grid */}
               <div className="mb-8 sm:mb-12">
-                <h3 className="text-lg sm:text-xl font-bold text-[#0A7CFF] mb-4">Countries Covered</h3>
+                <h3 className="text-lg sm:text-xl font-bold text-white mb-4">Countries Covered</h3>
                 <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
                   {VALID_COUNTRIES.map((country) => (
                     <Link
@@ -110,7 +110,7 @@ export default function LocationsPage() {
               {/* Hubs Grid */}
               {hubs.length > 0 && (
                 <div className="mb-12">
-                  <h3 className="text-lg sm:text-xl font-bold text-[#0A7CFF] mb-4">Major Local Hubs</h3>
+                  <h3 className="text-lg sm:text-xl font-bold text-white mb-4">Major Local Hubs</h3>
                   <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2 sm:gap-3">
                     {hubs.map((hub) => (
                       <Link
@@ -127,7 +127,7 @@ export default function LocationsPage() {
 
               {/* Comprehensive Directory of All 300+ Towns */}
               <div className="border-t border-white/10 mt-12 pt-8 sm:pt-12">
-                <h3 className="text-lg sm:text-xl font-bold text-[#0A7CFF] mb-4">Browse All 300+ Locations</h3>
+                <h3 className="text-lg sm:text-xl font-bold text-white mb-4">Browse All 300+ Locations</h3>
                 <p className="text-sm sm:text-base text-white/80 leading-relaxed mb-8">
                   We supply temporary, contract, and permanent staff across all regions. Explore our complete directory of local hubs and surrounding towns below:
                 </p>

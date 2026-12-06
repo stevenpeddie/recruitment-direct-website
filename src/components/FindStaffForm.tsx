@@ -376,7 +376,7 @@ export default function FindStaffForm({
 
           {/* STEP 1 */}
           <div className="space-y-3">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#0A7CFF] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">1</span>
               Search a role
             </div>
@@ -548,7 +548,7 @@ export default function FindStaffForm({
 
           {/* STEP 2 */}
           <div className="space-y-3" ref={locRef}>
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#0A7CFF] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">2</span>
               Where
             </div>
@@ -604,7 +604,7 @@ export default function FindStaffForm({
 
           {/* STEP 3 */}
           <div className="space-y-3">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#0A7CFF] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">3</span>
               How many
             </div>
@@ -631,7 +631,7 @@ export default function FindStaffForm({
 
           {/* STEP 4 */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#0A7CFF] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">4</span>
               Job Requirements
             </div>
@@ -835,7 +835,7 @@ export default function FindStaffForm({
 
           {/* STEP 5 */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#0A7CFF] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">5</span>
               Your details
             </div>
@@ -905,7 +905,7 @@ export default function FindStaffForm({
 
           {/* STEP 6 */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#0A7CFF] tracking-wider uppercase">
+            <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#c9ced6] tracking-wider uppercase">
               <span className="w-5 h-5 flex items-center justify-center rounded-full bg-slate-100 border border-slate-200 text-slate-700">6</span>
               Send it
             </div>

@@ -555,7 +555,7 @@ export default function IntegrationsPage() {
             >
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#3EB489]/20 border border-[#0A7CFF]/30 mb-6">
                 <Zap className="w-4 h-4 text-[#0B63CE]" />
-                <span className="text-sm font-bold uppercase tracking-wider text-[#0B63CE]">Human Checks</span>
+                <span className="text-sm font-bold uppercase tracking-wider text-[#555555]">Human Checks</span>
               </div>
               
               <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 font-heading">

@@ -5962,3 +5962,27 @@ html body .btn-ai-cta:active, html body .btn-saas:active {
   html body .rd-btn-gold, html body .btn-gold, html body .rd-btn-outline,
   html body .btn-ai-cta, html body .btn-saas { transition: none !important; }
 }
+
+/* =====================================================================
+   PLAIN, PROFESSIONAL TEXT: writing stays solid black, white or grey.
+   Brand colours are kept for buttons, pictures, lines and motion only.
+   ===================================================================== */
+.rd-stat-value {
+  background: none !important;
+  -webkit-text-fill-color: #ffffff !important;
+  color: #ffffff !important;
+}
+.rd-stat-suffix { -webkit-text-fill-color: #ffffff !important; color: #ffffff !important; }
+.rd-team-page .benefit-card h3,
+.rd-testimonials-section .rd-testimonial-card h3 { color: #121212 !important; }
+.rd-team-page .team-card span { color: #555555 !important; }
+.rd-team-page .contact-strip span { color: #b9c2cf !important; }
+.rd-testimonials-section .rd-quote-mark { color: #c9ced6 !important; }
+.location-page .eyebrow, .sector-page .eyebrow {
+  color: #d6d6d6 !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+.role-group h3, .type-grid h3, .links-col h3 { color: inherit !important; }
+.rd-contact-link strong { color: #121212 !important; }
+.nationwide-heading { color: #b9c2cf !important; }

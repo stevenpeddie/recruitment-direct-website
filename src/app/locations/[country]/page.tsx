@@ -279,7 +279,7 @@ export default async function CountryLocationsPage({
                   <Link href="/locations" className="hover:text-white transition-colors">Locations</Link>
                 </li>
                 <span className="separator text-white/40">/</span>
-                <li className="current text-[#0A7CFF] font-semibold capitalize">{countryName}</li>
+                <li className="current text-[#c9ced6] font-semibold capitalize">{countryName}</li>
               </ol>
             </nav>
 
@@ -293,7 +293,7 @@ export default async function CountryLocationsPage({
 
             {hubs.length > 0 && (
               <div className="mb-8 sm:mb-12">
-                <h2 className="text-xl sm:text-2xl font-bold text-[#0A7CFF] mb-4 sm:mb-6">Major Recruitment Hubs</h2>
+                <h2 className="text-xl sm:text-2xl font-bold text-white mb-4 sm:mb-6">Major Recruitment Hubs</h2>
                 <div className={`grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 ${hubs.length % 3 === 0 ? "lg:grid-cols-3" : hubs.length % 4 === 0 ? "lg:grid-cols-4" : "lg:grid-cols-2"}`}>
                   {hubs.map((hub) => (
                     <Link

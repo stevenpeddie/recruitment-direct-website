@@ -13,7 +13,7 @@ import { titleCase } from "@/lib/titleCase";
 // Helper component for standard checklist items
 const CheckListItem = ({ children }: { children: React.ReactNode }) => (
   <li className="text-slate-600 text-[16.5px] mb-2.5 relative pl-7 leading-[1.6] list-none">
-    <span className="absolute left-0 text-[#0A7CFF] font-black text-lg">✓</span>
+    <span className="absolute left-0 text-[#c9ced6] font-black text-lg">✓</span>
     {children}
   </li>
 );
@@ -69,13 +69,13 @@ export default function LogisticsSectorPageClient() {
           <div className="lg:col-span-8">
             {/* Hero Section */}
             <section className="mb-6">
-              <span className="inline-block mb-3 px-3 py-1 bg-[#E8F7F0] text-[#0A7CFF] border border-[#3EB489]/40/50 rounded-full text-xs font-semibold uppercase tracking-wider">
+              <span className="inline-block mb-3 px-3 py-1 bg-[#E8F7F0] text-[#c9ced6] border border-[#3EB489]/40/50 rounded-full text-xs font-semibold uppercase tracking-wider">
                 Construction Driver Recruitment
               </span>
 
               <h1 className="text-black text-[38px] md:text-[54px] font-extrabold leading-[1.15] tracking-[-0.02em] mb-4">
                 Logistics & HGV Recruitment Agency
-                <span className="block mt-3 text-[22px] md:text-[28px] font-bold text-[#0B63CE] tracking-normal">Construction Drivers</span>
+                <span className="block mt-3 text-[22px] md:text-[28px] font-bold text-[#555555] tracking-normal">Construction Drivers</span>
               </h1>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">

@@ -12,7 +12,7 @@ import { titleCase } from "@/lib/titleCase";
 // Helper component for clean list formatting
 const CheckListItem = ({ children }: { children: React.ReactNode }) => (
   <li className="text-slate-600 text-[16.5px] mb-2.5 relative pl-7 leading-[1.6] list-none">
-    <span className="absolute left-0 text-[#0A7CFF] font-black text-lg">✓</span>
+    <span className="absolute left-0 text-[#c9ced6] font-black text-lg">✓</span>
     {children}
   </li>
 );
@@ -64,7 +64,7 @@ export default function RenewableEnergyAgencyPage() {
           <div className="lg:col-span-8">
             {/* Main Header / Intro */}
             <section className="mb-6">
-              <span className="inline-block mb-3 px-3 py-1 bg-[#E8F7F0] text-[#0A7CFF] border border-[#3EB489]/40/50 rounded-full text-xs font-semibold uppercase tracking-wider">
+              <span className="inline-block mb-3 px-3 py-1 bg-[#E8F7F0] text-[#c9ced6] border border-[#3EB489]/40/50 rounded-full text-xs font-semibold uppercase tracking-wider">
                 Trusted Renewable Energy Recruitment Since 2006
               </span>
 

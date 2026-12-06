@@ -4,6 +4,7 @@ import "./globals.css";
 import { Providers } from "@/components/providers";
 import ButtonEffects from "@/components/ButtonEffects";
 import ScrollReveal from "@/components/ScrollReveal";
+import ClickSound from "@/components/ClickSound";
 import CookieBanner from "@/components/CookieBanner";
 import SiteBreadcrumbSchema from "@/components/SiteBreadcrumbSchema";
 
@@ -72,6 +73,7 @@ export default function RootLayout({
           {children}
           <ButtonEffects />
           <ScrollReveal />
+          <ClickSound />
           <CookieBanner />
         </Providers>
       </body>

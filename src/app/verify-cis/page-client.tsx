@@ -100,7 +100,7 @@ Additional Notes: ${formData.additionalNotes}
                 
                 {/* Section 1 */}
                 <div className="space-y-4">
-                  <h3 className="text-[#0A7CFF] font-bold text-sm uppercase tracking-wider">1. Subcontractor Information</h3>
+                  <h3 className="text-white font-bold text-sm uppercase tracking-wider">1. Subcontractor Information</h3>
                   
                   <div>
                     <label htmlFor="subcontractorName" className="block text-xs font-semibold text-white/70 mb-2">Registered Name *</label>
@@ -124,7 +124,7 @@ Additional Notes: ${formData.additionalNotes}
 
                 {/* Section 2 */}
                 <div className="space-y-4 pt-4 border-t border-white/5">
-                  <h3 className="text-[#0A7CFF] font-bold text-sm uppercase tracking-wider">2. Tax & Registration Details</h3>
+                  <h3 className="text-white font-bold text-sm uppercase tracking-wider">2. Tax & Registration Details</h3>
                   
                   <div>
                     <label htmlFor="utrNumber" className="block text-xs font-semibold text-white/70 mb-2">Unique Taxpayer Reference (UTR) *</label>
@@ -145,7 +145,7 @@ Additional Notes: ${formData.additionalNotes}
 
                 {/* Section 3 */}
                 <div className="space-y-4 pt-4 border-t border-white/5">
-                  <h3 className="text-[#0A7CFF] font-bold text-sm uppercase tracking-wider">3. Contact Details</h3>
+                  <h3 className="text-white font-bold text-sm uppercase tracking-wider">3. Contact Details</h3>
                   
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div>
@@ -186,7 +186,7 @@ Additional Notes: ${formData.additionalNotes}
             {/* Right Column: Information Text (Pushes word count well past 200 words!) */}
             <div className="md:col-span-2 space-y-6">
               <div className="bg-white/5 border border-white/10 rounded-2xl p-6 text-white">
-                <h3 className="text-lg font-bold text-[#0A7CFF] mb-4">What Is CIS Verification?</h3>
+                <h3 className="text-lg font-bold text-white mb-4">What Is CIS Verification?</h3>
                 <p className="text-sm text-white/80 leading-relaxed mb-4">
                   The Construction Industry Scheme (CIS) sets out rules for payments made by contractors to subcontractors for construction work.
                 </p>
@@ -196,25 +196,25 @@ Additional Notes: ${formData.additionalNotes}
               </div>
 
               <div className="bg-white/5 border border-white/10 rounded-2xl p-6 text-white">
-                <h3 className="text-lg font-bold text-[#0A7CFF] mb-4">Deduction Rates</h3>
+                <h3 className="text-lg font-bold text-white mb-4">Deduction Rates</h3>
                 <ul className="text-sm text-white/80 leading-relaxed space-y-3">
                   <li className="flex items-start gap-2">
-                    <span className="text-[#0A7CFF] font-bold">•</span>
+                    <span className="text-[#c9ced6] font-bold">•</span>
                     <span><strong>Gross Payment (0%):</strong> No deductions are made if you qualify for gross payment status during verification.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-[#0A7CFF] font-bold">•</span>
+                    <span className="text-[#c9ced6] font-bold">•</span>
                     <span><strong>Standard Rate (20%):</strong> Deductions are made at 20% if you are registered for CIS but do not qualify for gross payment.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-[#0A7CFF] font-bold">•</span>
+                    <span className="text-[#c9ced6] font-bold">•</span>
                     <span><strong>Higher Rate (30%):</strong> Deductions are made at 30% if you are not registered for CIS or HMRC cannot verify your details.</span>
                   </li>
                 </ul>
               </div>
 
               <div className="bg-white/5 border border-white/10 rounded-2xl p-6 text-white">
-                <h3 className="text-lg font-bold text-[#0A7CFF] mb-4">Why Complete This Form?</h3>
+                <h3 className="text-lg font-bold text-white mb-4">Why Complete This Form?</h3>
                 <p className="text-sm text-white/80 leading-relaxed">
                   Completing this secure form allows our compliance team to instantly verify your details with HMRC. This ensures we apply the correct tax rate immediately, avoiding payment delays and higher rate deductions.
                 </p>
