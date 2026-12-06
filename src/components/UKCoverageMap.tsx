@@ -741,7 +741,7 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
           }
 
           .rd-city-node__outer {
-            fill: rgba(212, 175, 55, 0.35);
+            fill: rgba(10, 124, 255, 0.35);
             filter: blur(6px); /* 12px blur diameter */
           }
 
@@ -803,14 +803,14 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
             width: 180px;
             height: 1px;
             margin: 0 auto;
-            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+            background: linear-gradient(90deg, transparent, #0A7CFF, transparent);
           }
 
           .nationwide-heading {
             display: block;
             font-size: 11px;
             font-weight: 600;
-            color: #D4AF37;
+            color: #0A7CFF;
             letter-spacing: 0.40em;
             text-transform: uppercase;
             margin: 18px 0 10px;
@@ -1056,9 +1056,9 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
       <svg className="absolute hidden" width="0" height="0">
         <defs>
           <linearGradient id="metallic-gold-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stopColor="#FFF2BF" stopOpacity="1" />
-            <stop offset="50%" stopColor="#D4AF37" stopOpacity="1" />
-            <stop offset="100%" stopColor="#8E6A16" stopOpacity="1" />
+            <stop offset="0%" stopColor="#E8F7F0" stopOpacity="1" />
+            <stop offset="50%" stopColor="#0A7CFF" stopOpacity="1" />
+            <stop offset="100%" stopColor="#0B63CE" stopOpacity="1" />
           </linearGradient>
         </defs>
       </svg>
@@ -1146,7 +1146,7 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
                 0345 067 8022
               </a>
               {/* <div className="mt-4 mb-4">
-                <Link href="/locations/scotland/falkirk" className="text-[#D4AF37] hover:underline font-bold text-sm tracking-wider uppercase">
+                <Link href="/locations/scotland/falkirk" className="text-[#0A7CFF] hover:underline font-bold text-sm tracking-wider uppercase">
                   Recruitment Agency Falkirk
                 </Link>
               </div> */}

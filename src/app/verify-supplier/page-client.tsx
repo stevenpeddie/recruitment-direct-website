@@ -70,9 +70,9 @@ const scoring = [
   },
   {
     icon: AlertTriangle,
-    color: "text-amber-600",
-    bg: "bg-amber-50",
-    border: "border-amber-500",
+    color: "text-[#0B63CE]",
+    bg: "bg-[#E8F7F0]",
+    border: "border-[#0A7CFF]",
     label: "Amber – Review Required",
     desc: "Minor inconsistencies identified. Manual review required.",
   },

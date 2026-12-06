@@ -1129,7 +1129,7 @@ export default function Footer() {
 
                     <Link
                       href="/find-staff"
-                      className="btn btn-primary btn-saas w-full mt-3 !justify-between cursor-pointer !bg-[#d3a94a] hover:!bg-[#b88e3a] border-none font-bold text-center flex items-center justify-between text-white"
+                      className="btn btn-primary btn-saas w-full mt-3 !justify-between cursor-pointer !bg-[#0A7CFF] hover:!bg-[#0A7CFF] border-none font-bold text-center flex items-center justify-between text-white"
                     >
                       <span className="rd-ai-btn-text">Find Staff</span>
                       <b className="rd-ai-btn-arrow">→</b>

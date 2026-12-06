@@ -76,9 +76,40 @@ export default function ScrollReveal() {
     const t1 = window.setTimeout(prepare, 50);
     const t2 = window.setTimeout(prepare, 1200);
 
+    // 3D tilt on the sector image cards (desktop mouse only).
+    const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    let frame = 0;
+    const onMove = (e: PointerEvent) => {
+      const card = (e.target as Element | null)?.closest?.(".rd-sector-card") as HTMLElement | null;
+      if (!card) return;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width;
+        const y = (e.clientY - r.top) / r.height;
+        card.style.setProperty("--ry", `${(x - 0.5) * 10}deg`);
+        card.style.setProperty("--rx", `${(0.5 - y) * 8}deg`);
+        card.style.setProperty("--gx", `${x * 100}%`);
+        card.style.setProperty("--gy", `${y * 100}%`);
+      });
+    };
+    const onLeave = (e: PointerEvent) => {
+      const card = (e.target as Element | null)?.closest?.(".rd-sector-card") as HTMLElement | null;
+      if (!card) return;
+      card.style.setProperty("--rx", "0deg");
+      card.style.setProperty("--ry", "0deg");
+    };
+    if (fine) {
+      document.addEventListener("pointermove", onMove, { passive: true });
+      document.addEventListener("pointerout", onLeave, { passive: true });
+    }
+
     return () => {
       window.clearTimeout(t1);
       window.clearTimeout(t2);
+      cancelAnimationFrame(frame);
+      document.removeEventListener("pointermove", onMove);
+      document.removeEventListener("pointerout", onLeave);
       observer.disconnect();
     };
   }, [pathname]);

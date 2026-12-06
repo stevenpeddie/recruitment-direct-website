@@ -279,7 +279,7 @@ export default async function CountryLocationsPage({
                   <Link href="/locations" className="hover:text-white transition-colors">Locations</Link>
                 </li>
                 <span className="separator text-white/40">/</span>
-                <li className="current text-[#D4AF37] font-semibold capitalize">{countryName}</li>
+                <li className="current text-[#0A7CFF] font-semibold capitalize">{countryName}</li>
               </ol>
             </nav>
 
@@ -293,13 +293,13 @@ export default async function CountryLocationsPage({
 
             {hubs.length > 0 && (
               <div className="mb-8 sm:mb-12">
-                <h2 className="text-xl sm:text-2xl font-bold text-[#D4AF37] mb-4 sm:mb-6">Major Recruitment Hubs</h2>
+                <h2 className="text-xl sm:text-2xl font-bold text-[#0A7CFF] mb-4 sm:mb-6">Major Recruitment Hubs</h2>
                 <div className={`grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 ${hubs.length % 3 === 0 ? "lg:grid-cols-3" : hubs.length % 4 === 0 ? "lg:grid-cols-4" : "lg:grid-cols-2"}`}>
                   {hubs.map((hub) => (
                     <Link
                       key={hub.slug}
                       href={hub.path}
-                      className="p-4 sm:p-6 bg-white/5 border border-white/10 rounded-xl hover:border-[#D4AF37]/50 hover:bg-white/10 transition-all flex flex-col justify-center h-full"
+                      className="p-4 sm:p-6 bg-white/5 border border-white/10 rounded-xl hover:border-[#0A7CFF]/50 hover:bg-white/10 transition-all flex flex-col justify-center h-full"
                     >
                       <h3 className="no-override text-base sm:text-lg font-bold text-white mb-1 sm:mb-2">{hub.city}</h3>
                       <p className="text-xs sm:text-sm text-white/60">Recruitment agency in {hub.city} &rarr;</p>
@@ -317,7 +317,7 @@ export default async function CountryLocationsPage({
                     <Link
                       key={spoke.slug}
                       href={spoke.path}
-                      className="p-2.5 sm:p-3 bg-white/5 border border-white/10 rounded-lg hover:text-[#D4AF37] hover:border-[#D4AF37]/30 transition-all text-xs sm:text-sm block text-center sm:text-left"
+                      className="p-2.5 sm:p-3 bg-white/5 border border-white/10 rounded-lg hover:text-[#0A7CFF] hover:border-[#0A7CFF]/30 transition-all text-xs sm:text-sm block text-center sm:text-left"
                     >
                       {spoke.city}
                     </Link>

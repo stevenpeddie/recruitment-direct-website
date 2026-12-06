@@ -66,6 +66,7 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${poppins.variable} ${openSans.variable} antialiased`}
       >
+        <div className="rd-scroll-progress" aria-hidden="true" />
         <SiteBreadcrumbSchema />
         <Providers>
           {children}

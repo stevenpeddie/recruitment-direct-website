@@ -100,21 +100,21 @@ Additional Notes: ${formData.additionalNotes}
                 
                 {/* Section 1 */}
                 <div className="space-y-4">
-                  <h3 className="text-[#D4AF37] font-bold text-sm uppercase tracking-wider">1. Subcontractor Information</h3>
+                  <h3 className="text-[#0A7CFF] font-bold text-sm uppercase tracking-wider">1. Subcontractor Information</h3>
                   
                   <div>
                     <label htmlFor="subcontractorName" className="block text-xs font-semibold text-white/70 mb-2">Registered Name *</label>
-                    <input type="text" id="subcontractorName" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-all" placeholder="Your Registered Name or Ltd Company Name" required />
+                    <input type="text" id="subcontractorName" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#0A7CFF] transition-all" placeholder="Your Registered Name or Ltd Company Name" required />
                   </div>
 
                   <div>
                     <label htmlFor="tradingName" className="block text-xs font-semibold text-white/70 mb-2">Trading Name (if different)</label>
-                    <input type="text" id="tradingName" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-all" placeholder="Trading Name" />
+                    <input type="text" id="tradingName" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#0A7CFF] transition-all" placeholder="Trading Name" />
                   </div>
 
                   <div>
                     <label htmlFor="businessType" className="block text-xs font-semibold text-white/70 mb-2">Business Structure *</label>
-                    <select id="businessType" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-all" required>
+                    <select id="businessType" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#0A7CFF] transition-all" required>
                       <option value="Sole Trader" className="bg-[#1b1b1b]">Sole Trader</option>
                       <option value="Limited Company" className="bg-[#1b1b1b]">Limited Company</option>
                       <option value="Partnership" className="bg-[#1b1b1b]">Partnership</option>
@@ -124,48 +124,48 @@ Additional Notes: ${formData.additionalNotes}
 
                 {/* Section 2 */}
                 <div className="space-y-4 pt-4 border-t border-white/5">
-                  <h3 className="text-[#D4AF37] font-bold text-sm uppercase tracking-wider">2. Tax & Registration Details</h3>
+                  <h3 className="text-[#0A7CFF] font-bold text-sm uppercase tracking-wider">2. Tax & Registration Details</h3>
                   
                   <div>
                     <label htmlFor="utrNumber" className="block text-xs font-semibold text-white/70 mb-2">Unique Taxpayer Reference (UTR) *</label>
-                    <input type="text" id="utrNumber" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-all" placeholder="10-digit UTR Number" pattern="\d{10}" title="UTR must be exactly 10 digits" required />
+                    <input type="text" id="utrNumber" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#0A7CFF] transition-all" placeholder="10-digit UTR Number" pattern="\d{10}" title="UTR must be exactly 10 digits" required />
                   </div>
 
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div>
                       <label htmlFor="nino" className="block text-xs font-semibold text-white/70 mb-2">National Insurance Number (Sole Trader)</label>
-                      <input type="text" id="nino" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-all" placeholder="e.g. QQ123456C" />
+                      <input type="text" id="nino" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#0A7CFF] transition-all" placeholder="e.g. QQ123456C" />
                     </div>
                     <div>
                       <label htmlFor="companyNumber" className="block text-xs font-semibold text-white/70 mb-2">Company Registration Number (Ltd)</label>
-                      <input type="text" id="companyNumber" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-all" placeholder="e.g. 12345678" />
+                      <input type="text" id="companyNumber" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#0A7CFF] transition-all" placeholder="e.g. 12345678" />
                     </div>
                   </div>
                 </div>
 
                 {/* Section 3 */}
                 <div className="space-y-4 pt-4 border-t border-white/5">
-                  <h3 className="text-[#D4AF37] font-bold text-sm uppercase tracking-wider">3. Contact Details</h3>
+                  <h3 className="text-[#0A7CFF] font-bold text-sm uppercase tracking-wider">3. Contact Details</h3>
                   
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div>
                       <label htmlFor="contactName" className="block text-xs font-semibold text-white/70 mb-2">Contact Name *</label>
-                      <input type="text" id="contactName" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-all" placeholder="Full Name" required />
+                      <input type="text" id="contactName" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#0A7CFF] transition-all" placeholder="Full Name" required />
                     </div>
                     <div>
                       <label htmlFor="phoneNumber" className="block text-xs font-semibold text-white/70 mb-2">Phone Number *</label>
-                      <input type="tel" id="phoneNumber" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-all" placeholder="Phone" required />
+                      <input type="tel" id="phoneNumber" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#0A7CFF] transition-all" placeholder="Phone" required />
                     </div>
                   </div>
 
                   <div>
                     <label htmlFor="emailAddress" className="block text-xs font-semibold text-white/70 mb-2">Email Address *</label>
-                    <input type="email" id="emailAddress" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-all" placeholder="Email" required />
+                    <input type="email" id="emailAddress" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#0A7CFF] transition-all" placeholder="Email" required />
                   </div>
 
                   <div>
                     <label htmlFor="additionalNotes" className="block text-xs font-semibold text-white/70 mb-2">Additional Information / Messages</label>
-                    <textarea id="additionalNotes" rows={3} className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#D4AF37] transition-all" placeholder="Any additional notes or specific requests..."></textarea>
+                    <textarea id="additionalNotes" rows={3} className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#0A7CFF] transition-all" placeholder="Any additional notes or specific requests..."></textarea>
                   </div>
                 </div>
 
@@ -177,7 +177,7 @@ Additional Notes: ${formData.additionalNotes}
                   </label>
                 </div>
 
-                <button type="submit" className="w-full bg-white text-black py-4 rounded-xl font-bold hover:bg-[#D4AF37] hover:text-black transition-colors uppercase tracking-wider text-sm">
+                <button type="submit" className="w-full bg-white text-black py-4 rounded-xl font-bold hover:bg-[#0A7CFF] hover:text-black transition-colors uppercase tracking-wider text-sm">
                   Submit for Verification
                 </button>
               </form>
@@ -186,7 +186,7 @@ Additional Notes: ${formData.additionalNotes}
             {/* Right Column: Information Text (Pushes word count well past 200 words!) */}
             <div className="md:col-span-2 space-y-6">
               <div className="bg-white/5 border border-white/10 rounded-2xl p-6 text-white">
-                <h3 className="text-lg font-bold text-[#D4AF37] mb-4">What Is CIS Verification?</h3>
+                <h3 className="text-lg font-bold text-[#0A7CFF] mb-4">What Is CIS Verification?</h3>
                 <p className="text-sm text-white/80 leading-relaxed mb-4">
                   The Construction Industry Scheme (CIS) sets out rules for payments made by contractors to subcontractors for construction work.
                 </p>
@@ -196,25 +196,25 @@ Additional Notes: ${formData.additionalNotes}
               </div>
 
               <div className="bg-white/5 border border-white/10 rounded-2xl p-6 text-white">
-                <h3 className="text-lg font-bold text-[#D4AF37] mb-4">Deduction Rates</h3>
+                <h3 className="text-lg font-bold text-[#0A7CFF] mb-4">Deduction Rates</h3>
                 <ul className="text-sm text-white/80 leading-relaxed space-y-3">
                   <li className="flex items-start gap-2">
-                    <span className="text-[#D4AF37] font-bold">•</span>
+                    <span className="text-[#0A7CFF] font-bold">•</span>
                     <span><strong>Gross Payment (0%):</strong> No deductions are made if you qualify for gross payment status during verification.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-[#D4AF37] font-bold">•</span>
+                    <span className="text-[#0A7CFF] font-bold">•</span>
                     <span><strong>Standard Rate (20%):</strong> Deductions are made at 20% if you are registered for CIS but do not qualify for gross payment.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-[#D4AF37] font-bold">•</span>
+                    <span className="text-[#0A7CFF] font-bold">•</span>
                     <span><strong>Higher Rate (30%):</strong> Deductions are made at 30% if you are not registered for CIS or HMRC cannot verify your details.</span>
                   </li>
                 </ul>
               </div>
 
               <div className="bg-white/5 border border-white/10 rounded-2xl p-6 text-white">
-                <h3 className="text-lg font-bold text-[#D4AF37] mb-4">Why Complete This Form?</h3>
+                <h3 className="text-lg font-bold text-[#0A7CFF] mb-4">Why Complete This Form?</h3>
                 <p className="text-sm text-white/80 leading-relaxed">
                   Completing this secure form allows our compliance team to instantly verify your details with HMRC. This ensures we apply the correct tax rate immediately, avoiding payment delays and higher rate deductions.
                 </p>

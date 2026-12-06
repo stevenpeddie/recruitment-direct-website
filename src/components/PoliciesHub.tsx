@@ -55,7 +55,7 @@ const STATUS_STYLES: Record<PolicyStatus, { label: string; classes: string }> = 
   },
   draft: {
     label: "In Development",
-    classes: "bg-amber-50 text-amber-700 ring-1 ring-amber-200",
+    classes: "bg-[#E8F7F0] text-[#0B63CE] ring-1 ring-amber-200",
   },
   "action-needed": {
     label: "Available on Request",

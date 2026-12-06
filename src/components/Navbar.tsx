@@ -347,11 +347,11 @@ export default function Navbar() {
                                   }}
                                   className={`flex items-start gap-3 p-2.5 rounded-xl transition-all duration-200 group nav-btn dropdown-item ${
                                     subItem.isNew
-                                      ? "bg-[rgba(211,169,74,0.10)] border border-[rgba(211,169,74,0.55)] hover:bg-[rgba(211,169,74,0.18)]"
+                                      ? "bg-[rgba(10, 124, 255,0.10)] border border-[rgba(10, 124, 255,0.55)] hover:bg-[rgba(10, 124, 255,0.18)]"
                                       : ""
                                   }`}
                                 >
-                                  <div className={`dropdown-icon ${subItem.isNew ? "!bg-gradient-to-br !from-[#4a3a1a] !to-[#2b2110] !border-[#d3a94a] !text-[#d3a94a]" : ""}`}>
+                                  <div className={`dropdown-icon ${subItem.isNew ? "!bg-gradient-to-br !from-[#0B2A4A] !to-[#2b2110] !border-[#0A7CFF] !text-[#0A7CFF]" : ""}`}>
                                     {subItem.isImage ? (
                                       <Image src={subItem.icon} alt={subItem.title} className="object-contain" unoptimized />
                                     ) : (
@@ -364,7 +364,7 @@ export default function Navbar() {
                                         {subItem.title}
                                       </span>
                                       {subItem.badge && (
-                                        <span className="inline-block bg-[#d3a94a] text-[#1a1400] text-[9px] font-extrabold uppercase tracking-[0.04em] px-1.5 py-0.5 rounded-[10px] leading-tight align-middle">
+                                        <span className="inline-block bg-[#0A7CFF] text-[#1a1400] text-[9px] font-extrabold uppercase tracking-[0.04em] px-1.5 py-0.5 rounded-[10px] leading-tight align-middle">
                                           {subItem.badge}
                                         </span>
                                       )}
@@ -419,7 +419,7 @@ export default function Navbar() {
 
             <a
               href="tel:01324613198"
-              className="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-[#1e1e1e] hover:text-[#d3a94a] transition-colors"
+              className="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-[#1e1e1e] hover:text-[#0A7CFF] transition-colors"
             >
               <div className="w-8 h-8 rounded-lg bg-[#1e1e1e]/10 flex items-center justify-center text-[#1e1e1e]">
                 <Phone className="w-4 h-4" />
@@ -461,14 +461,14 @@ export default function Navbar() {
                           <Link
                             href={item.href}
                             onClick={() => setMobileOpen(false)}
-                            className="flex-grow px-4 py-3 text-white font-semibold hover:text-[#d3a94a] transition-colors"
+                            className="flex-grow px-4 py-3 text-white font-semibold hover:text-[#0A7CFF] transition-colors"
                           >
                             {item.label}
                           </Link>
                           <button
                             onClick={() => setMobileSubmenu(mobileSubmenu === item.label ? null : item.label)}
                             aria-label={`Toggle ${item.label} submenu`}
-                            className="p-3 text-white hover:text-[#d3a94a]"
+                            className="p-3 text-white hover:text-[#0A7CFF]"
                           >
                             <ChevronDown className={`w-4 h-4 transition-transform ${mobileSubmenu === item.label ? "rotate-180" : ""}`} />
                           </button>
@@ -496,11 +496,11 @@ export default function Navbar() {
                                       }
                                       setMobileOpen(false);
                                     }}
-                                    className={`flex items-start gap-3 px-4 py-3 text-sm text-white/90 hover:text-[#d3a94a] hover:bg-white/10 rounded-lg transition-all ${
-                                      subItem.isNew ? "bg-[rgba(211,169,74,0.10)] border border-[rgba(211,169,74,0.55)]" : ""
+                                    className={`flex items-start gap-3 px-4 py-3 text-sm text-white/90 hover:text-[#0A7CFF] hover:bg-white/10 rounded-lg transition-all ${
+                                      subItem.isNew ? "bg-[rgba(10, 124, 255,0.10)] border border-[rgba(10, 124, 255,0.55)]" : ""
                                     }`}
                                   >
-                                    <div className={`dropdown-icon ${subItem.isNew ? "!bg-gradient-to-br !from-[#4a3a1a] !to-[#2b2110] !border-[#d3a94a] !text-[#d3a94a]" : ""}`}>
+                                    <div className={`dropdown-icon ${subItem.isNew ? "!bg-gradient-to-br !from-[#0B2A4A] !to-[#2b2110] !border-[#0A7CFF] !text-[#0A7CFF]" : ""}`}>
                                       {subItem.isImage ? (
                                         <Image src={subItem.icon} alt={subItem.title} className="object-contain" unoptimized />
                                       ) : (
@@ -511,7 +511,7 @@ export default function Navbar() {
                                       <div className="flex items-center gap-1.5 flex-wrap">
                                         <span className="font-semibold">{subItem.title}</span>
                                         {subItem.badge && (
-                                          <span className="inline-block bg-[#d3a94a] text-[#1a1400] text-[9px] font-extrabold uppercase px-1.5 py-0.5 rounded-[10px] leading-tight">
+                                          <span className="inline-block bg-[#0A7CFF] text-[#1a1400] text-[9px] font-extrabold uppercase px-1.5 py-0.5 rounded-[10px] leading-tight">
                                             {subItem.badge}
                                           </span>
                                         )}
@@ -532,7 +532,7 @@ export default function Navbar() {
                       <a
                         href={item.href}
                         onClick={() => setMobileOpen(false)}
-                        className="block px-4 py-3 text-white font-semibold rounded-lg hover:bg-white/10 hover:text-[#d3a94a] transition-colors"
+                        className="block px-4 py-3 text-white font-semibold rounded-lg hover:bg-white/10 hover:text-[#0A7CFF] transition-colors"
                       >
                         {item.label}
                       </a>
@@ -571,7 +571,7 @@ export default function Navbar() {
                 </Link>
               </div>
               <div className="px-4 pb-2 text-center text-xs text-white/60 font-medium">
-                Prefer to speak? Call us on <a href="tel:01324613198" className="hover:text-[#d3a94a] transition-colors">01324 613198</a>
+                Prefer to speak? Call us on <a href="tel:01324613198" className="hover:text-[#0A7CFF] transition-colors">01324 613198</a>
               </div>
             </div>
           </motion.div>

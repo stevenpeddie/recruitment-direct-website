@@ -54,7 +54,7 @@ export default function NotFound() {
           </ul>
 
           <p className="not-found-phone text-sm sm:text-base text-white/70">
-            Need staff now? Call <a href="tel:01324613198" className="text-[#D4AF37] font-semibold hover:underline">01324 613198</a> or{' '}
+            Need staff now? Call <a href="tel:01324613198" className="text-[#0A7CFF] font-semibold hover:underline">01324 613198</a> or{' '}
             <a href="https://wa.me/447590882626" target="_blank" rel="noopener noreferrer" className="text-[#25D366] font-semibold hover:underline">message us on WhatsApp</a>.
           </p>
         </main>

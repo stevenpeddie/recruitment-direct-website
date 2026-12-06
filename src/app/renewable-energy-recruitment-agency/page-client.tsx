@@ -12,7 +12,7 @@ import { titleCase } from "@/lib/titleCase";
 // Helper component for clean list formatting
 const CheckListItem = ({ children }: { children: React.ReactNode }) => (
   <li className="text-slate-600 text-[16.5px] mb-2.5 relative pl-7 leading-[1.6] list-none">
-    <span className="absolute left-0 text-[#C99A1F] font-black text-lg">✓</span>
+    <span className="absolute left-0 text-[#0A7CFF] font-black text-lg">✓</span>
     {children}
   </li>
 );
@@ -64,7 +64,7 @@ export default function RenewableEnergyAgencyPage() {
           <div className="lg:col-span-8">
             {/* Main Header / Intro */}
             <section className="mb-6">
-              <span className="inline-block mb-3 px-3 py-1 bg-amber-50 text-[#C99A1F] border border-amber-200/50 rounded-full text-xs font-semibold uppercase tracking-wider">
+              <span className="inline-block mb-3 px-3 py-1 bg-[#E8F7F0] text-[#0A7CFF] border border-[#3EB489]/40/50 rounded-full text-xs font-semibold uppercase tracking-wider">
                 Trusted Renewable Energy Recruitment Since 2006
               </span>
 
@@ -118,19 +118,19 @@ export default function RenewableEnergyAgencyPage() {
 
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
                 <div className="p-4 bg-slate-50 border border-slate-100 rounded-xl text-center">
-                  <CheckCircle2 className="w-6 h-6 text-[#C99A1F] mx-auto mb-2" />
+                  <CheckCircle2 className="w-6 h-6 text-[#0A7CFF] mx-auto mb-2" />
                   <span className="text-slate-700 text-xs font-bold block">Constructionline Gold</span>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-100 rounded-xl text-center">
-                  <Star className="w-6 h-6 text-[#C99A1F] mx-auto mb-2" />
+                  <Star className="w-6 h-6 text-[#0A7CFF] mx-auto mb-2" />
                   <span className="text-slate-700 text-xs font-bold block">ISO 9001 Certified</span>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-100 rounded-xl text-center">
-                  <Shield className="w-6 h-6 text-[#C99A1F] mx-auto mb-2" />
+                  <Shield className="w-6 h-6 text-[#0A7CFF] mx-auto mb-2" />
                   <span className="text-slate-700 text-xs font-bold block">Cyber Essentials</span>
                 </div>
                 <div className="p-4 bg-slate-50 border border-slate-100 rounded-xl text-center">
-                  <CheckCircle2 className="w-6 h-6 text-[#C99A1F] mx-auto mb-2" />
+                  <CheckCircle2 className="w-6 h-6 text-[#0A7CFF] mx-auto mb-2" />
                   <span className="text-slate-700 text-xs font-bold block">REC Corporate Member</span>
                 </div>
               </div>
@@ -267,7 +267,7 @@ export default function RenewableEnergyAgencyPage() {
                         <span className="font-bold text-[#121212] text-[17px] leading-snug">
                           {titleCase(faq.question)}
                         </span>
-                        <ChevronDown className={`w-5 h-5 flex-shrink-0 text-[#8a6417] transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""}`} />
+                        <ChevronDown className={`w-5 h-5 flex-shrink-0 text-[#0B63CE] transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""}`} />
                       </button>
                       <AnimatePresence initial={false}>
                         {isOpen && (
@@ -294,7 +294,7 @@ export default function RenewableEnergyAgencyPage() {
           {/* Sidebar */}
           <div className="lg:col-span-4 space-y-8 lg:sticky lg:top-28 lg:self-start">
             <div className="bg-gradient-to-r from-black/80 to-[#3c3c3c] text-white p-6 rounded-2xl shadow-md border border-slate-200 mt-0 lg:mt-6">
-              <Zap className="text-[#F7D774] w-10 h-10 mb-4 animate-pulse" />
+              <Zap className="text-[#3EB489] w-10 h-10 mb-4 animate-pulse" />
               <h3 className="text-white text-xl font-bold mb-2">Need Staff Now?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
                 Submit staffing requests 24/7 and a consultant will come back to you with qualified renewable energy technicians.
@@ -310,15 +310,15 @@ export default function RenewableEnergyAgencyPage() {
               <h3 className="text-slate-800 text-lg font-bold mb-4">Why Choose RD?</h3>
               <div className="space-y-4">
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Consultant reviewed, verified candidates</span>
                 </div>
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Strict compliance & reference checking</span>
                 </div>
                 <div className="flex gap-3">
-                  <CheckCircle2 className="text-[#C99A1F] w-5 h-5 flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="text-[#0A7CFF] w-5 h-5 flex-shrink-0 mt-0.5" />
                   <span className="text-slate-600 text-sm">Supplying UK contractors since 2006</span>
                 </div>
               </div>
@@ -328,16 +328,16 @@ export default function RenewableEnergyAgencyPage() {
             <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
               <h3 className="text-slate-800 text-lg font-bold mb-4">Related Sector Agencies</h3>
               <div className="space-y-3 text-sm">
-                <Link href="/construction-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/construction-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Construction Recruitment
                 </Link>
-                <Link href="/engineering-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/engineering-recruitment-agency" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Engineering Recruitment
                 </Link>
-                <Link href="/" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → Home
                 </Link>
-                <Link href="/#sectors" className="block text-[#2f2f2f] hover:text-[#C99A1F] font-semibold transition-colors">
+                <Link href="/#sectors" className="block text-[#2f2f2f] hover:text-[#0A7CFF] font-semibold transition-colors">
                   → All Sectors We Support
                 </Link>
               </div>

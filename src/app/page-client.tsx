@@ -11,6 +11,7 @@ import nicolaImg from "../../public/images/nicola.webp";
 import oliaImg from "../../public/images/olia.webp";
 import { getSectorHref } from "@/lib/sectors";
 import LazyMount from "@/components/LazyMount";
+import StatsBand from "@/components/StatsBand";
 
 const UKCoverageMap = dynamic(() => import("@/components/UKCoverageMap"), {
   ssr: false,
@@ -111,20 +112,20 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             width: 100% !important;
             text-align: center !important;
             justify-content: center !important;
-            border-radius: 8px !important;
+            border-radius: 999px !important;
             text-transform: uppercase !important;
             display: flex !important;
             align-items: center !important;
           }
           .rd-hero .rd-btn-outline {
             color: #121212 !important;
-            border: 2px solid #d8ad48 !important;
+            border: 2px solid #0A7CFF !important;
             background: transparent !important;
           }
           .rd-hero .rd-btn-outline:hover {
-            background: rgba(216, 173, 72, 0.1) !important;
-            border-color: #f6d77d !important;
-            color: #b8860b !important;
+            background: rgba(10, 124, 255, 0.1) !important;
+            border-color: #3EB489 !important;
+            color: #0A7CFF !important;
           }
           .rd-sector-card {
             aspect-ratio: 3 / 2 !important;
@@ -244,11 +245,12 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           {/* HERO */}
           <section className="rd-hero">
             <div className="rd-overlay"></div>
+            <div className="rd-hero-glow" aria-hidden="true"><span></span><span></span></div>
             <div className="rd-container relative z-10 w-full">
               <div className="rd-hero-inner">
                 <div className="rd-hero-text-col flex flex-col text-center items-center lg:text-left lg:items-start">
                   <h1 className="standard-h1 text-center lg:text-left w-full !text-[#121212]">
-                    UK Staffing You Can Rely On
+                    UK Staffing You Can <span className="rd-gold-text">Rely On</span>
                   </h1>
                   <p className="standard-body-p text-center lg:text-left !text-[#686868] mt-2">
                     Established in 2006, Recruitment Direct UK supplies temporary, contract and permanent staff to employers across the UK. From skilled trades and site managers to engineering and facilities teams, our consultants check every applicant’s experience and qualifications before putting them forward.
@@ -266,7 +268,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                   </div>
                 </div>
 
-                <figure className="mx-auto w-full max-w-md">
+                <figure className="rd-hero-photo mx-auto w-full max-w-md">
                   <Image
                     src={stevenImg}
                     alt="Steven Peddie, Director of Recruitment Direct UK"
@@ -283,15 +285,8 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             </div>
           </section>
 
-          {/* TRUST BAR */}
-          <section className="rd-trust">
-            <div className="rd-container rd-trust-grid">
-              <div>Framework-approved supplier</div>
-              <div>Constructionline Gold</div>
-              <div>REC Corporate Member</div>
-              <div>ISO 9001 certified</div>
-            </div>
-          </section>
+          {/* FIGURES + ACCREDITATIONS */}
+          <StatsBand />
 
           {/* NATIONWIDE COVERAGE MAP (mounted only when scrolled near, so Mapbox JS stays off the initial load) */}
           <LazyMount>
@@ -483,10 +478,10 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           --rd-dark: #111111;
           --rd-white: #ffffff;
           --rd-offwhite: #f8f6f1;
-          --rd-gold: #c89528;
-          --rd-gold-light: #f6d77d;
-          --rd-gold-dark: #8a6417;
-          --rd-border: #f7d98a;
+          --rd-gold: #0A7CFF;
+          --rd-gold-light: #3EB489;
+          --rd-gold-dark: #0B63CE;
+          --rd-border: #3EB489;
           --rd-text: #171717;
           --rd-muted: #555555;
         }
@@ -903,7 +898,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
         :root {
           --rd-black: #111111;
           --rd-grey: #646464;
-          --rd-brass: #c8a24a;
+          --rd-brass: #0A7CFF;
           --rd-border: #e8e8e8;
           --rd-white: #ffffff;
         }
@@ -1175,7 +1170,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .gold{
-          color:#d8a126;
+          color:#0A7CFF;
       }
 
       .hero-points{
@@ -1192,7 +1187,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
 
       .hero-points li::before{
           content:"✓";
-          color:#d8a126;
+          color:#0A7CFF;
           margin-right:12px;
       }
 
@@ -1210,7 +1205,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .btn-gold{
-          background:#d8a126;
+          background:#0A7CFF;
           color:#ffffff;
           padding:20px 42px;
           border-radius:10px;
@@ -1220,7 +1215,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .btn-outline{
-          border:2px solid #d8a126;
+          border:2px solid #0A7CFF;
           color:#1b1b1b;
           padding:20px 42px;
           border-radius:10px;
@@ -1261,7 +1256,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           left:45px;
           z-index:2;
           color:#ffffff;
-          border-left:3px solid #d8a126;
+          border-left:3px solid #0A7CFF;
           padding-left:16px;
       }
 
@@ -1271,7 +1266,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .hero-overlay span{
-          color:#d8a126;
+          color:#0A7CFF;
           font-size:20px;
           font-weight:700;
       }
@@ -1322,7 +1317,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .flow-card span{
-          color:#d8a126;
+          color:#0A7CFF;
           font-size:44px;
           font-weight:800;
       }
@@ -1395,7 +1390,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
       }
 
       .consultant-info span{
-          color:#d8a126;
+          color:#0A7CFF;
           font-size:22px;
           font-weight:700;
       }

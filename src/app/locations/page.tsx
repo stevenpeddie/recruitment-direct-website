@@ -70,7 +70,7 @@ export default function LocationsPage() {
                   <Link href="/" className="hover:text-white transition-colors">Home</Link>
                 </li>
                 <span className="separator text-white/40">/</span>
-                <li className="current text-[#D4AF37] font-semibold">Locations</li>
+                <li className="current text-[#0A7CFF] font-semibold">Locations</li>
               </ol>
             </nav>
 
@@ -92,13 +92,13 @@ export default function LocationsPage() {
 
               {/* Countries Grid */}
               <div className="mb-8 sm:mb-12">
-                <h3 className="text-lg sm:text-xl font-bold text-[#D4AF37] mb-4">Countries Covered</h3>
+                <h3 className="text-lg sm:text-xl font-bold text-[#0A7CFF] mb-4">Countries Covered</h3>
                 <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
                   {VALID_COUNTRIES.map((country) => (
                     <Link
                       key={country.slug}
                       href={`/locations/${country.slug}`}
-                      className="p-4 sm:p-5 bg-white/5 border border-white/10 rounded-xl hover:border-[#D4AF37]/50 hover:bg-white/10 transition-all block"
+                      className="p-4 sm:p-5 bg-white/5 border border-white/10 rounded-xl hover:border-[#0A7CFF]/50 hover:bg-white/10 transition-all block"
                     >
                       <span className="text-sm sm:text-base font-bold text-white block">{country.name}</span>
                       <span className="text-[10px] sm:text-xs text-white/60 mt-1 block">View local hubs and spokes</span>
@@ -110,13 +110,13 @@ export default function LocationsPage() {
               {/* Hubs Grid */}
               {hubs.length > 0 && (
                 <div className="mb-12">
-                  <h3 className="text-lg sm:text-xl font-bold text-[#D4AF37] mb-4">Major Local Hubs</h3>
+                  <h3 className="text-lg sm:text-xl font-bold text-[#0A7CFF] mb-4">Major Local Hubs</h3>
                   <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2 sm:gap-3">
                     {hubs.map((hub) => (
                       <Link
                         key={hub.slug}
                         href={hub.path}
-                        className="p-2.5 sm:p-3 bg-white/5 border border-white/10 rounded-lg hover:text-[#D4AF37] hover:border-[#D4AF37]/35 transition-all text-xs sm:text-sm block text-center sm:text-left"
+                        className="p-2.5 sm:p-3 bg-white/5 border border-white/10 rounded-lg hover:text-[#0A7CFF] hover:border-[#0A7CFF]/35 transition-all text-xs sm:text-sm block text-center sm:text-left"
                       >
                         {hub.city} Hub
                       </Link>
@@ -127,7 +127,7 @@ export default function LocationsPage() {
 
               {/* Comprehensive Directory of All 300+ Towns */}
               <div className="border-t border-white/10 mt-12 pt-8 sm:pt-12">
-                <h3 className="text-lg sm:text-xl font-bold text-[#D4AF37] mb-4">Browse All 300+ Locations</h3>
+                <h3 className="text-lg sm:text-xl font-bold text-[#0A7CFF] mb-4">Browse All 300+ Locations</h3>
                 <p className="text-sm sm:text-base text-white/80 leading-relaxed mb-8">
                   We supply temporary, contract, and permanent staff across all regions. Explore our complete directory of local hubs and surrounding towns below:
                 </p>
@@ -145,7 +145,7 @@ export default function LocationsPage() {
                           <span>{country.name}</span>
                           <Link
                             href={`/locations/${country.slug}`}
-                            className="text-xs font-semibold text-[#D4AF37] hover:underline"
+                            className="text-xs font-semibold text-[#0A7CFF] hover:underline"
                           >
                             View {country.name} Overview →
                           </Link>
@@ -157,8 +157,8 @@ export default function LocationsPage() {
                             return (
                               <div key={hub.slug} className="space-y-2">
                                 <h5 className="text-xs sm:text-sm font-bold text-white flex items-center gap-2">
-                                  <span className="w-1.5 h-1.5 bg-[#D4AF37] rounded-full"></span>
-                                  <Link href={hub.path} className="hover:underline hover:text-[#D4AF37] transition-all">
+                                  <span className="w-1.5 h-1.5 bg-[#0A7CFF] rounded-full"></span>
+                                  <Link href={hub.path} className="hover:underline hover:text-[#0A7CFF] transition-all">
                                     {hub.city} Hub
                                   </Link>
                                 </h5>
@@ -166,7 +166,7 @@ export default function LocationsPage() {
                                 <div className="flex flex-wrap gap-x-2 gap-y-1 text-[11px] text-white/60 pl-3.5">
                                   <Link
                                     href={hub.path}
-                                    className="hover:text-white transition-colors underline decoration-[#D4AF37]/45"
+                                    className="hover:text-white transition-colors underline decoration-[#0A7CFF]/45"
                                   >
                                     {hub.city} (Main)
                                   </Link>

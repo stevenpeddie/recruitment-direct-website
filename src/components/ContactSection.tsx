@@ -63,7 +63,7 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
         :root {
             --rd-black: #111111;
             --rd-grey: #646464;
-            --rd-brass: #c8a24a;
+            --rd-brass: #0A7CFF;
             --rd-border: #e8e8e8;
             --rd-white: #ffffff;
         }
@@ -140,7 +140,7 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
             height: 64px !important;
             line-height: 64px !important;
             padding: 0 !important;
-            border-radius: 8px !important;
+            border-radius: 999px !important;
             font-size: 18px !important;
             font-weight: 800 !important;
             text-transform: uppercase !important;
@@ -163,23 +163,23 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
 
         .rd-contact-card-btn.rd-btn-gold {
             color: #161616 !important;
-            background: linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%) !important;
-            border: 2px solid #f7d98a !important;
+            background: linear-gradient(135deg, #0A7CFF 0%, #0B63CE 100%) !important;
+            border: 2px solid #3EB489 !important;
             box-shadow:
                 inset 0 1px 0 rgba(255, 255, 255, .7),
-                inset 0 -2px 0 rgba(70, 45, 5, .35),
-                0 10px 24px rgba(184, 134, 11, .32) !important;
+                inset 0 -2px 0 rgba(5, 40, 90, .35),
+                0 10px 24px rgba(10, 124, 255, .32) !important;
         }
 
         .rd-contact-card-btn.rd-btn-gold:hover {
-            background: linear-gradient(135deg, #8a6417 0%, #c89528 24%, #f6d77d 50%, #c28b20 74%, #6f4b10 100%) !important;
-            border-color: #f7d98a !important;
+            background: linear-gradient(135deg, #0A7CFF 0%, #0B63CE 100%) !important;
+            border-color: #3EB489 !important;
             filter: brightness(1.1) !important;
             color: #161616 !important;
             box-shadow:
                 inset 0 1px 0 rgba(255, 255, 255, .8),
-                inset 0 -2px 0 rgba(70, 45, 5, .4),
-                0 12px 28px rgba(184, 134, 11, .45) !important;
+                inset 0 -2px 0 rgba(5, 40, 90, .4),
+                0 12px 28px rgba(10, 124, 255, .45) !important;
             transform: translateY(-2px) !important;
         }
 
