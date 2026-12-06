@@ -86,7 +86,7 @@ export default function GeneralSection() {
 
                   <div className="flow-card">
                       {/* <span>02</span> */}
-                      <h3>automation CALLS</h3>
+                      <h3>Automation CALLS</h3>
                       <p>Applicants contacted instantly.</p>
                   </div>
 

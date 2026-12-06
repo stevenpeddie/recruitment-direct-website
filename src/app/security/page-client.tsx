@@ -184,7 +184,7 @@ export default function SecurityPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Security is built into the process by supporting:
+                  Security Is Built into the Process by Supporting:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -218,7 +218,7 @@ export default function SecurityPage() {
                 className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  This can include:
+                  This Can Include:
                 </h3>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
                   {[
@@ -286,7 +286,7 @@ export default function SecurityPage() {
                 </p>
                 <div className="border-t border-gray-200 pt-6">
                   <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                    GDPR-related workflow support includes:
+                    GDPR-Related Workflow Support Includes:
                   </h4>
                   <ul className="space-y-3">
                     {[
@@ -328,7 +328,7 @@ export default function SecurityPage() {
                 </p>
                 <div className="border-t border-gray-200 pt-6">
                   <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                    AWR workflow support can include:
+                    AWR Workflow Support Can Include:
                   </h4>
                   <ul className="space-y-3">
                     {[
@@ -375,7 +375,7 @@ export default function SecurityPage() {
                   This supports faster document processing while keeping consultant and compliance review in place.
                 </p>
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-3 text-muted-dark">
-                  Automated document checking support can help with:
+                  Automated Document Checking Support Can Help With:
                 </h4>
                 <ul className="space-y-2 text-sm font-medium">
                   <li className="flex items-center gap-2">• Document status visibility & missing prompts</li>
@@ -404,7 +404,7 @@ export default function SecurityPage() {
                   CRM integration helps ensure information is stored, updated and reviewed in one place rather than spread across disconnected messages or manual records.
                 </p>
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-3 text-muted-dark">
-                  CRM-based workflows support:
+                  CRM-Based Workflows Support:
                 </h4>
                 <ul className="space-y-2 text-sm font-medium">
                   <li className="flex items-center gap-2">• Applicant record & staffing order updates</li>
@@ -452,7 +452,7 @@ export default function SecurityPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Our consultants remain responsible for:
+                  Our Consultants Remain Responsible For:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -498,7 +498,7 @@ export default function SecurityPage() {
                   RDUK uses technology-assisted tools to improve recruitment efficiency, but the process remains controlled and human-reviewed.
                 </p>
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-3 text-muted-dark text-center">
-                  Our approach to responsible automation includes:
+                  Our Approach to Responsible Automation Includes:
                 </h4>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl mx-auto text-left">
                   {[

@@ -210,7 +210,7 @@ export default function PoliciesHub() {
           Policies &amp; Compliance
         </p>
         <h1 className="mt-2 text-3xl font-bold text-slate-900 sm:text-4xl">
-          Everything you need for due diligence, in one place
+          Everything You Need for Due Diligence, in One Place
         </h1>
         <p className="mx-auto mt-3 max-w-2xl text-base text-slate-600">
           Every policy, certification and compliance statement covering how

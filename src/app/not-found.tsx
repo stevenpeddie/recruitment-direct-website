@@ -19,7 +19,7 @@ export default function NotFound() {
         <main className="not-found max-w-3xl mx-auto px-4 text-center">
           <span className="not-found-badge">404 Error</span>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-white mt-4 mb-4">
-            We couldn&apos;t find that page
+            We Couldn&apos;t Find That Page
           </h1>
           <p className="text-base sm:text-lg text-[#d6d6d6] mb-8">
             The page may have moved. Here&apos;s where most people are heading:

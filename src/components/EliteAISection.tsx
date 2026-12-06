@@ -391,7 +391,7 @@ export default function EliteAISection() {
             <div className="elite-new-step">
               <div className="elite-new-step-number">03</div>
               <div className="elite-new-step-icon">📞</div>
-              <h3>automation Applicant Call</h3>
+              <h3>Automation Applicant Call</h3>
               <p>automation contacts applicants instantly.</p>
             </div>
             <div className="elite-new-step">

@@ -150,7 +150,7 @@ export default function IntegrationsPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Our connected workflow supports:
+                  Our Connected Workflow Supports:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -188,7 +188,7 @@ export default function IntegrationsPage() {
                 className="order-2 md:order-1 bg-white p-8 rounded-2xl border border-gray-100 shadow-sm"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Hire Now supports:
+                  Hire Now Supports:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -266,7 +266,7 @@ export default function IntegrationsPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Automated Applicant Matching supports:
+                  Automated Applicant Matching Supports:
                 </h3>
                 <ul className="space-y-3 mb-4">
                   {[
@@ -304,7 +304,7 @@ export default function IntegrationsPage() {
                 className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  CRM integration supports:
+                  CRM Integration Supports:
                 </h3>
                 <ul className="space-y-3 mb-4">
                   {[

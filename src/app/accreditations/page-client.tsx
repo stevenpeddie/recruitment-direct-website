@@ -180,7 +180,7 @@ export default function AccreditationsPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  They help demonstrate our commitment to:
+                  They Help Demonstrate Our Commitment To:
                 </h3>
                 <ul className="space-y-3">
                   {[
@@ -409,7 +409,7 @@ export default function AccreditationsPage() {
                 className="bg-gray-soft p-8 rounded-2xl"
               >
                 <h3 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  For clients, this means:
+                  For Clients, This Means:
                 </h3>
                 <ul className="space-y-3">
                   {[

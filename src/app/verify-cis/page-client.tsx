@@ -186,7 +186,7 @@ Additional Notes: ${formData.additionalNotes}
             {/* Right Column: Information Text (Pushes word count well past 200 words!) */}
             <div className="md:col-span-2 space-y-6">
               <div className="bg-white/5 border border-white/10 rounded-2xl p-6 text-white">
-                <h3 className="text-lg font-bold text-[#D4AF37] mb-4">What is CIS Verification?</h3>
+                <h3 className="text-lg font-bold text-[#D4AF37] mb-4">What Is CIS Verification?</h3>
                 <p className="text-sm text-white/80 leading-relaxed mb-4">
                   The Construction Industry Scheme (CIS) sets out rules for payments made by contractors to subcontractors for construction work.
                 </p>

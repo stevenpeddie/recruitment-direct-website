@@ -206,7 +206,7 @@ export default function ClientsPageClient() {
           >
             <div className="relative">
               <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
-                Ready to secure talent?
+                Ready to Secure Talent?
               </h2>
               <p className="text-white/70 text-base md:text-lg max-w-2xl mx-auto mb-8">
                 Speak directly with one of our recruitment branches to detail your personnel requirements.

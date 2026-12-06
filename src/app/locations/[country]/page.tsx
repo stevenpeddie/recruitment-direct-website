@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
 import EmployerEnquiryLinks from "@/components/EmployerEnquiryLinks";
+import { titleCase } from "@/lib/titleCase";
 
 type CountryPageProps = {
   params: Promise<{
@@ -330,7 +331,7 @@ export default async function CountryLocationsPage({
               <div className="space-y-5">
                 {faqs.map((f) => (
                   <div key={f.question}>
-                    <h3 className="text-base sm:text-lg font-semibold text-white">{f.question}</h3>
+                    <h3 className="text-base sm:text-lg font-semibold text-white">{titleCase(f.question)}</h3>
                     <p className="text-white/70 leading-relaxed mt-1">{f.answer}</p>
                   </div>
                 ))}

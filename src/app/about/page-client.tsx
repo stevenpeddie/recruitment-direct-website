@@ -152,7 +152,7 @@ function CTA() {
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.14),transparent_50%)]" />
           <div className="relative">
             <h2 className="font-sans font-heading font-semibold text-white tracking-[-0.3px] leading-[1.2] mb-3">
-              Need staff quickly?
+              Need Staff Quickly?
             </h2>
             <p className="text-primary-foreground/90 text-lg max-w-2xl mx-auto mb-8">
               Speak to Recruitment Direct to secure reliable staff without delay.

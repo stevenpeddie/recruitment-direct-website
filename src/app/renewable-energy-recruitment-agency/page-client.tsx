@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, ArrowRight, CheckCircle2, Star, Shield, Zap } from "lucide-react";
+import { titleCase } from "@/lib/titleCase";
 
 // Helper component for clean list formatting
 const CheckListItem = ({ children }: { children: React.ReactNode }) => (
@@ -260,12 +261,13 @@ export default function RenewableEnergyAgencyPage() {
                     <div key={index} className="border-b border-slate-200 pb-4 last:border-0 last:pb-0">
                       <button
                         onClick={() => toggleFaq(index)}
-                        className="w-full flex justify-between items-center text-left py-2 group focus:outline-none !bg-gradient-to-r from-black/80 to-[#3c3c3c]"
+                        className="rd-faq-toggle group"
+                        aria-expanded={isOpen}
                       >
-                        <span className="font-bold text-white text-[17px] group-hover:text-[#ffffff]/80 transition-colors">
-                          {faq.question}
+                        <span className="font-bold text-[#121212] text-[17px] leading-snug">
+                          {titleCase(faq.question)}
                         </span>
-                        <ChevronDown className={`w-5 h-5 text-white transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""}`} />
+                        <ChevronDown className={`w-5 h-5 flex-shrink-0 text-[#8a6417] transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""}`} />
                       </button>
                       <AnimatePresence initial={false}>
                         {isOpen && (

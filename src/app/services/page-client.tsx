@@ -147,7 +147,7 @@ export default function ServicesPage() {
                 </p>
                 <div className="border-t border-gray-200 pt-6">
                   <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                    Typical assignments
+                    Typical Assignments
                   </h4>
                   <ul className="space-y-3">
                     {[
@@ -189,7 +189,7 @@ export default function ServicesPage() {
                 </p>
                 <div className="border-t border-gray-200 pt-6">
                   <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                    Typical assignments
+                    Typical Assignments
                   </h4>
                   <ul className="space-y-3">
                     {[
@@ -231,7 +231,7 @@ export default function ServicesPage() {
                 </p>
                 <div className="border-t border-gray-200 pt-6">
                   <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                    Typical assignments
+                    Typical Assignments
                   </h4>
                   <ul className="space-y-3">
                     {[
@@ -319,7 +319,7 @@ export default function ServicesPage() {
               </p>
               <div className="border-t border-gray-200 pt-6">
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Screening can include:
+                  Screening Can Include:
                 </h4>
                 <ul className="space-y-3">
                   {[
@@ -358,7 +358,7 @@ export default function ServicesPage() {
               </p>
               <div className="border-t border-gray-200 pt-6">
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Matching takes into account:
+                  Matching Takes into Account:
                 </h4>
                 <ul className="space-y-3">
                   {[
@@ -448,7 +448,7 @@ export default function ServicesPage() {
               </p>
               <div className="border-t border-gray-100 pt-6">
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  This can help with:
+                  This Can Help With:
                 </h4>
                 <ul className="space-y-3">
                   {[

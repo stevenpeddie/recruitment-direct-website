@@ -17,6 +17,7 @@ import {
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingElements from '@/components/FloatingElements';
+import { titleCase } from "@/lib/titleCase";
 
 const SITE = 'https://rd1.co.uk';
 const PHONE = '01324 613198';
@@ -130,7 +131,7 @@ export default async function LocationPage({ params }: Params) {
 
               {loc.employmentSites?.length ? (
                 <>
-                  <h3>Key employment sites</h3>
+                  <h3>Key Employment Sites</h3>
                   <ul>
                     {loc.employmentSites.map((s) => <li key={s}>{s}</li>)}
                   </ul>
@@ -139,7 +140,7 @@ export default async function LocationPage({ params }: Params) {
 
               {loc.transport?.length ? (
                 <>
-                  <h3>Transport and access</h3>
+                  <h3>Transport and Access</h3>
                   <ul>
                     {loc.transport.map((t) => <li key={t}>{t}</li>)}
                   </ul>
@@ -148,7 +149,7 @@ export default async function LocationPage({ params }: Params) {
 
               {loc.districts?.length ? (
                 <>
-                  <h3>Areas we cover around {loc.name}</h3>
+                  <h3>Areas We Cover Around {loc.name}</h3>
                   <ul className="flex flex-wrap gap-x-5 gap-y-1">
                     {loc.districts.map((district) => <li key={district}>{district}</li>)}
                   </ul>
@@ -186,7 +187,7 @@ export default async function LocationPage({ params }: Params) {
             <h2 id="faq-heading">Booking Staff in {loc.name}</h2>
             {questions.map(({ question, answer }) => (
               <details key={question}>
-                <summary><h3>{question}</h3></summary>
+                <summary><h3>{titleCase(question)}</h3></summary>
                 <p>{answer}</p>
               </details>
             ))}

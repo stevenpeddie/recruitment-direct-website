@@ -7,6 +7,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingElements from "@/components/FloatingElements";
 import FindStaffForm from "@/components/FindStaffForm";
+import { titleCase } from "@/lib/titleCase";
 
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
@@ -206,7 +207,7 @@ export default function HireStaffPage() {
           <div className="max-w-7xl mx-auto px-6">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <span className="text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">How It Works</span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">From enquiry to shortlist, in minutes</h2>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">From Enquiry to Shortlist, in Minutes</h2>
               <p className="text-slate-400 text-sm sm:text-base mt-3">
                 No account setup, no lengthy forms — search a role or browse by sector, and select your preferred callback method.
               </p>
@@ -234,7 +235,7 @@ export default function HireStaffPage() {
           <div className="max-w-7xl mx-auto px-6">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <span className="text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">Every sector, one agency</span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">Hire staff in any of these sectors</h2>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">Hire Staff in Any of These Sectors</h2>
               <p className="text-slate-400 text-sm sm:text-base mt-3">
                 Twenty sectors, all backed by the same consultant-led, compliance-checked process. Whatever your industry, we can staff it.
               </p>
@@ -275,7 +276,7 @@ export default function HireStaffPage() {
               <div className="mb-6 border-b border-slate-100 pb-6 text-center">
                 <span className="text-[#d3a94a] text-xs font-mono font-bold tracking-wider uppercase">Find Staff</span>
                 <h2 className="text-2xl md:text-3xl font-extrabold text-[#1e1e1e] mt-1">
-                  Tell us who you need — takes around 15 seconds
+                  Tell Us Who You Need — Takes Around 15 Seconds
                 </h2>
                 <p className="text-sm text-slate-500 mt-2">
                   Fill in your requirements below, no account setup needed.
@@ -292,7 +293,7 @@ export default function HireStaffPage() {
           <div className="max-w-7xl mx-auto px-6">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <span className="text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">Why Choose Us</span>
-              <h2 className="text-3xl font-extrabold text-white mt-2">Compliance you can hand straight to your ops team</h2>
+              <h2 className="text-3xl font-extrabold text-white mt-2">Compliance You Can Hand Straight to Your Ops Team</h2>
             </div>
 
             <div className="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">
@@ -318,7 +319,7 @@ export default function HireStaffPage() {
           <div className="max-w-4xl mx-auto px-6">
             <div className="text-center mb-12">
               <span className="text-xs font-mono font-bold text-[#d3a94a] tracking-wider uppercase">Common Questions</span>
-              <h2 className="text-3xl font-extrabold text-white mt-2">Hiring staff through Recruitment Direct</h2>
+              <h2 className="text-3xl font-extrabold text-white mt-2">Hiring Staff Through Recruitment Direct</h2>
             </div>
 
             <div className="space-y-4">
@@ -328,7 +329,7 @@ export default function HireStaffPage() {
                   className="group border border-white/10 bg-[#090909]/60 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden"
                 >
                   <summary className="flex items-center justify-between cursor-pointer p-5 text-white font-bold text-sm sm:text-base select-none">
-                    <span>{faq.question}</span>
+                    <span>{titleCase(faq.question)}</span>
                     <span className="text-[#d3a94a] text-lg font-mono group-open:rotate-45 transition-transform duration-200">
                       +
                     </span>
@@ -345,7 +346,7 @@ export default function HireStaffPage() {
         {/* Final CTA Section */}
         <section className="py-20 border-t border-white/5 bg-radial-gradient text-center">
           <div className="max-w-4xl mx-auto px-6 space-y-6">
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white">Ready to hire?</h2>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-white">Ready to Hire?</h2>
             <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
               Search a role, browse by sector, or send your requirement straight through — whichever's quickest for you.
             </p>

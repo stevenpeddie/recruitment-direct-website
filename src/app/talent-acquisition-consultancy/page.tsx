@@ -204,7 +204,7 @@ export default function TalentAcquisitionConsultancyPage() {
           {/* What this covers */}
           <section className="py-10 border-t border-[#e7e5df]">
             <h2 className="font-heading font-bold text-[25px] text-[#121212] mb-4">
-              What this covers
+              What This Covers
             </h2>
             <p className="max-w-[760px] leading-relaxed mb-4">
               If your organisation needs recruitment expertise for a defined period, such as a hiring surge, a restructure, a new site opening, or a gap while you recruit internally, without signing up to a full outsourced HR function, this is built for that. You get direct, experienced talent acquisition support charged for the time used, not a percentage placement fee and not a long term managed service contract.
@@ -277,7 +277,7 @@ export default function TalentAcquisitionConsultancyPage() {
           <section className="py-10 border-t border-[#e7e5df]">
             <div className="bg-[#f7f4ee] border-l-4 border-[#c89528] p-5 md:p-6 rounded-r-[10px] max-w-[760px]">
               <h2 className="font-heading font-bold text-[25px] text-[#121212] mb-2">
-                What this isn&apos;t
+                What This Isn&apos;t
               </h2>
               <p className="m-0 text-[#444444] leading-relaxed">
                 This is talent acquisition consultancy, not full HR outsourcing. Our consultants handle sourcing, screening, shortlisting, benchmarking and hiring process support, not employee relations, disciplinary or grievance casework, payroll, or ownership of your HR policies. If you need those, this isn&apos;t the right service to ask for. If you need hiring done well and flexibly, it is.
@@ -288,7 +288,7 @@ export default function TalentAcquisitionConsultancyPage() {
           {/* Who this is for */}
           <section className="py-10 border-t border-[#e7e5df]">
             <h2 className="font-heading font-bold text-[25px] text-[#121212] mb-4">
-              Who this is for
+              Who This Is For
             </h2>
             <p className="max-w-[760px] leading-relaxed">
               Large and mid sized organisations UK wide: corporate HR and talent acquisition teams, universities and colleges, public sector bodies procuring through a framework, and businesses running a hiring project that doesn&apos;t justify a full RPO contract. If you need a benchmarked, accredited supplier rather than an unverified new relationship, this is where that sits. Explore support by{" "}
@@ -306,7 +306,7 @@ export default function TalentAcquisitionConsultancyPage() {
           {/* Accredited and compliant */}
           <section className="py-10 border-t border-[#e7e5df]">
             <h2 className="font-heading font-bold text-[25px] text-[#121212] mb-4">
-              Accredited and compliant
+              Accredited and Compliant
             </h2>
             <p className="max-w-[760px] leading-relaxed">
               Recruitment Direct UK holds REC Corporate Membership, ISO 9001:2015 certification, Constructionline Gold and Cyber Essentials accreditation. These are independent points of assurance that our compliance and quality standards have already been through external scrutiny before you engage us. See the full detail on our{" "}
@@ -345,7 +345,7 @@ export default function TalentAcquisitionConsultancyPage() {
           {/* Frequently asked questions */}
           <section className="py-10 border-t border-[#e7e5df]">
             <h2 className="font-heading font-bold text-[25px] text-[#121212] mb-4">
-              Frequently asked questions
+              Frequently Asked Questions
             </h2>
 
             <div className="divide-y divide-[#e7e5df]">
@@ -448,7 +448,7 @@ export default function TalentAcquisitionConsultancyPage() {
                 WebkitTextFillColor: "#ffffff",
               }}
             >
-              Talk to us about a consultancy engagement
+              Talk to Us About a Consultancy Engagement
             </h2>
             <p
               className="cta-sub max-w-[560px] mx-auto mb-6 text-sm sm:text-base leading-relaxed !text-[#cfcfcb]"

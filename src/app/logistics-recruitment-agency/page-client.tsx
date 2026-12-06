@@ -8,6 +8,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, ArrowRight, CheckCircle2, Star, Shield, Truck } from "lucide-react";
+import { titleCase } from "@/lib/titleCase";
 
 // Helper component for standard checklist items
 const CheckListItem = ({ children }: { children: React.ReactNode }) => (
@@ -319,13 +320,14 @@ export default function LogisticsSectorPageClient() {
                     >
                       <button
                         onClick={() => toggleFaq(index)}
-                        className="w-full flex justify-between items-center text-left py-2 group focus:outline-none !bg-gradient-to-r from-black/80 to-[#3c3c3c]"
+                        className="rd-faq-toggle group"
+                        aria-expanded={isOpen}
                       >
-                        <span className="font-bold text-white text-[17px] group-hover:text-[#ffffff]/80 transition-colors">
-                          {faq.question}
+                        <span className="font-bold text-[#121212] text-[17px] leading-snug">
+                          {titleCase(faq.question)}
                         </span>
                         <ChevronDown
-                          className={`w-5 h-5 text-white transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""
+                          className={`w-5 h-5 flex-shrink-0 text-[#8a6417] transition-transform duration-300 ${isOpen ? "transform rotate-180" : ""
                             }`}
                         />
                       </button>
