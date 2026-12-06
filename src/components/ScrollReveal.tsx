@@ -43,7 +43,7 @@ export default function ScrollReveal() {
             // once the entrance has finished.
             window.setTimeout(() => {
               el.classList.remove("rd-reveal", "rd-revealed");
-            }, 1300);
+            }, 1800);
           }
         }
       },
@@ -71,6 +71,23 @@ export default function ScrollReveal() {
         observer.observe(el);
       });
     };
+
+    // Step-by-step workflows light up one after another, like a live pipeline.
+    const timers: number[] = [];
+    const flowObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          flowObserver.unobserve(entry.target);
+          const steps = Array.from(entry.target.children).filter((c) => c.tagName === "DIV");
+          steps.forEach((step, i) => {
+            timers.push(window.setTimeout(() => step.classList.add("rd-lit"), 350 + i * 260));
+          });
+        }
+      },
+      { rootMargin: "0px 0px -20% 0px", threshold: 0.3 }
+    );
+    document.querySelectorAll(".process-flow").forEach((f) => flowObserver.observe(f));
 
     // Run after the page has painted, then once more for late content.
     const t1 = window.setTimeout(prepare, 50);
@@ -111,6 +128,8 @@ export default function ScrollReveal() {
       document.removeEventListener("pointermove", onMove);
       document.removeEventListener("pointerout", onLeave);
       observer.disconnect();
+      flowObserver.disconnect();
+      timers.forEach((t) => window.clearTimeout(t));
     };
   }, [pathname]);
 

@@ -33,14 +33,12 @@ export default function StatsBand() {
       nums.forEach((n) => (n.textContent = n.dataset.count ?? ""));
       return;
     }
-    nums.forEach((n) => (n.textContent = "0"));
-
     const run = () => {
       const start = performance.now();
-      const duration = 1800;
+      const duration = 500;
       const tick = (now: number) => {
         const t = Math.min(1, (now - start) / duration);
-        const eased = t === 1 ? 1 : 1 - Math.pow(2, -10 * t);
+        const eased = 1 - Math.pow(1 - t, 2);
         nums.forEach((n) => {
           const target = Number(n.dataset.count);
           n.textContent = String(Math.round(target * eased));
@@ -58,7 +56,7 @@ export default function StatsBand() {
           run();
         }
       },
-      { threshold: 0.35 }
+      { threshold: 0.2, rootMargin: "0px 0px -25% 0px" }
     );
     io.observe(root);
     return () => io.disconnect();
@@ -66,11 +64,15 @@ export default function StatsBand() {
 
   return (
     <section ref={ref} className="rd-stats" aria-label="Recruitment Direct in numbers">
-      <div className="rd-stats-grid">
+      <div className="rd-stats-grid" aria-hidden="true">
         {STATS.map((s) => (
           <div key={s.label} className="rd-stat">
+            <svg className="rd-stat-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" className="rd-ring-track" />
+              <circle cx="60" cy="60" r="54" className="rd-ring-fill" pathLength={100} />
+            </svg>
             <div className="rd-stat-value">
-              {s.fixed ? <span>{s.value}</span> : <span data-count={s.value}>{s.value}</span>}
+              {s.fixed ? <span>{s.value}</span> : <span data-count={s.value}>0</span>}
               <span className="rd-stat-suffix">{s.suffix}</span>
             </div>
             <div className="rd-stat-label">{s.label}</div>
@@ -84,7 +86,7 @@ export default function StatsBand() {
           ))}
         </div>
       </div>
-      <p className="sr-only">{BADGES.join(", ")}</p>
+      <p className="sr-only">{STATS.map((s) => `${s.value}${s.suffix} ${s.label}`).join(", ")}. {BADGES.join(", ")}</p>
     </section>
   );
 }

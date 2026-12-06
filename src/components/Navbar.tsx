@@ -313,7 +313,7 @@ export default function Navbar() {
                       <button
                         onClick={() => setActiveDropdown(activeDropdown === item.label ? null : item.label)}
                         aria-label={`Toggle ${item.label} dropdown`}
-                        className="p-1.5 ml-1 text-gray-900 hover:text-black transition-colors rounded-lg hover:bg-[#040404]"
+                        className="rd-nav-chevron p-1.5 ml-1 text-gray-900 hover:text-black transition-colors rounded-lg"
                       >
                         <ChevronDown className={`w-4 h-4 transition-transform ${activeDropdown === item.label ? "rotate-180" : ""}`} />
                       </button>

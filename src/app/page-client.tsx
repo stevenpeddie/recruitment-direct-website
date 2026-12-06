@@ -6,12 +6,16 @@ import FloatingElements from "@/components/FloatingElements";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import Image from "next/image";
+import { Fragment } from "react";
 import stevenImg from "../../public/images/steven.webp";
 import nicolaImg from "../../public/images/nicola.webp";
 import oliaImg from "../../public/images/olia.webp";
 import { getSectorHref } from "@/lib/sectors";
 import LazyMount from "@/components/LazyMount";
 import StatsBand from "@/components/StatsBand";
+import SectorTicker from "@/components/SectorTicker";
+
+const HERO_WORDS = ["UK", "Staffing", "You", "Can", "Rely", "On"];
 
 const UKCoverageMap = dynamic(() => import("@/components/UKCoverageMap"), {
   ssr: false,
@@ -245,13 +249,20 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           {/* HERO */}
           <section className="rd-hero">
             <div className="rd-overlay"></div>
-            <div className="rd-hero-glow" aria-hidden="true"><span></span><span></span></div>
             <div className="rd-container relative z-10 w-full">
               <div className="rd-hero-inner">
                 <div className="rd-hero-text-col flex flex-col text-center items-center lg:text-left lg:items-start">
-                  <h1 className="standard-h1 text-center lg:text-left w-full !text-[#121212]">
-                    UK Staffing You Can Rely On
+                  <h1 className="standard-h1 rd-kinetic text-center lg:text-left w-full !text-[#121212]">
+                    {HERO_WORDS.map((w, i) => (
+                      <Fragment key={w + i}>
+                        <span className="rd-word">
+                          <span style={{ animationDelay: `${0.12 + i * 0.07}s` }}>{w}</span>
+                        </span>
+                        {i < HERO_WORDS.length - 1 ? " " : null}
+                      </Fragment>
+                    ))}
                   </h1>
+                  <SectorTicker />
                   <p className="standard-body-p text-center lg:text-left !text-[#686868] mt-2">
                     Established in 2006, Recruitment Direct UK supplies temporary, contract and permanent staff to employers across the UK. From skilled trades and site managers to engineering and facilities teams, our consultants check every applicant’s experience and qualifications before putting them forward.
                   </p>
@@ -451,19 +462,19 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
 
             <section className="contact-strip">
               <div>
-                <span>CALL US</span>
+                <span>Call Us</span>
                 <a href="tel:+441324613198" data-employer-contact="phone" style={{ textDecoration: 'none', color: 'inherit' }}>
                   <strong>01324 613198</strong>
                 </a>
               </div>
               <div>
-                <span>WHATSAPP</span>
+                <span>WhatsApp</span>
                 <a href="https://wa.me/447590882626" data-employer-contact="whatsapp" style={{ textDecoration: 'none', color: 'inherit' }}>
                   <strong>Start Conversation</strong>
                 </a>
               </div>
               <div>
-                <span>EMAIL US</span>
+                <span>Email Us</span>
                 <a href="mailto:sales@rd1.co.uk" style={{ textDecoration: 'none', color: 'inherit' }}>
                   <strong>sales@rd1.co.uk</strong>
                 </a>
