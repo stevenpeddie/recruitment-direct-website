@@ -98,7 +98,7 @@ function PolicyCard({ policy, query }: { policy: PolicyItem; query: string }) {
       </p>
 
         {policy.effectiveDate && (
-          <p className="mt-2 text-xs text-slate-400">
+          <p className="mt-2 text-xs text-slate-600">
             Effective {policy.effectiveDate}
           </p>
         )}
@@ -288,7 +288,7 @@ export default function PoliciesHub() {
                     <span className="font-medium text-slate-900">
                       {highlight(s.title, query)}
                     </span>
-                    <span className="ml-2 text-xs text-slate-400">{s.category}</span>
+                    <span className="ml-2 text-xs text-slate-600">{s.category}</span>
                   </span>
                   <span
                     className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-medium ${STATUS_STYLES[s.status].classes}`}
@@ -351,7 +351,7 @@ export default function PoliciesHub() {
       )}
 
       {query && (
-        <p className="mt-8 text-center text-xs text-slate-400">
+        <p className="mt-8 text-center text-xs text-slate-600">
           {totalResults} result{totalResults === 1 ? "" : "s"} for “{query}”
         </p>
       )}

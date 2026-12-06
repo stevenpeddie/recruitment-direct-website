@@ -10,6 +10,7 @@ import stevenImg from "../../public/images/steven.webp";
 import nicolaImg from "../../public/images/nicola.webp";
 import oliaImg from "../../public/images/olia.webp";
 import { getSectorHref } from "@/lib/sectors";
+import LazyMount from "@/components/LazyMount";
 
 const UKCoverageMap = dynamic(() => import("@/components/UKCoverageMap"), {
   ssr: false,
@@ -292,8 +293,10 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             </div>
           </section>
 
-          {/* NATIONWIDE COVERAGE MAP */}
-          <UKCoverageMap />
+          {/* NATIONWIDE COVERAGE MAP (mounted only when scrolled near, so Mapbox JS stays off the initial load) */}
+          <LazyMount>
+            <UKCoverageMap />
+          </LazyMount>
 
           {/* SECTORS */}
           <section className="rd-sectors standard-section" id="sectors">
@@ -1022,7 +1025,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             </div>
 
             <div className="rd-contact-buttons">
-              <a href="/hire-now" className="rd-btn rd-btn-gold">HIRE NOW</a>
+              <a href="/hire-now" className="rd-btn rd-btn-gold">Hire Now</a>
               <a href="/place-enquiry" className="rd-btn rd-btn-gold">PLACE ENQUIRY</a>
             </div>
           </div>

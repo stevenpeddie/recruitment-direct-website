@@ -166,7 +166,7 @@ export default function AIRecruitmentPageClient() {
               >
                 <div>
                   <h4 className="text-lg font-bold text-white mb-2">{statement.title}</h4>
-                  <p className="text-white/50 text-xs leading-relaxed mb-4">{statement.description}</p>
+                  <p className="text-white/75 text-xs leading-relaxed mb-4">{statement.description}</p>
                 </div>
                 <Link
                   href={statement.link}
