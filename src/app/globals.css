@@ -6065,3 +6065,10 @@ html body .rd-testimonials-section .rd-heading-line { width: 220px !important; }
 .rd-stats.is-live .rd-stat:nth-child(4) .rd-ring-orbit { animation-delay: -1.8s; }
 @keyframes rd-orbit { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .rd-ring-orbit { animation: none !important; } }
+/* Hover and press never change button colours or rims */
+html body :is(a, button).rd-tone.rd-tone:not(.rd-on-dark):is(:hover, :active, :focus-visible) {
+  background: #0A0A0A !important; color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; border-color: #0A7CFF !important;
+}
+html body :is(a, button).rd-tone.rd-tone.rd-on-dark:is(:hover, :active, :focus-visible) {
+  background: #ffffff !important; color: #0A0A0A !important; -webkit-text-fill-color: #0A0A0A !important; border-color: #0A7CFF !important;
+}
