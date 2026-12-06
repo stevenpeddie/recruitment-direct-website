@@ -3,6 +3,7 @@ import { Inter, Poppins, Open_Sans } from "next/font/google";
 import "./globals.css";
 import { Providers } from "@/components/providers";
 import ButtonEffects from "@/components/ButtonEffects";
+import ScrollReveal from "@/components/ScrollReveal";
 import CookieBanner from "@/components/CookieBanner";
 import SiteBreadcrumbSchema from "@/components/SiteBreadcrumbSchema";
 
@@ -69,6 +70,7 @@ export default function RootLayout({
         <Providers>
           {children}
           <ButtonEffects />
+          <ScrollReveal />
           <CookieBanner />
         </Providers>
       </body>

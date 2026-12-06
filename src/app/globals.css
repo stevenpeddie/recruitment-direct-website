@@ -5483,3 +5483,96 @@ button.rd-faq-toggle,
 html, body {
   overflow-x: clip;
 }
+
+/* =====================================================================
+   SITE MOTION
+   Scroll reveals (added by components/ScrollReveal.tsx), homepage hero
+   entrance and hover lifts. Transform and opacity only, so the browser
+   animates on the GPU without re-laying out the page.
+   ===================================================================== */
+.rd-reveal {
+  opacity: 0 !important;
+  transform: translate3d(0, 28px, 0) !important;
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--rd-delay, 0ms),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--rd-delay, 0ms) !important;
+}
+h2.rd-reveal { transform: translate3d(0, 18px, 0) !important; }
+.rd-reveal.rd-revealed {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Gold underline that draws in under homepage section headings */
+.rd-team-page .process h2::after,
+.rd-team-page .benefits h2::after,
+.rd-sectors h2::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 3px;
+  margin: 16px auto 0;
+  background: linear-gradient(90deg, #f6d77d, #c89528, #8a6417);
+  border-radius: 2px;
+  transform-origin: center;
+  transform: scaleX(0);
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
+}
+.rd-team-page .process h2.rd-revealed::after,
+.rd-team-page .benefits h2.rd-revealed::after,
+.rd-sectors h2.rd-revealed::after,
+.rd-team-page .process h2:not(.rd-reveal)::after,
+.rd-team-page .benefits h2:not(.rd-reveal)::after,
+.rd-sectors h2:not(.rd-reveal)::after {
+  transform: scaleX(1);
+}
+
+/* Homepage hero entrance (no opacity change, so the main heading still
+   counts as painted straight away for page-speed scores) */
+@keyframes rd-rise {
+  from { transform: translate3d(0, 22px, 0); }
+  to   { transform: none; }
+}
+@keyframes rd-settle {
+  from { transform: scale(1.06); }
+  to   { transform: scale(1); }
+}
+@keyframes rd-fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.rd-hero .rd-hero-text-col > h1 { animation: rd-rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.rd-hero .rd-hero-text-col > p { animation: rd-rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
+.rd-hero .rd-button-grid { animation: rd-rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both, rd-fade 0.8s ease 0.2s both; }
+.rd-hero figure { overflow: hidden; border-radius: 0.75rem; }
+.rd-hero figure img { animation: rd-settle 1.6s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.rd-hero figcaption { animation: rd-fade 0.8s ease 0.5s both; }
+
+/* Hover lifts and image zoom */
+.rd-sector-card img { transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) !important; }
+.rd-sector-link:hover .rd-sector-card img { transform: scale(1.05); }
+.served-card,
+.role-group,
+.rd-team-page .process-flow div,
+.rd-testimonial-card,
+.rd-contact-card {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease !important;
+}
+@media (hover: hover) {
+  .served-card:hover,
+  .role-group:hover,
+  .rd-team-page .process-flow div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+  }
+  .rd-team-page .process-flow div:hover { border-color: #c89528; }
+  .rd-team-page .team-card img { transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+  .rd-team-page .team-card:hover img { transform: scale(1.04); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rd-reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .rd-hero *, .rd-hero figure img { animation: none !important; }
+  .rd-sector-link:hover .rd-sector-card img,
+  .rd-team-page .team-card:hover img { transform: none !important; }
+}
