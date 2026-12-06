@@ -5997,3 +5997,11 @@ footer { position: relative; }
 .rd-scroll-progress { background: var(--rd-divider) !important; }
 html body .rd-team-page .process-flow > div.rd-lit:last-child { border-color: #E5484D !important; box-shadow: 0 0 0 1px #E5484D, 0 14px 30px -14px rgba(229, 72, 77, 0.55) !important; }
 footer footer::before, .rd-footer footer::before { content: none !important; }
+/* Keep the header on one line on laptop screens */
+header nav a, header nav button, nav a { white-space: nowrap; }
+@media (max-width: 1365px) {
+  .header-social-icons a { margin-left: 4px !important; width: 28px !important; }
+  header .header-phone-text, nav a[href^="tel:"] { white-space: nowrap; }
+}
+@media (min-width: 1024px) and (max-width: 1239px) { header .header-social-icons, nav .header-social-icons { display: none !important; } }
+@media (min-width: 1024px) and (max-width: 1179px) { header nav .text-sm, nav a.text-sm { font-size: 13px !important; padding-left: 4px !important; padding-right: 4px !important; } }

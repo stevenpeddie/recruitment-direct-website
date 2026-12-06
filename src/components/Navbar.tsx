@@ -419,12 +419,13 @@ export default function Navbar() {
 
             <a
               href="tel:01324613198"
-              className="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-[#1e1e1e] hover:text-[#0A7CFF] transition-colors"
+              aria-label="Call 01324 613198"
+              className="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-[#1e1e1e] hover:text-[#000] transition-colors"
             >
               <div className="w-8 h-8 rounded-lg bg-[#1e1e1e]/10 flex items-center justify-center text-[#1e1e1e]">
                 <Phone className="w-4 h-4" />
               </div>
-              <span className="font-bold text-[#1e1e1e] tracking-tight">01324 613198</span>
+              <span className="font-bold text-[#1e1e1e] tracking-tight whitespace-nowrap hidden xl:inline">01324 613198</span>
             </a>
 
             <Link
