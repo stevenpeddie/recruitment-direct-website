@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/talent-acquisition-consultancy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     type: "website",
     title: "Talent Acquisition Consultancy | Recruitment Direct UK",
     description:

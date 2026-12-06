@@ -70,7 +70,8 @@ export default function SupplierVerificationFormPage() {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(supplierData),
+        // Send every field on the form, including services and insurance.
+        body: JSON.stringify({ ...rawData, ...supplierData }),
       });
 
       if (!response.ok) {
@@ -144,6 +145,8 @@ export default function SupplierVerificationFormPage() {
                   <input
                     type="text"
                     name="country"
+                    aria-label="Country"
+                    tabIndex={-1}
                     value={selectedCountry}
                     required
                     style={{ position: "absolute", width: 0, height: 0, opacity: 0, pointerEvents: "none" }}
@@ -562,7 +565,7 @@ export default function SupplierVerificationFormPage() {
         }
 
         .custom-select-trigger .placeholder-text {
-          color: #777777;
+          color: #666666;
         }
 
         .custom-select-trigger .selected-text {

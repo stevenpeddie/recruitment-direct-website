@@ -26,22 +26,6 @@ export default function AIVerifyCISPage() {
       additionalNotes: (document.getElementById('additionalNotes') as HTMLTextAreaElement).value
     };
 
-    const consultantEmail = `
-NEW CIS SUBCONTRACTOR VERIFICATION REQUEST
-
-Subcontractor Name: ${formData.subcontractorName}
-Trading Name: ${formData.tradingName}
-Business Type: ${formData.businessType}
-UTR Number: ${formData.utrNumber}
-National Insurance No (NINO): ${formData.nino}
-Company Registration No: ${formData.companyNumber}
-
-Main Contact Name: ${formData.contactName}
-Phone Number: ${formData.phoneNumber}
-Email Address: ${formData.emailAddress}
-
-Additional Notes: ${formData.additionalNotes}
-`;
 
     try {
       const response = await fetch("/api/ai-verify-cis", {
@@ -49,11 +33,7 @@ Additional Notes: ${formData.additionalNotes}
         headers: {
           "Content-Type": "application/json"
         },
-        body: JSON.stringify({
-          to: "consultant@rd1.co.uk",
-          subject: "New CIS Subcontractor Verification Request",
-          message: consultantEmail
-        })
+        body: JSON.stringify(formData)
       });
 
       const data = await response.json();

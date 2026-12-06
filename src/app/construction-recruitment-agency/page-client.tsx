@@ -68,7 +68,7 @@ export default function ConstructionAgencyPage() {
           <div className="lg:col-span-8">
             {/* Hero Section */}
             <section className="mb-6">
-              <span className="inline-block mb-3 px-3 py-1 bg-[#E8F7F0] text-[#c9ced6] border border-[#3EB489]/40/50 rounded-full text-xs font-semibold uppercase tracking-wider">
+              <span className="inline-block mb-3 px-3 py-1 bg-[#E8F7F0] text-[#0A0A0A] border border-[#3EB489]/40 rounded-full text-xs font-semibold uppercase tracking-wider">
                 Trusted Construction Recruitment Since 2006
               </span>
 

@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description: "Find temporary, contract and permanent recruitment coverage by country, town or city. RD1 recruits from its Linlithgow office.",
   alternates: { canonical: "https://rd1.co.uk/locations" },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Recruitment Coverage Across the UK & Ireland | RD1",
     description: "Find temporary, contract and permanent recruitment coverage by country, town or city. RD1 recruits from its Linlithgow office.",
     url: "https://rd1.co.uk/locations",

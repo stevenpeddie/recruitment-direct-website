@@ -208,9 +208,8 @@ export const civilEngineering: SectorPageData = {
 
   title: 'Civil Engineering Recruitment Agency | Groundworks Staff',
   metaDescription:
-    'Civil engineering recruitment agency supplying groundworkers, site ' +
-    'engineers, plant operators and project staff across the UK. Temporary, ' +
-    'contract and permanent.',
+    'Civil engineering recruitment agency for groundworkers, site engineers, ' +
+    'plant operators and project staff across the UK. Temporary or permanent.',
   h1: 'Civil Engineering Recruitment Agency',
 
   intro: [

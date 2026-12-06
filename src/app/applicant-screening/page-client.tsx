@@ -30,7 +30,7 @@ const aiFeatures = [
   },
   {
     title: "Ask Steve Widget",
-    description: "An interactive, intelligent chat assistant built on our proprietary database to answer candidate questions and screen applications in real time.",
+    description: "Answers common candidate questions at any hour and passes every application to our consultants for review.",
     link: "#",
     icon: Bot,
     isTrigger: true,

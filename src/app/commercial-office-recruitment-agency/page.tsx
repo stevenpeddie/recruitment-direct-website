@@ -3,7 +3,7 @@ import SectorPage from "@/components/SectorPage";
 import { commercialOffice } from "@/data/sectorPages";
 
 const DESCRIPTION =
-  "Recruitment Direct UK supplies temporary, contract and permanent office administrators, receptionists, customer service, accounts and payroll staff across the UK.";
+  "Temporary, contract and permanent office administrators, receptionists, customer service, accounts and payroll staff across the UK from Recruitment Direct UK.";
 
 export const metadata: Metadata = {
   title: "Commercial & Office Recruitment Agency | RDUK",

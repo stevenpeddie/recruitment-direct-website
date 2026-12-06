@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "https://rd1.co.uk/whistleblowing-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Whistleblowing Policy | Recruitment Direct UK",
     description:
       "How to raise a concern about malpractice or wrongdoing at Recruitment Direct UK Ltd, protected under the Public Interest Disclosure Act 1998.",

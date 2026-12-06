@@ -39,7 +39,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!loc) return {};
 
   const url = `${SITE}/locations/${loc.country}/${loc.slug}`;
-  const title = `Recruitment Agency in ${loc.name} | Hire Staff | RD1`;
+  const fullTitle = `Recruitment Agency in ${loc.name} | Hire Staff | RD1`;
+  // Keep titles short enough to show in full in Google results.
+  const title = fullTitle.length > 60 ? `Recruitment Agency in ${loc.name} | RD1` : fullTitle;
   const { description } = localEmployerContent(loc);
 
   return {

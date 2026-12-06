@@ -135,7 +135,7 @@ export default function VerifySupplierPage() {
             transition={{ delay: 0.3 }}
             className="flex flex-wrap gap-4 justify-center"
           >
-            <a href="/chatbot" className="btn-ai-cta">
+            <a href="/verify-supplier-form" className="btn-ai-cta">
               Start Verification
             </a>
             {/* <a href="/#contact" className="btn-metallic">

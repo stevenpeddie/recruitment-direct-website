@@ -9,14 +9,15 @@ const DPIA_APPROVAL_DATE = "4 November 2026";
 export const metadata: Metadata = {
   title: "Automated Decision-Making Policy | RDUK",
   description:
-    "How Recruitment Direct UK Ltd uses technology-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on automated tools in recruitment.",
+    "How Recruitment Direct UK uses screening tools responsibly, with hiring decisions made by people, in line with UK GDPR and ICO guidance.",
   alternates: {
     canonical: "https://rd1.co.uk/automated-decision-making-policy",
   },
   openGraph: {
+    images: [{ url: "https://rd1.co.uk/images/og-image.png", width: 1200, height: 630, alt: "Recruitment Direct UK" }],
     title: "Automated Decision-Making Policy | RDUK",
     description:
-      "How Recruitment Direct UK Ltd uses technology-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on automated tools in recruitment.",
+      "How Recruitment Direct UK uses screening tools responsibly, with hiring decisions made by people, in line with UK GDPR and ICO guidance.",
     url: "https://rd1.co.uk/automated-decision-making-policy",
     type: "website",
     siteName: "Recruitment Direct UK Ltd",
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Automated Decision-Making Policy | RDUK",
-    description: "How Recruitment Direct UK Ltd uses technology-assisted tools responsibly in candidate screening, in line with UK GDPR and ICO guidance on automated tools in recruitment.",
+    description: "How Recruitment Direct UK uses screening tools responsibly, with hiring decisions made by people, in line with UK GDPR and ICO guidance.",
   },
 };
 

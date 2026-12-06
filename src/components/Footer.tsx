@@ -79,15 +79,15 @@ export default function Footer() {
       items: [
         { name: "Framework & Tender Compliance", link: "/framework-and-tender-compliance" },
         { name: "Modern Slavery Policy", link: "/modern-slavery-policy" },
-        { name: "Equality & Diversity Policy", link: "/equality-diversity-policy" },
+        { name: "Equality & Diversity Policy", link: "/equality-diversity-inclusion-policy" },
         { name: "Anti-Harassment & Sexual Harassment Policy", link: "/anti-harassment-sexual-harassment-policy" },
         { name: "Health & Safety Policy", link: "/health-safety-policy" },
         { name: "Lone Working Policy", link: "/lone-working-policy" },
         { name: "Risk Management Policy", link: "/risk-management-policy" },
         { name: "Supplier & Subcontractor Policy", link: "/supplier-subcontractor-due-diligence-policy" },
         { name: "Carbon Reduction Plan", link: "/carbon-reduction-plan" },
-        { name: "Environmental & Carbon Policy", link: "/environmental-carbon-policy" },
-        { name: "Anti-Bribery Policy", link: "/anti-bribery-policy" },
+        { name: "Environmental & Sustainability Policy", link: "/environmental-sustainability-policy" },
+        { name: "Anti-Bribery Policy", link: "/anti-bribery-corruption-policy" },
         { name: "Whistleblowing Policy", link: "/whistleblowing-policy" },
         { name: "Data Protection & GDPR Policy", link: "/data-protection-gdpr-policy" },
       ]
@@ -114,7 +114,7 @@ export default function Footer() {
         { name: "Human Review Policy", link: "/human-review-statement" },
         { name: "Screening Fairness & Bias Statement", link: "/bias-fairness-statement" },
         { name: "Hire Now Statement", link: "/hire-now-statement" },
-        { name: "Automated Screening Call Statement", link: "/screening-call-statement" },
+        { name: "Screening Call Statement", link: "/screening-call-statement" },
       ]
     },
     {
@@ -132,7 +132,7 @@ export default function Footer() {
       items: [
         { name: "National Minimum Wage & Holiday Pay Policy", link: "/national-minimum-wage-holiday-pay-policy" },
         { name: "Working Time Regulations Policy", link: "/working-time-regulations-policy" },
-        { name: "AWR Policy", link: "/awr-policy" },
+        { name: "AWR Policy", link: "/awr-compliance-statement" },
         { name: "Right to Work Policy", link: "/right-to-work-policy" },
         { name: "TUPE Policy", link: "/tupe-policy" },
         { name: "Umbrella Company Policy", link: "/umbrella-company-policy" },
