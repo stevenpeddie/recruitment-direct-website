@@ -6,7 +6,6 @@ import {
   Clock,
   ShieldCheck,
   CheckCircle,
-  UserCheck,
   FileText,
   UserCheck,
   Users,
