@@ -1142,8 +1142,8 @@ export default function UKCoverageMap({ isEmbed = true }: UKCoverageMapProps) {
             <div className={`nationwide-cta mt-16 ${!isEmbed ? "hidden lg:block" : ""}`}>
               <div className="nationwide-divider" />
               <span className="nationwide-heading">Nationwide Recruitment</span>
-              <a href="tel:03450678022" className="nationwide-phone">
-                0345 067 8022
+              <a href="tel:01324613198" className="nationwide-phone">
+                01324 613198
               </a>
               {/* <div className="mt-4 mb-4">
                 <Link href="/locations/scotland/falkirk" className="text-[#D4AF37] hover:underline font-bold text-sm tracking-wider uppercase">
