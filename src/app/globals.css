@@ -5607,7 +5607,7 @@ h2.rd-reveal { transform: translate3d(0, 40px, 0) !important; }
   --rd-mint: #3EB489;
   --rd-blue: #0A7CFF;
   --rd-blue-deep: #0A0A0A;
-  --rd-red: #E63946;
+  --rd-red: #E5484D;
   --rd-navy: #0A0A0A;
 }
 
@@ -5628,7 +5628,7 @@ html body .rd-contact-card-btn.rd-btn-gold,
   background: #0A0A0A !important;
   background-image: none !important;
   border: 2px solid #ffffff !important;
-  box-shadow: 0 0 0 1.5px #3EB489, 0 6px 16px -8px rgba(0, 0, 0, 0.45) !important;
+  box-shadow: 0 0 0 1.5px #2EC4A0, 0 6px 16px -8px rgba(0, 0, 0, 0.45) !important;
   text-shadow: none !important;
 }
 html body .rd-btn-gold *, html body .btn-gold * { color: #ffffff !important; }
@@ -5656,12 +5656,12 @@ html body .rd-btn-gold:hover, html body .btn-gold:hover,
   background: #0A0A0A !important;
   color: #ffffff !important;
   transform: translateY(-2px) !important;
-  box-shadow: 0 0 0 1.5px #3EB489, 0 0 22px -2px rgba(62, 180, 137, 0.55), 0 14px 28px -12px rgba(0, 0, 0, 0.6) !important;
+  box-shadow: 0 0 0 1.5px #2EC4A0, 0 0 22px -2px rgba(46, 196, 160, 0.55), 0 14px 28px -12px rgba(0, 0, 0, 0.6) !important;
 }
 html body .rd-btn-outline:hover, html body .rd-contact-card-btn:not(.rd-btn-gold):hover {
   background: #ffffff !important;
   color: #0A0A0A !important;
-  border-color: #3EB489 !important;
+  border-color: #2EC4A0 !important;
   transform: translateY(-2px) !important;
   box-shadow: 0 14px 28px -14px rgba(0, 0, 0, 0.45) !important;
 }
@@ -5697,7 +5697,7 @@ html body button:active {
 /* ---------- Scroll progress: one thin blue line ---------- */
 .rd-scroll-progress {
   position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 9999;
-  pointer-events: none; background: #3EB489;
+  pointer-events: none; background: #2EC4A0;
   transform-origin: 0 50%; transform: scaleX(0); display: none;
 }
 @supports (animation-timeline: scroll()) {
@@ -5738,7 +5738,7 @@ html body button:active {
 
 /* ---------- Figures band: dark navy, white figures, slim blue rule ---------- */
 .rd-stats { position: relative; background: #0A0A0A; color: #ffffff; padding: 64px 24px 0; overflow: hidden; }
-.rd-stats::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: #3EB489; }
+.rd-stats::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: #2EC4A0; }
 .rd-stats-grid { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .rd-stat { text-align: center; padding: 8px 16px 44px; border-right: 1px solid rgba(255, 255, 255, 0.1); }
 .rd-stat:last-child { border-right: none; }
@@ -5752,7 +5752,7 @@ html body button:active {
 .rd-stat-label { margin-top: 12px; font-size: 15px; font-weight: 500; color: #b9c2cf; }
 .rd-stat-label::after {
   content: ""; display: block; width: 32px; height: 2px; margin: 14px auto 0;
-  background: #3EB489; transform: scaleX(0);
+  background: #2EC4A0; transform: scaleX(0);
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.1s;
 }
 .rd-stats.is-live .rd-stat-label::after { transform: scaleX(1); }
@@ -5777,7 +5777,7 @@ html body button:active {
 }
 .rd-marquee-item::before {
   content: ""; width: 6px; height: 6px; margin-right: 16px; border-radius: 50%;
-  background: #3EB489;
+  background: #2EC4A0;
 }
 @keyframes rd-marquee { to { transform: translate3d(-50%, 0, 0); } }
 
@@ -5840,17 +5840,17 @@ html body button.rd-nav-chevron:hover {
 /* --- Mint green as the accent line colour; text stays solid --- */
 html body .rd-team-page .team-card span { color: #3a3a3a !important; }
 html body .rd-testimonials-section .rd-testimonial-card h3 { color: #0A0A0A !important; -webkit-text-fill-color: #0A0A0A !important; }
-html body .rd-team-page .benefit-card { border-top: 3px solid #3EB489 !important; }
-html body .rd-testimonials-section .rd-testimonial-card { border-top: 3px solid #3EB489 !important; }
-.rd-hero-photo { box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(62, 180, 137, 0.35) !important; }
-.rd-hero-photo::before { content: ""; position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: #3EB489; z-index: 2; transform-origin: left; animation: rd-line-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both; }
+html body .rd-team-page .benefit-card { border-top: 3px solid #2EC4A0 !important; }
+html body .rd-testimonials-section .rd-testimonial-card { border-top: 3px solid #2EC4A0 !important; }
+.rd-hero-photo { box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(46, 196, 160, 0.35) !important; }
+.rd-hero-photo::before { content: ""; position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: #2EC4A0; z-index: 2; transform-origin: left; animation: rd-line-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both; }
 @keyframes rd-line-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
 /* --- Hero: headline words rise in one after another --- */
 .rd-hero .rd-hero-text-col > h1.rd-kinetic { animation: none !important; }
 .rd-kinetic .rd-word { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
 .rd-kinetic .rd-word > span { display: inline-block; transform-origin: 0 100%; animation: rd-word-up 0.5s cubic-bezier(0.2, 0.9, 0.1, 1) both; }
-.rd-kinetic::after { content: ""; display: block; width: 96px; height: 4px; margin-top: 14px; background: #3EB489; transform-origin: left; animation: rd-line-in 0.5s cubic-bezier(0.2, 0.9, 0.1, 1) 0.55s both; }
+.rd-kinetic::after { content: ""; display: block; width: 96px; height: 4px; margin-top: 14px; background: #2EC4A0; transform-origin: left; animation: rd-line-in 0.5s cubic-bezier(0.2, 0.9, 0.1, 1) 0.55s both; }
 @media (max-width: 1023px) { .rd-kinetic::after { margin-left: auto; margin-right: auto; transform-origin: center; } }
 @keyframes rd-word-up { from { transform: translate3d(0, 110%, 0) rotate(6deg); } to { transform: none; } }
 
@@ -5863,7 +5863,7 @@ html body .rd-testimonials-section .rd-testimonial-card { border-top: 3px solid 
 .rd-ticker-window { display: inline-block; overflow: hidden; vertical-align: bottom; height: 1.4em; }
 .rd-ticker-word {
   display: inline-block; color: #0A0A0A; font-weight: 800;
-  border-bottom: 3px solid #3EB489;
+  border-bottom: 3px solid #2EC4A0;
   animation: rd-ticker-in 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 @keyframes rd-ticker-in { from { transform: translate3d(0, 100%, 0); opacity: 0; } to { transform: none; opacity: 1; } }
@@ -5907,7 +5907,7 @@ html body .rd-revealed .rd-sector-card img { transform: scale(1) !important; tra
 .rd-stat-ring { display: block; width: 150px; height: 150px; margin: 0 auto -118px; transform: rotate(-90deg); }
 .rd-ring-track { fill: none; stroke: rgba(255, 255, 255, 0.1); stroke-width: 4; }
 .rd-ring-fill {
-  fill: none; stroke: #3EB489; stroke-width: 6; stroke-linecap: round;
+  fill: none; stroke: #2EC4A0; stroke-width: 6; stroke-linecap: round;
   stroke-dasharray: 100; stroke-dashoffset: 100;
   transition: stroke-dashoffset 0.55s cubic-bezier(0.33, 1, 0.68, 1);
 }
@@ -5926,7 +5926,7 @@ html body .rd-revealed .rd-sector-card img { transform: scale(1) !important; tra
 /* Process steps light up in sequence */
 html body .rd-team-page .process-flow > div { transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease !important; }
 html body .rd-team-page .process-flow > div.rd-lit { background: #0A0A0A !important; color: #ffffff !important; border-color: #0A0A0A !important; animation: rd-step-pop 0.45s cubic-bezier(0.16, 1, 0.3, 1); box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.55) !important; }
-html body .rd-team-page .process-flow > div.rd-lit:not(:last-child)::after { color: #3EB489 !important; }
+html body .rd-team-page .process-flow > div.rd-lit:not(:last-child)::after { color: #2EC4A0 !important; }
 @keyframes rd-step-pop { 0% { transform: scale(1); } 45% { transform: scale(1.08); } 100% { transform: scale(1); } }
 
 @media (prefers-reduced-motion: reduce) {
@@ -5943,23 +5943,23 @@ html body .rd-team-page .process-flow > div.rd-lit:not(:last-child)::after { col
 .rd-stats { background: #050505 !important; }
 .rd-stats::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
-  background: #3EB489; opacity: 0.6; transform-origin: left; transform: scaleX(0);
+  background: #2EC4A0; opacity: 0.6; transform-origin: left; transform: scaleX(0);
   transition: transform 0.8s cubic-bezier(0.2, 0.9, 0.1, 1) 0.2s;
 }
 .rd-stats.is-live::after { transform: scaleX(1); }
-.rd-stats.is-live .rd-ring-fill { filter: drop-shadow(0 0 6px rgba(62, 180, 137, 0.7)); }
-.rd-stat { border-right-color: rgba(62, 180, 137, 0.18) !important; }
-html body .rd-team-page .process-flow > div.rd-lit { border-color: #3EB489 !important; box-shadow: 0 0 0 1px #3EB489, 0 14px 30px -14px rgba(62, 180, 137, 0.6) !important; }
+.rd-stats.is-live .rd-ring-fill { filter: drop-shadow(0 0 6px rgba(46, 196, 160, 0.7)); }
+.rd-stat { border-right-color: rgba(46, 196, 160, 0.18) !important; }
+html body .rd-team-page .process-flow > div.rd-lit { border-color: #2EC4A0 !important; box-shadow: 0 0 0 1px #2EC4A0, 0 14px 30px -14px rgba(46, 196, 160, 0.6) !important; }
 html body .rd-team-page .benefit-card, html body .rd-testimonials-section .rd-testimonial-card, html body .rd-team-page .team-card {
   transition: transform 0.3s cubic-bezier(0.2, 0.9, 0.1, 1), box-shadow 0.3s ease, border-color 0.3s ease !important;
 }
 html body .rd-team-page .benefit-card:hover, html body .rd-testimonials-section .rd-testimonial-card:hover, html body .rd-team-page .team-card:hover {
-  transform: translateY(-6px) !important; border-color: #3EB489 !important;
-  box-shadow: 0 0 0 1px #3EB489, 0 22px 40px -22px rgba(62, 180, 137, 0.55) !important;
+  transform: translateY(-6px) !important; border-color: #2EC4A0 !important;
+  box-shadow: 0 0 0 1px #2EC4A0, 0 22px 40px -22px rgba(46, 196, 160, 0.55) !important;
 }
 .rd-sector-card { transition: box-shadow 0.3s ease !important; }
-.rd-sector-link:hover .rd-sector-card { box-shadow: 0 0 0 2px #3EB489, 0 28px 50px -24px rgba(0, 0, 0, 0.7) !important; }
-html body .rd-team-page .contact-strip { background: #050505 !important; border-top: 2px solid #3EB489 !important; }
+.rd-sector-link:hover .rd-sector-card { box-shadow: 0 0 0 2px #2EC4A0, 0 28px 50px -24px rgba(0, 0, 0, 0.7) !important; }
+html body .rd-team-page .contact-strip { background: #050505 !important; border-top: 2px solid #2EC4A0 !important; }
 html body .rd-team-page .contact-strip strong { color: #ffffff !important; }
 .rd-ticker-word { color: #0A0A0A !important; }
 
@@ -5967,7 +5967,7 @@ html body .rd-team-page .contact-strip strong { color: #ffffff !important; }
 .rd-ticker { white-space: nowrap !important; font-size: clamp(17px, 4.6vw, 22px) !important; line-height: 1.4 !important; }
 .rd-ticker-window { display: inline-block; height: 1.4em; line-height: 1.4em; vertical-align: top; overflow: hidden; min-width: 7.2em; text-align: left; }
 @media (max-width: 1023px) { .rd-ticker-window { min-width: 0; } }
-.rd-ticker-word { line-height: 1.4em; border-bottom: none !important; box-shadow: inset 0 -3px 0 #3EB489; }
+.rd-ticker-word { line-height: 1.4em; border-bottom: none !important; box-shadow: inset 0 -3px 0 #2EC4A0; }
 
 /* Social icons in their own brand colours everywhere */
 html body a[href*="linkedin.com"] svg, html body a[href*="linkedin.com"] svg path { fill: #0A66C2 !important; }
@@ -5975,3 +5975,25 @@ html body a[href*="facebook.com"] svg, html body a[href*="facebook.com"] svg pat
 html body a[href*="wa.me"] svg, html body a[href*="wa.me"] svg path { fill: #25D366 !important; }
 html body a[href*="instagram.com"] svg, html body a[href*="instagram.com"] svg path { fill: #E4405F !important; }
 .header-social-icons a svg { width: 19px !important; height: 19px !important; }
+
+/* Signature divider, taken from the Recruitment Direct assignment documents:
+   one line split blue 62% / mint 24% / amber 9% / red 5%. Used full-width
+   between sections and as a short underline under headings. */
+:root { --rd-divider: linear-gradient(90deg, #1F6FEB 0 62%, #2EC4A0 62% 86%, #F5A524 86% 95%, #E5484D 95% 100%); }
+.rd-team-page .process h2::after, .rd-team-page .benefits h2::after, .rd-sectors h2::after,
+.rd-kinetic::after, .rd-stat-label::after,
+html body .rd-testimonials-section .rd-heading-line {
+  background: var(--rd-divider) !important; height: 4px !important; border-radius: 0 !important;
+}
+.rd-stats::before { height: 5px !important; background: var(--rd-divider) !important; z-index: 2; }
+html body .rd-team-page .contact-strip { border-top: none !important; position: relative; }
+html body .rd-team-page .contact-strip::before,
+footer::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: var(--rd-divider); z-index: 2;
+}
+footer { position: relative; }
+.rd-scroll-progress { height: 4px !important; }
+.rd-marquee-item:nth-child(even)::before { background: #E5484D !important; }
+.rd-scroll-progress { background: var(--rd-divider) !important; }
+html body .rd-team-page .process-flow > div.rd-lit:last-child { border-color: #E5484D !important; box-shadow: 0 0 0 1px #E5484D, 0 14px 30px -14px rgba(229, 72, 77, 0.55) !important; }
+footer footer::before, .rd-footer footer::before { content: none !important; }

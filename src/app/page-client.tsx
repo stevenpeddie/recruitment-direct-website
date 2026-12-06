@@ -128,7 +128,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           }
           .rd-hero .rd-btn-outline:hover {
             background: transparent !important;
-            border-color: #3EB489 !important;
+            border-color: #2EC4A0 !important;
             color: #121212 !important;
           }
           .rd-sector-card {
@@ -489,10 +489,10 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           --rd-dark: #111111;
           --rd-white: #ffffff;
           --rd-offwhite: #f8f6f1;
-          --rd-gold: #3EB489;
-          --rd-gold-light: #3EB489;
+          --rd-gold: #2EC4A0;
+          --rd-gold-light: #2EC4A0;
           --rd-gold-dark: #0B63CE;
-          --rd-border: #3EB489;
+          --rd-border: #2EC4A0;
           --rd-text: #171717;
           --rd-muted: #555555;
         }
@@ -909,7 +909,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
         :root {
           --rd-black: #111111;
           --rd-grey: #646464;
-          --rd-brass: #3EB489;
+          --rd-brass: #2EC4A0;
           --rd-border: #e8e8e8;
           --rd-white: #ffffff;
         }
