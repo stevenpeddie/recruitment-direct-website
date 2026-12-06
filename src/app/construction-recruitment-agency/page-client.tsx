@@ -574,7 +574,7 @@ export default function ConstructionAgencyPage() {
                 Recruitment Direct UK Ltd combines experienced recruitment consultants with a well-maintained candidate database to help construction businesses recruit skilled professionals quickly across the UK and Republic of Ireland.
               </p>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
                 {[
                   { num: "1", desc: "Submit your vacancy using Hire Now or contact our recruitment team." },
                   { num: "2", desc: "We search our candidate database to identify suitable construction professionals." },

@@ -5628,7 +5628,7 @@ html body .rd-contact-card-btn.rd-btn-gold,
   background: #0A0A0A !important;
   background-image: none !important;
   border: 2px solid #ffffff !important;
-  box-shadow: 0 0 0 1.5px #2EC4A0, 0 6px 16px -8px rgba(0, 0, 0, 0.45) !important;
+  box-shadow: 0 0 0 1.5px #5EEBB4, 0 6px 16px -8px rgba(0, 0, 0, 0.45) !important;
   text-shadow: none !important;
 }
 html body .rd-btn-gold *, html body .btn-gold * { color: #ffffff !important; }
@@ -5656,12 +5656,12 @@ html body .rd-btn-gold:hover, html body .btn-gold:hover,
   background: #0A0A0A !important;
   color: #ffffff !important;
   transform: translateY(-2px) !important;
-  box-shadow: 0 0 0 1.5px #2EC4A0, 0 0 22px -2px rgba(46, 196, 160, 0.55), 0 14px 28px -12px rgba(0, 0, 0, 0.6) !important;
+  box-shadow: 0 0 0 1.5px #5EEBB4, 0 0 22px -2px rgba(94, 235, 180, 0.55), 0 14px 28px -12px rgba(0, 0, 0, 0.6) !important;
 }
 html body .rd-btn-outline:hover, html body .rd-contact-card-btn:not(.rd-btn-gold):hover {
   background: #ffffff !important;
   color: #0A0A0A !important;
-  border-color: #2EC4A0 !important;
+  border-color: #5EEBB4 !important;
   transform: translateY(-2px) !important;
   box-shadow: 0 14px 28px -14px rgba(0, 0, 0, 0.45) !important;
 }
@@ -5697,7 +5697,7 @@ html body button:active {
 /* ---------- Scroll progress: one thin blue line ---------- */
 .rd-scroll-progress {
   position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 9999;
-  pointer-events: none; background: #2EC4A0;
+  pointer-events: none; background: #5EEBB4;
   transform-origin: 0 50%; transform: scaleX(0); display: none;
 }
 @supports (animation-timeline: scroll()) {
@@ -5738,7 +5738,7 @@ html body button:active {
 
 /* ---------- Figures band: dark navy, white figures, slim blue rule ---------- */
 .rd-stats { position: relative; background: #0A0A0A; color: #ffffff; padding: 64px 24px 0; overflow: hidden; }
-.rd-stats::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: #2EC4A0; }
+.rd-stats::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: #5EEBB4; }
 .rd-stats-grid { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .rd-stat { text-align: center; padding: 8px 16px 44px; border-right: 1px solid rgba(255, 255, 255, 0.1); }
 .rd-stat:last-child { border-right: none; }
@@ -5752,7 +5752,7 @@ html body button:active {
 .rd-stat-label { margin-top: 12px; font-size: 15px; font-weight: 500; color: #b9c2cf; }
 .rd-stat-label::after {
   content: ""; display: block; width: 32px; height: 2px; margin: 14px auto 0;
-  background: #2EC4A0; transform: scaleX(0);
+  background: #5EEBB4; transform: scaleX(0);
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.1s;
 }
 .rd-stats.is-live .rd-stat-label::after { transform: scaleX(1); }
@@ -5777,7 +5777,7 @@ html body button:active {
 }
 .rd-marquee-item::before {
   content: ""; width: 6px; height: 6px; margin-right: 16px; border-radius: 50%;
-  background: #2EC4A0;
+  background: #5EEBB4;
 }
 @keyframes rd-marquee { to { transform: translate3d(-50%, 0, 0); } }
 
@@ -5840,17 +5840,17 @@ html body button.rd-nav-chevron:hover {
 /* --- Mint green as the accent line colour; text stays solid --- */
 html body .rd-team-page .team-card span { color: #3a3a3a !important; }
 html body .rd-testimonials-section .rd-testimonial-card h3 { color: #0A0A0A !important; -webkit-text-fill-color: #0A0A0A !important; }
-html body .rd-team-page .benefit-card { border-top: 3px solid #2EC4A0 !important; }
-html body .rd-testimonials-section .rd-testimonial-card { border-top: 3px solid #2EC4A0 !important; }
-.rd-hero-photo { box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(46, 196, 160, 0.35) !important; }
-.rd-hero-photo::before { content: ""; position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: #2EC4A0; z-index: 2; transform-origin: left; animation: rd-line-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both; }
+html body .rd-team-page .benefit-card { border-top: 3px solid #5EEBB4 !important; }
+html body .rd-testimonials-section .rd-testimonial-card { border-top: 3px solid #5EEBB4 !important; }
+.rd-hero-photo { box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(94, 235, 180, 0.35) !important; }
+.rd-hero-photo::before { content: ""; position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: #5EEBB4; z-index: 2; transform-origin: left; animation: rd-line-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both; }
 @keyframes rd-line-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
 /* --- Hero: headline words rise in one after another --- */
 .rd-hero .rd-hero-text-col > h1.rd-kinetic { animation: none !important; }
 .rd-kinetic .rd-word { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
 .rd-kinetic .rd-word > span { display: inline-block; transform-origin: 0 100%; animation: rd-word-up 0.5s cubic-bezier(0.2, 0.9, 0.1, 1) both; }
-.rd-kinetic::after { content: ""; display: block; width: 96px; height: 4px; margin-top: 14px; background: #2EC4A0; transform-origin: left; animation: rd-line-in 0.5s cubic-bezier(0.2, 0.9, 0.1, 1) 0.55s both; }
+.rd-kinetic::after { content: ""; display: block; width: 96px; height: 4px; margin-top: 14px; background: #5EEBB4; transform-origin: left; animation: rd-line-in 0.5s cubic-bezier(0.2, 0.9, 0.1, 1) 0.55s both; }
 @media (max-width: 1023px) { .rd-kinetic::after { margin-left: auto; margin-right: auto; transform-origin: center; } }
 @keyframes rd-word-up { from { transform: translate3d(0, 110%, 0) rotate(6deg); } to { transform: none; } }
 
@@ -5863,7 +5863,7 @@ html body .rd-testimonials-section .rd-testimonial-card { border-top: 3px solid 
 .rd-ticker-window { display: inline-block; overflow: hidden; vertical-align: bottom; height: 1.4em; }
 .rd-ticker-word {
   display: inline-block; color: #0A0A0A; font-weight: 800;
-  border-bottom: 3px solid #2EC4A0;
+  border-bottom: 3px solid #5EEBB4;
   animation: rd-ticker-in 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 @keyframes rd-ticker-in { from { transform: translate3d(0, 100%, 0); opacity: 0; } to { transform: none; opacity: 1; } }
@@ -5907,7 +5907,7 @@ html body .rd-revealed .rd-sector-card img { transform: scale(1) !important; tra
 .rd-stat-ring { display: block; width: 150px; height: 150px; margin: 0 auto -118px; transform: rotate(-90deg); }
 .rd-ring-track { fill: none; stroke: rgba(255, 255, 255, 0.1); stroke-width: 4; }
 .rd-ring-fill {
-  fill: none; stroke: #2EC4A0; stroke-width: 6; stroke-linecap: round;
+  fill: none; stroke: #5EEBB4; stroke-width: 6; stroke-linecap: round;
   stroke-dasharray: 100; stroke-dashoffset: 100;
   transition: stroke-dashoffset 0.55s cubic-bezier(0.33, 1, 0.68, 1);
 }
@@ -5926,7 +5926,7 @@ html body .rd-revealed .rd-sector-card img { transform: scale(1) !important; tra
 /* Process steps light up in sequence */
 html body .rd-team-page .process-flow > div { transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease !important; }
 html body .rd-team-page .process-flow > div.rd-lit { background: #0A0A0A !important; color: #ffffff !important; border-color: #0A0A0A !important; animation: rd-step-pop 0.45s cubic-bezier(0.16, 1, 0.3, 1); box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.55) !important; }
-html body .rd-team-page .process-flow > div.rd-lit:not(:last-child)::after { color: #2EC4A0 !important; }
+html body .rd-team-page .process-flow > div.rd-lit:not(:last-child)::after { color: #5EEBB4 !important; }
 @keyframes rd-step-pop { 0% { transform: scale(1); } 45% { transform: scale(1.08); } 100% { transform: scale(1); } }
 
 @media (prefers-reduced-motion: reduce) {
@@ -5943,23 +5943,23 @@ html body .rd-team-page .process-flow > div.rd-lit:not(:last-child)::after { col
 .rd-stats { background: #050505 !important; }
 .rd-stats::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
-  background: #2EC4A0; opacity: 0.6; transform-origin: left; transform: scaleX(0);
+  background: #5EEBB4; opacity: 0.6; transform-origin: left; transform: scaleX(0);
   transition: transform 0.8s cubic-bezier(0.2, 0.9, 0.1, 1) 0.2s;
 }
 .rd-stats.is-live::after { transform: scaleX(1); }
-.rd-stats.is-live .rd-ring-fill { filter: drop-shadow(0 0 6px rgba(46, 196, 160, 0.7)); }
-.rd-stat { border-right-color: rgba(46, 196, 160, 0.18) !important; }
-html body .rd-team-page .process-flow > div.rd-lit { border-color: #2EC4A0 !important; box-shadow: 0 0 0 1px #2EC4A0, 0 14px 30px -14px rgba(46, 196, 160, 0.6) !important; }
+.rd-stats.is-live .rd-ring-fill { filter: drop-shadow(0 0 6px rgba(94, 235, 180, 0.7)); }
+.rd-stat { border-right-color: rgba(94, 235, 180, 0.18) !important; }
+html body .rd-team-page .process-flow > div.rd-lit { border-color: #5EEBB4 !important; box-shadow: 0 0 0 1px #5EEBB4, 0 14px 30px -14px rgba(94, 235, 180, 0.6) !important; }
 html body .rd-team-page .benefit-card, html body .rd-testimonials-section .rd-testimonial-card, html body .rd-team-page .team-card {
   transition: transform 0.3s cubic-bezier(0.2, 0.9, 0.1, 1), box-shadow 0.3s ease, border-color 0.3s ease !important;
 }
 html body .rd-team-page .benefit-card:hover, html body .rd-testimonials-section .rd-testimonial-card:hover, html body .rd-team-page .team-card:hover {
-  transform: translateY(-6px) !important; border-color: #2EC4A0 !important;
-  box-shadow: 0 0 0 1px #2EC4A0, 0 22px 40px -22px rgba(46, 196, 160, 0.55) !important;
+  transform: translateY(-6px) !important; border-color: #5EEBB4 !important;
+  box-shadow: 0 0 0 1px #5EEBB4, 0 22px 40px -22px rgba(94, 235, 180, 0.55) !important;
 }
 .rd-sector-card { transition: box-shadow 0.3s ease !important; }
-.rd-sector-link:hover .rd-sector-card { box-shadow: 0 0 0 2px #2EC4A0, 0 28px 50px -24px rgba(0, 0, 0, 0.7) !important; }
-html body .rd-team-page .contact-strip { background: #050505 !important; border-top: 2px solid #2EC4A0 !important; }
+.rd-sector-link:hover .rd-sector-card { box-shadow: 0 0 0 2px #5EEBB4, 0 28px 50px -24px rgba(0, 0, 0, 0.7) !important; }
+html body .rd-team-page .contact-strip { background: #050505 !important; border-top: 2px solid #5EEBB4 !important; }
 html body .rd-team-page .contact-strip strong { color: #ffffff !important; }
 .rd-ticker-word { color: #0A0A0A !important; }
 
@@ -5967,7 +5967,7 @@ html body .rd-team-page .contact-strip strong { color: #ffffff !important; }
 .rd-ticker { white-space: nowrap !important; font-size: clamp(17px, 4.6vw, 22px) !important; line-height: 1.4 !important; }
 .rd-ticker-window { display: inline-block; height: 1.4em; line-height: 1.4em; vertical-align: top; overflow: hidden; min-width: 7.2em; text-align: left; }
 @media (max-width: 1023px) { .rd-ticker-window { min-width: 0; } }
-.rd-ticker-word { line-height: 1.4em; border-bottom: none !important; box-shadow: inset 0 -3px 0 #2EC4A0; }
+.rd-ticker-word { line-height: 1.4em; border-bottom: none !important; box-shadow: inset 0 -3px 0 #5EEBB4; }
 
 /* Social icons in their own brand colours everywhere */
 html body a[href*="linkedin.com"] svg, html body a[href*="linkedin.com"] svg path { fill: #0A66C2 !important; }
@@ -5979,7 +5979,7 @@ html body a[href*="instagram.com"] svg, html body a[href*="instagram.com"] svg p
 /* Signature divider, taken from the Recruitment Direct assignment documents:
    one line split blue 62% / mint 24% / amber 9% / red 5%. Used full-width
    between sections and as a short underline under headings. */
-:root { --rd-divider: linear-gradient(90deg, #1F6FEB 0 62%, #2EC4A0 62% 86%, #F5A524 86% 95%, #E5484D 95% 100%); }
+:root { --rd-divider: linear-gradient(90deg, #1F6FEB 0 62%, #5EEBB4 62% 86%, #F5A524 86% 95%, #E5484D 95% 100%); }
 .rd-team-page .process h2::after, .rd-team-page .benefits h2::after, .rd-sectors h2::after,
 .rd-kinetic::after, .rd-stat-label::after,
 html body .rd-testimonials-section .rd-heading-line {
@@ -6005,3 +6005,63 @@ header nav a, header nav button, nav a { white-space: nowrap; }
 }
 @media (min-width: 1024px) and (max-width: 1239px) { header .header-social-icons, nav .header-social-icons { display: none !important; } }
 @media (min-width: 1024px) and (max-width: 1179px) { header nav .text-sm, nav a.text-sm { font-size: 13px !important; padding-left: 4px !important; padding-right: 4px !important; } }
+
+
+/* =====================================================================
+   BUTTONS (Steven, 6 Dec 2026, final rule): every button has the same
+   AI-blue rim. Black buttons on white backgrounds, white buttons on black.
+   ScrollReveal.tsx adds .rd-on-dark where the background is dark.
+   ===================================================================== */
+html body :is(main form button[type='submit'], .rd-btn, .btn, .btn-gold, .rd-btn-gold, .rd-btn-outline, .btn-primary, .btn-secondary, .btn-saas, .btn-ai-cta, .standard-cta-btn, .rd-contact-card-btn, nav a[href="/find-staff"], header a[href="/find-staff"]):not(.rd-faq-toggle) {
+  background: #0A0A0A !important; background-image: none !important;
+  color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;
+  border: 2px solid #0A7CFF !important;
+  box-shadow: 0 8px 18px -10px rgba(0, 0, 0, 0.45) !important;
+  filter: none !important; text-shadow: none !important;
+  white-space: nowrap !important;
+}
+html body :is(main form button[type='submit'], .rd-btn, .btn, .btn-gold, .rd-btn-gold, .rd-btn-outline, .btn-primary, .btn-secondary, .btn-saas, .btn-ai-cta, .standard-cta-btn, .rd-contact-card-btn):not(.rd-faq-toggle) * { color: inherit !important; -webkit-text-fill-color: inherit !important; }
+/* White buttons on dark backgrounds (footer is always dark) */
+html body a.rd-on-dark.rd-on-dark.rd-on-dark, html body button.rd-on-dark.rd-on-dark.rd-on-dark,
+html body footer.rd-footer a:is(.btn, .rd-btn, .rd-btn-gold, .btn-saas).btn-saas.btn-saas,
+html body footer.rd-footer :is(a, button):is(.btn, .rd-btn, .rd-btn-gold, .btn-saas, .btn-primary, .btn-secondary):not(.x1):not(.x2):not(.x3) {
+  background: #ffffff !important; color: #0A0A0A !important; -webkit-text-fill-color: #0A0A0A !important;
+  border: 2px solid #0A7CFF !important;
+}
+/* Hover: lift and a soft blue halo; colours stay the same */
+html body :is(.rd-tone, .rd-btn, .btn, .btn-gold, .rd-btn-gold, .rd-btn-outline, .btn-primary, .btn-secondary, .standard-cta-btn, .rd-contact-card-btn, nav a[href="/find-staff"]):hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 0 0 3px rgba(10, 124, 255, 0.18), 0 14px 26px -12px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* --- Mint: lighter, and used far less --- */
+html body .rd-team-page .benefit-card, html body .rd-testimonials-section .rd-testimonial-card { border-top: 1px solid #e8e8e8 !important; }
+html body .rd-team-page .benefit-card:hover, html body .rd-testimonials-section .rd-testimonial-card:hover, html body .rd-team-page .team-card:hover {
+  border-color: #e8e8e8 !important; box-shadow: 0 22px 40px -22px rgba(0, 0, 0, 0.35) !important;
+}
+.rd-sector-link:hover .rd-sector-card { box-shadow: 0 28px 50px -24px rgba(0, 0, 0, 0.7) !important; }
+html body .rd-team-page .process-flow > div.rd-lit, html body .rd-team-page .process-flow > div.rd-lit:last-child { border-color: #0A0A0A !important; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.45) !important; }
+.rd-hero-photo { box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.55) !important; }
+.rd-hero-photo::before { display: none !important; }
+html body .rd-team-page .team-card span::after, html body .rd-testimonials-section .rd-card-line { background: #e5e5e5 !important; }
+html body .rd-team-page .contact-strip div { border-color: rgba(255, 255, 255, 0.15) !important; }
+.rd-stats.is-live .rd-ring-fill { filter: none; }
+
+/* --- Longer divider lines under headings --- */
+.rd-team-page .process h2::after, .rd-team-page .benefits h2::after, .rd-sectors h2::after,
+html body .rd-testimonials-section .rd-heading-line { width: 220px !important; }
+.rd-kinetic::after { width: 260px !important; }
+.rd-stat-label::after { width: 90px !important; }
+
+/* --- Hero sub-line: plain and steady --- */
+.rd-hero-sub { margin: 14px 0 4px !important; font-size: clamp(17px, 2vw, 21px) !important; line-height: 1.4 !important; font-weight: 600 !important; color: #2a2a2a !important; animation: rd-fade-up 0.5s cubic-bezier(0.2, 0.9, 0.1, 1) 0.35s both; }
+
+/* --- Figures: mint ring fills, red ring orbits --- */
+.rd-ring-fill { stroke: #5EEBB4 !important; stroke-width: 5 !important; }
+.rd-ring-orbit { fill: none; stroke: #E5484D; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 22 78; opacity: 0; transform-origin: 60px 60px; }
+.rd-stats.is-live .rd-ring-orbit { opacity: 1; transition: opacity 0.3s ease 0.3s; animation: rd-orbit 2.4s linear infinite; }
+.rd-stats.is-live .rd-stat:nth-child(2) .rd-ring-orbit { animation-delay: -0.6s; }
+.rd-stats.is-live .rd-stat:nth-child(3) .rd-ring-orbit { animation-delay: -1.2s; }
+.rd-stats.is-live .rd-stat:nth-child(4) .rd-ring-orbit { animation-delay: -1.8s; }
+@keyframes rd-orbit { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .rd-ring-orbit { animation: none !important; } }

@@ -416,7 +416,7 @@ export default function EngineeringAgencyPage() {
                 Recruitment Direct UK Ltd follows a structured recruitment process designed to help engineering employers recruit efficiently while ensuring every vacancy receives the attention of an experienced recruitment consultant.
               </p>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
                 {[
                   { num: "01", desc: "Submit your vacancy online using Hire Now or contact our recruitment team." },
                   { num: "02", desc: "We review your vacancy, technical requirements, qualifications, experience and timescales." },

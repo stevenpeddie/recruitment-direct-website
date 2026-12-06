@@ -93,9 +93,37 @@ export default function ScrollReveal() {
     );
     document.querySelectorAll(".process-flow").forEach((f) => flowObserver.observe(f));
 
+    // Buttons: black on light backgrounds, white on dark ones. Work out which
+    // by looking at the first ancestor that paints a background.
+    const BUTTONS = "main form button[type='submit'], .rd-btn, .btn, .btn-gold, .rd-btn-gold, .rd-btn-outline, .btn-primary, .btn-secondary, .btn-saas, .btn-ai-cta, .standard-cta-btn, .rd-contact-card-btn, .rd-cta";
+    const isDark = (el: Element) => {
+      let node: Element | null = el.parentElement;
+      while (node && node !== document.documentElement) {
+        const cs = getComputedStyle(node);
+        const img = cs.backgroundImage;
+        if (img && img !== "none" && !/gradient/.test(img)) return true;
+        const source = img && /gradient/.test(img) ? img : cs.backgroundColor;
+        const m = source.match(/rgba?\(([^)]+)\)/);
+        if (m) {
+          const [r, g, b, a = "1"] = m[1].split(",").map((v) => v.trim());
+          if (Number(a) > 0.5) return (0.2126 * +r + 0.7152 * +g + 0.0722 * +b) / 255 < 0.45;
+        }
+        node = node.parentElement;
+      }
+      return false;
+    };
+    const tone = () => {
+      document.querySelectorAll<HTMLElement>(BUTTONS).forEach((b) => {
+        if (b.closest("nav, [role='dialog'], .rd-floating")) return;
+        b.classList.add("rd-tone");
+        b.classList.toggle("rd-on-dark", isDark(b));
+      });
+    };
+
     // Run after the page has painted, then once more for late content.
-    const t1 = window.setTimeout(prepare, 50);
-    const t2 = window.setTimeout(prepare, 1200);
+    const t1 = window.setTimeout(() => { prepare(); tone(); }, 50);
+    const t2 = window.setTimeout(() => { prepare(); tone(); }, 1200);
+    const t3 = window.setTimeout(tone, 3000);
 
     // 3D tilt on the sector image cards (desktop mouse only).
     const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
@@ -128,6 +156,7 @@ export default function ScrollReveal() {
     return () => {
       window.clearTimeout(t1);
       window.clearTimeout(t2);
+      window.clearTimeout(t3);
       cancelAnimationFrame(frame);
       document.removeEventListener("pointermove", onMove);
       document.removeEventListener("pointerout", onLeave);

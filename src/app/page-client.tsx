@@ -13,7 +13,6 @@ import oliaImg from "../../public/images/olia.webp";
 import { getSectorHref } from "@/lib/sectors";
 import LazyMount from "@/components/LazyMount";
 import StatsBand from "@/components/StatsBand";
-import SectorTicker from "@/components/SectorTicker";
 
 const HERO_WORDS = ["UK", "Staffing", "You", "Can", "Rely", "On"];
 
@@ -128,7 +127,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           }
           .rd-hero .rd-btn-outline:hover {
             background: transparent !important;
-            border-color: #2EC4A0 !important;
+            border-color: #5EEBB4 !important;
             color: #121212 !important;
           }
           .rd-sector-card {
@@ -262,7 +261,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                       </Fragment>
                     ))}
                   </h1>
-                  <SectorTicker />
+                  <p className="rd-hero-sub">Temporary, Contract and Permanent Staff Across the UK</p>
                   <p className="standard-body-p text-center lg:text-left !text-[#686868] mt-2">
                     Established in 2006, Recruitment Direct UK supplies temporary, contract and permanent staff to employers across the UK. From skilled trades and site managers to engineering and facilities teams, our consultants check every applicant’s experience and qualifications before putting them forward.
                   </p>
@@ -489,10 +488,10 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           --rd-dark: #111111;
           --rd-white: #ffffff;
           --rd-offwhite: #f8f6f1;
-          --rd-gold: #2EC4A0;
-          --rd-gold-light: #2EC4A0;
+          --rd-gold: #5EEBB4;
+          --rd-gold-light: #5EEBB4;
           --rd-gold-dark: #0B63CE;
-          --rd-border: #2EC4A0;
+          --rd-border: #5EEBB4;
           --rd-text: #171717;
           --rd-muted: #555555;
         }
@@ -909,7 +908,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
         :root {
           --rd-black: #111111;
           --rd-grey: #646464;
-          --rd-brass: #2EC4A0;
+          --rd-brass: #5EEBB4;
           --rd-border: #e8e8e8;
           --rd-white: #ffffff;
         }

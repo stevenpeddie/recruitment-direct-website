@@ -68,8 +68,9 @@ export default function StatsBand() {
         {STATS.map((s) => (
           <div key={s.label} className="rd-stat">
             <svg className="rd-stat-ring" viewBox="0 0 120 120" aria-hidden="true">
-              <circle cx="60" cy="60" r="54" className="rd-ring-track" />
-              <circle cx="60" cy="60" r="54" className="rd-ring-fill" pathLength={100} />
+              <circle cx="60" cy="60" r="58" className="rd-ring-orbit" pathLength={100} />
+              <circle cx="60" cy="60" r="50" className="rd-ring-track" />
+              <circle cx="60" cy="60" r="50" className="rd-ring-fill" pathLength={100} />
             </svg>
             <div className="rd-stat-value">
               {s.fixed ? <span>{s.value}</span> : <span data-count={s.value}>0</span>}

@@ -63,7 +63,7 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
         :root {
             --rd-black: #111111;
             --rd-grey: #646464;
-            --rd-brass: #2EC4A0;
+            --rd-brass: #5EEBB4;
             --rd-border: #e8e8e8;
             --rd-white: #ffffff;
         }
@@ -161,7 +161,7 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
 
         .rd-contact-card-btn:not(.rd-btn-gold):hover {
             background: #ffffff !important;
-            border-color: #2EC4A0 !important;
+            border-color: #5EEBB4 !important;
             color: #0A0A0A !important;
             transform: translateY(-2px) !important;
             box-shadow: 0 0 0 4px rgba(46, 196, 160, 0.18), 0 14px 28px -14px rgba(46, 196, 160, 0.6) !important;
@@ -169,14 +169,14 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
 
         .rd-contact-card-btn:not(.rd-btn-gold):active {
             transform: translateY(1px) scale(0.98) !important;
-            border-color: #2EC4A0 !important;
+            border-color: #5EEBB4 !important;
             box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.18) !important;
         }
 
         .rd-contact-card-btn.rd-btn-gold {
             color: #ffffff !important;
             background: #0A0A0A !important;
-            border: 2px solid #2EC4A0 !important;
+            border: 2px solid #5EEBB4 !important;
             box-shadow:
                 inset 0 1px 0 rgba(255, 255, 255, .7),
                 inset 0 -2px 0 rgba(5, 40, 90, .35),
@@ -185,7 +185,7 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
 
         .rd-contact-card-btn.rd-btn-gold:hover {
             background: #0A0A0A !important;
-            border-color: #2EC4A0 !important;
+            border-color: #5EEBB4 !important;
             filter: brightness(1.1) !important;
             color: #ffffff !important;
             box-shadow:
