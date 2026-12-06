@@ -5903,3 +5903,62 @@ html body .rd-btn-gold, html body .btn-gold {
   border: 2px solid rgba(255, 255, 255, 0.9) !important;
   box-shadow: 0 0 0 2px #3EB489, 0 10px 26px -8px rgba(10, 124, 255, 0.6) !important;
 }
+
+/* Button states: colour glides on hover, presses in on click */
+html body .rd-btn-gold, html body .btn-gold,
+.location-page .btn-primary, .sector-page .btn-primary {
+  background: linear-gradient(120deg, #0B63CE 0%, #0A7CFF 45%, #3EB489 100%) !important;
+  background-size: 220% 100% !important;
+  background-position: 0% 50% !important;
+  transition: background-position 0.5s ease, transform 0.2s ease, box-shadow 0.25s ease !important;
+}
+html body .rd-btn-gold:hover, html body .btn-gold:hover,
+.location-page .btn-primary:hover, .sector-page .btn-primary:hover {
+  background-position: 100% 50% !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 0 0 3px #0A7CFF, 0 18px 34px -12px rgba(62, 180, 137, 0.75) !important;
+}
+html body .rd-btn-gold:active, html body .btn-gold:active,
+.location-page .btn-primary:active, .sector-page .btn-primary:active {
+  transform: translateY(1px) scale(0.98) !important;
+  box-shadow: 0 0 0 3px #E63946, inset 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+}
+
+html body .rd-btn-outline, .location-page .btn-secondary, .sector-page .btn-secondary {
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease, box-shadow 0.25s ease, border-color 0.3s ease !important;
+}
+html body .rd-btn-outline:hover {
+  background: #E8F7F0 !important;
+  border-color: #3EB489 !important;
+  color: #0B63CE !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 0 0 4px rgba(10, 124, 255, 0.18), 0 14px 28px -14px rgba(10, 124, 255, 0.6) !important;
+}
+.location-page .btn-secondary:hover, .sector-page .btn-secondary:hover {
+  border-color: #3EB489 !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 0 0 4px rgba(62, 180, 137, 0.3), 0 14px 28px -14px rgba(62, 180, 137, 0.6) !important;
+}
+html body .rd-btn-outline:active, .location-page .btn-secondary:active, .sector-page .btn-secondary:active {
+  transform: translateY(1px) scale(0.98) !important;
+  border-color: #E63946 !important;
+  box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.18) !important;
+}
+
+html body .btn-ai-cta, html body .btn-saas {
+  transition: border-color 0.3s ease, transform 0.2s ease, box-shadow 0.25s ease, background 0.3s ease !important;
+}
+html body .btn-ai-cta:hover, html body .btn-saas:hover {
+  transform: translateY(-2px) !important;
+  border-color: #0A7CFF !important;
+  box-shadow: 0 0 0 3px rgba(62, 180, 137, 0.35), 0 16px 30px -12px rgba(10, 124, 255, 0.6) !important;
+}
+html body .btn-ai-cta:active, html body .btn-saas:active {
+  transform: translateY(1px) scale(0.98) !important;
+  border-color: #E63946 !important;
+  box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.6) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html body .rd-btn-gold, html body .btn-gold, html body .rd-btn-outline,
+  html body .btn-ai-cta, html body .btn-saas { transition: none !important; }
+}
