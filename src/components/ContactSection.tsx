@@ -63,7 +63,7 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
         :root {
             --rd-black: #111111;
             --rd-grey: #646464;
-            --rd-brass: #0A7CFF;
+            --rd-brass: #3EB489;
             --rd-border: #e8e8e8;
             --rd-white: #ffffff;
         }
@@ -155,43 +155,43 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
         }
 
         .rd-contact-card-btn:not(.rd-btn-gold) {
-            border: 2px solid #0A7CFF !important;
+            border: 2px solid #0A0A0A !important;
             box-shadow: 0 0 0 4px rgba(62, 180, 137, 0.18) !important;
         }
 
         .rd-contact-card-btn:not(.rd-btn-gold):hover {
-            background: #E8F7F0 !important;
+            background: #ffffff !important;
             border-color: #3EB489 !important;
-            color: #0B63CE !important;
+            color: #0A0A0A !important;
             transform: translateY(-2px) !important;
-            box-shadow: 0 0 0 4px rgba(10, 124, 255, 0.18), 0 14px 28px -14px rgba(10, 124, 255, 0.6) !important;
+            box-shadow: 0 0 0 4px rgba(62, 180, 137, 0.18), 0 14px 28px -14px rgba(62, 180, 137, 0.6) !important;
         }
 
         .rd-contact-card-btn:not(.rd-btn-gold):active {
             transform: translateY(1px) scale(0.98) !important;
-            border-color: #E63946 !important;
+            border-color: #3EB489 !important;
             box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.18) !important;
         }
 
         .rd-contact-card-btn.rd-btn-gold {
-            color: #161616 !important;
-            background: linear-gradient(135deg, #0A7CFF 0%, #0B63CE 100%) !important;
+            color: #ffffff !important;
+            background: #0A0A0A !important;
             border: 2px solid #3EB489 !important;
             box-shadow:
                 inset 0 1px 0 rgba(255, 255, 255, .7),
                 inset 0 -2px 0 rgba(5, 40, 90, .35),
-                0 10px 24px rgba(10, 124, 255, .32) !important;
+                0 10px 24px rgba(62, 180, 137, .32) !important;
         }
 
         .rd-contact-card-btn.rd-btn-gold:hover {
-            background: linear-gradient(135deg, #0A7CFF 0%, #0B63CE 100%) !important;
+            background: #0A0A0A !important;
             border-color: #3EB489 !important;
             filter: brightness(1.1) !important;
-            color: #161616 !important;
+            color: #ffffff !important;
             box-shadow:
                 inset 0 1px 0 rgba(255, 255, 255, .8),
                 inset 0 -2px 0 rgba(5, 40, 90, .4),
-                0 12px 28px rgba(10, 124, 255, .45) !important;
+                0 12px 28px rgba(62, 180, 137, .45) !important;
             transform: translateY(-2px) !important;
         }
 

@@ -43,7 +43,7 @@ export default function ScrollReveal() {
             // once the entrance has finished.
             window.setTimeout(() => {
               el.classList.remove("rd-reveal", "rd-revealed");
-            }, 1800);
+            }, 1300);
           }
         }
       },
@@ -66,7 +66,11 @@ export default function ScrollReveal() {
         const parent = el.parentElement;
         const index = parent ? siblingCount.get(parent) ?? 0 : 0;
         if (parent) siblingCount.set(parent, index + 1);
-        el.style.setProperty("--rd-delay", `${Math.min(index, 5) * 80}ms`);
+        el.style.setProperty("--rd-delay", `${Math.min(index, 5) * 60}ms`);
+        // Cards in a row come in from alternating sides; headings and lone items rise straight up.
+        if (el.tagName !== "H2" && parent && parent.children.length > 1) {
+          el.style.setProperty("--rd-x", `${index % 2 === 0 ? -70 : 70}px`);
+        }
         el.classList.add("rd-reveal");
         observer.observe(el);
       });
@@ -81,7 +85,7 @@ export default function ScrollReveal() {
           flowObserver.unobserve(entry.target);
           const steps = Array.from(entry.target.children).filter((c) => c.tagName === "DIV");
           steps.forEach((step, i) => {
-            timers.push(window.setTimeout(() => step.classList.add("rd-lit"), 350 + i * 260));
+            timers.push(window.setTimeout(() => step.classList.add("rd-lit"), 200 + i * 150));
           });
         }
       },

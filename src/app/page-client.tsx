@@ -123,13 +123,13 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           }
           .rd-hero .rd-btn-outline {
             color: #121212 !important;
-            border: 2px solid #0A7CFF !important;
+            border: 2px solid #0A0A0A !important;
             background: transparent !important;
           }
           .rd-hero .rd-btn-outline:hover {
-            background: rgba(10, 124, 255, 0.1) !important;
+            background: transparent !important;
             border-color: #3EB489 !important;
-            color: #0A7CFF !important;
+            color: #121212 !important;
           }
           .rd-sector-card {
             aspect-ratio: 3 / 2 !important;
@@ -256,7 +256,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                     {HERO_WORDS.map((w, i) => (
                       <Fragment key={w + i}>
                         <span className="rd-word">
-                          <span style={{ animationDelay: `${0.12 + i * 0.07}s` }}>{w}</span>
+                          <span style={{ animationDelay: `${0.05 + i * 0.05}s` }}>{w}</span>
                         </span>
                         {i < HERO_WORDS.length - 1 ? " " : null}
                       </Fragment>
@@ -272,9 +272,9 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                       <Link href="/find-staff" className="rd-btn rd-btn-gold standard-cta-btn">Request Staff</Link>
                     </div>
                     <div className="rd-hero-btn-col">
-                      <a href="tel:+441324613198" data-employer-contact="phone" className="rd-btn rd-btn-outline standard-cta-btn">
-                        Call 01324 613198
-                      </a>
+                      <Link href="/job-search" className="rd-btn rd-btn-outline standard-cta-btn">
+                        Search Jobs
+                      </Link>
                     </div>
                   </div>
                 </div>
@@ -489,7 +489,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           --rd-dark: #111111;
           --rd-white: #ffffff;
           --rd-offwhite: #f8f6f1;
-          --rd-gold: #0A7CFF;
+          --rd-gold: #3EB489;
           --rd-gold-light: #3EB489;
           --rd-gold-dark: #0B63CE;
           --rd-border: #3EB489;
@@ -909,7 +909,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
         :root {
           --rd-black: #111111;
           --rd-grey: #646464;
-          --rd-brass: #0A7CFF;
+          --rd-brass: #3EB489;
           --rd-border: #e8e8e8;
           --rd-white: #ffffff;
         }

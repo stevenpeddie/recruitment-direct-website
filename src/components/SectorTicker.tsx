@@ -26,12 +26,11 @@ export default function SectorTicker() {
   }, []);
 
   return (
-    <p className="rd-ticker" aria-label="Supplying staff across construction, engineering, healthcare, logistics, facilities, hospitality, education, office, renewables and IT">
-      <span aria-hidden="true">Supplying</span>{" "}
+    <p className="rd-ticker" aria-label="Supplying staff for construction, engineering, healthcare, logistics, facilities, hospitality, education, office, renewables and IT">
+      <span aria-hidden="true">Supplying Staff For</span>{" "}
       <span className="rd-ticker-window" aria-hidden="true">
         <span key={i} className="rd-ticker-word">{SECTORS[i]}</span>
-      </span>{" "}
-      <span aria-hidden="true">Staff Across the UK</span>
+      </span>
     </p>
   );
 }
