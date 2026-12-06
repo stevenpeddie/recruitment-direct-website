@@ -5576,3 +5576,23 @@ h2.rd-reveal { transform: translate3d(0, 18px, 0) !important; }
   .rd-sector-link:hover .rd-sector-card img,
   .rd-team-page .team-card:hover img { transform: none !important; }
 }
+
+/* Town pages: nearby areas as tidy, evenly spaced chips */
+.location-page ul.district-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+.location-page ul.district-chips li {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 6px 14px !important;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 14px;
+}
+.location-page ul.district-chips li::before { content: none !important; display: none !important; }

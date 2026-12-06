@@ -150,7 +150,7 @@ export default async function LocationPage({ params }: Params) {
               {loc.districts?.length ? (
                 <>
                   <h3>Areas We Cover Around {loc.name}</h3>
-                  <ul className="flex flex-wrap gap-x-5 gap-y-1">
+                  <ul className="district-chips">
                     {loc.districts.map((district) => <li key={district}>{district}</li>)}
                   </ul>
                   {loc.localitySource === 'geonames' && (
@@ -177,7 +177,7 @@ export default async function LocationPage({ params }: Params) {
                 <div key={sector.slug} className="sector-card">
                   <h3>{sector.name}</h3>
                   <p className="sector-roles">{sector.topRoles.join(' · ')}</p>
-                  <Link href={sector.href}>{sector.name} recruitment</Link>
+                  <Link href={sector.href}>{sector.name} Recruitment</Link>
                 </div>
               ))}
             </div>
