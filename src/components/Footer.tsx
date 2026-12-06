@@ -211,6 +211,8 @@ export default function Footer() {
           backdrop-filter: blur(8px);
           -webkit-backdrop-filter: blur(8px);
           text-align: center;
+          display: flex;
+          flex-direction: column;
           transition: transform 0.25s ease, box-shadow 0.25s ease,
             border-color 0.25s ease;
         }
@@ -262,6 +264,7 @@ export default function Footer() {
           line-height: 1.3 !important;
         }
         .rd-card .rd-btn-wrap {
+          margin-top: auto;
           padding-top: 16px;
           border-top: 1px solid rgba(255, 255, 255, 0.08);
         }
@@ -631,6 +634,10 @@ export default function Footer() {
 
         /* Bottom legal */
         .rd-footer-bottom {
+          display: flex !important;
+          flex-direction: column !important;
+          align-items: center !important;
+          justify-content: center !important;
           margin-top: 48px;
           padding-top: 24px;
           border-top: 1px solid rgba(255,255,255,0.18);
@@ -840,7 +847,7 @@ export default function Footer() {
                   height="92"
                 />
               </div>
-              <h3>Constructionline Gold</h3>
+              <h3 className="no-override">Constructionline Gold</h3>
               <p className="rd-sub">Gold Member</p>
               <p className="rd-num">1324569</p>
               <div className="rd-btn-wrap">
@@ -867,7 +874,7 @@ export default function Footer() {
                   height="92"
                 />
               </div>
-              <h3>Cyber <br className="rd-desktop-br" />Essentials</h3>
+              <h3 className="no-override">Cyber Essentials</h3>
               <p className="rd-sub">Certified</p>
               <p className="rd-num">4686a995</p>
               <div className="rd-btn-wrap">
@@ -889,7 +896,7 @@ export default function Footer() {
               <div className="rd-card-logo">
                 <img loading="lazy" decoding="async" src="/assets/compliance/cqs-iso9001.png" alt="ISO 9001:2015" width="180" height="92" />
               </div>
-              <h3>ISO <br className="rd-desktop-br" />9001:2015</h3>
+              <h3 className="no-override">ISO 9001:2015</h3>
               <p className="rd-sub">Quality Management</p>
               <p className="rd-num">GB2006088</p>
               <div className="rd-btn-wrap">
@@ -911,7 +918,7 @@ export default function Footer() {
               <div className="rd-card-logo">
                 <img loading="lazy" decoding="async" src="/assets/compliance/rec-member.png" alt="REC Corporate Member logo" width="180" height="60" />
               </div>
-              <h3>REC <br className="rd-desktop-br" />Membership</h3>
+              <h3 className="no-override">REC Membership</h3>
               <p className="rd-sub">Corporate Member</p>
               <p className="rd-num">00207320</p>
               <div className="rd-btn-wrap">
@@ -1072,12 +1079,12 @@ export default function Footer() {
                           </svg>
                         </a>
                         <a href="https://www.linkedin.com/company/recruitment-direct/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:opacity-80 transition-opacity">
-                          <svg viewBox="0 0 24 24" className="w-5 h-5 fill-[#222222]">
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 fill-[#CFCFCB]">
                             <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
                           </svg>
                         </a>
                         <a href="https://www.facebook.com/recruitmentdirect/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="hover:opacity-80 transition-opacity">
-                          <svg viewBox="0 0 24 24" className="w-5 h-5 fill-[#222222]">
+                          <svg viewBox="0 0 24 24" className="w-5 h-5 fill-[#CFCFCB]">
                             <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                           </svg>
                         </a>
@@ -1100,7 +1107,7 @@ export default function Footer() {
                       </div>
 
                       <div>
-                        <h3>Ask Steve</h3>
+                        <h3 className="no-override">Ask Steve</h3>
                         <p className="rd-ai-text text-white">Instant answers.</p>
                       </div>
                     </div>

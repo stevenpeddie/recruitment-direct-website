@@ -10,7 +10,7 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
     <>
       <section className="rd-contact-section standard-section">
         <div className="rd-contact-container">
-          <h2 className="standard-h1">Tell us what staff you need</h2>
+          <h2 className="standard-h1">Tell Us What Staff You Need</h2>
 
           <div className="rd-contact-cards">
             <div className="rd-contact-card standard-card">
@@ -32,7 +32,7 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
               </Link>
             </div>
             <div className="rd-contact-card standard-card">
-              <h3>Already a client?</h3>
+              <h3>Already a Client?</h3>
               <p className="standard-body-p">Place a staffing order online at any time.</p>
               <Link href="/hire-now" className="rd-contact-card-btn standard-cta-btn">
                 Hire Now →
@@ -106,7 +106,12 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
             padding: 48px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.05);
             transition: all .3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
         }
+
+        .rd-contact-card p { flex: 1 1 auto; }
 
         .rd-contact-card:hover {
             transform: translateY(-4px);

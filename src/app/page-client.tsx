@@ -248,10 +248,10 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
               <div className="rd-hero-inner">
                 <div className="rd-hero-text-col flex flex-col text-center items-center lg:text-left lg:items-start">
                   <h1 className="standard-h1 text-center lg:text-left w-full !text-[#121212]">
-                    UK staffing you can rely on
+                    UK Staffing You Can Rely On
                   </h1>
                   <p className="standard-body-p text-center lg:text-left !text-[#686868] mt-2">
-                    Established in 2006, Recruitment Direct UK supplies temporary, contract and permanent staff to employers across the UK. From skilled trades and site managers to engineering and facilities teams, our consultants check Applicants’ suitability and qualifications before putting them forward.
+                    Established in 2006, Recruitment Direct UK supplies temporary, contract and permanent staff to employers across the UK. From skilled trades and site managers to engineering and facilities teams, our consultants check every applicant’s experience and qualifications before putting them forward.
                   </p>
 
                   <div className="rd-button-grid">
@@ -376,53 +376,53 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           {/* TEAM PAGE */}
           <section className="rd-team-page">
             <section className="process standard-section">
-              <h2 className="standard-h1">OUR RECRUITMENT PROCESS</h2>
+              <h2 className="standard-h1">Our Recruitment Process</h2>
 
               <div className="process-flow">
-                <div>Hiring brief<br />agreed</div>
+                <div>Hiring Brief<br />Agreed</div>
                 <span>→</span>
-                <div>Applicants<br />sourced</div>
+                <div>Applicants<br />Sourced</div>
                 <span>→</span>
-                <div>Consultant<br />screening</div>
+                <div>Consultant<br />Screening</div>
                 <span>→</span>
-                <div>Qualifications<br />verified</div>
+                <div>Qualifications<br />Verified</div>
                 <span>→</span>
-                <div>Compliance<br />checked</div>
+                <div>Compliance<br />Checked</div>
                 <span>→</span>
-                <div>Shortlist<br />shared</div>
+                <div>Shortlist<br />Shared</div>
               </div>
             </section>
 
             <section className="benefits standard-section">
-              <h2 className="standard-h1">WHY CLIENTS CHOOSE RECRUITMENT DIRECT</h2>
+              <h2 className="standard-h1">Why Clients Choose Recruitment Direct</h2>
 
               <div className="benefit-grid">
                 <div className="benefit-card standard-card">
-                  <h3>Flexible staffing</h3>
-                  <p className="standard-body-p">Book shift cover, build a project team or brief us on a permanent hire.</p>
+                  <h3>Flexible Staffing</h3>
+                  <p className="standard-body-p">Shift cover, project teams and permanent hires, arranged through one point of contact.</p>
                 </div>
 
                 <div className="benefit-card standard-card">
-                  <h3>Consultant checks</h3>
-                  <p className="standard-body-p">Our team checks that experience and qualifications match your role.</p>
+                  <h3>Checked Applicants</h3>
+                  <p className="standard-body-p">Every applicant’s experience, tickets and qualifications are checked against your role.</p>
                 </div>
 
                 <div className="benefit-card standard-card">
                   <h3>Digital Timesheets</h3>
-                  <p className="standard-body-p">Remote approvals with reduced paperwork.</p>
+                  <p className="standard-body-p">Approve hours online, with less paperwork and fewer invoice queries.</p>
                 </div>
 
                 <div className="benefit-card standard-card">
-                  <h3>Technology that supports the team</h3>
-                  <p className="standard-body-p">Recruitment technology helps us find and contact Applicants sooner. A consultant reviews who is put forward.</p>
+                  <h3>Trusted Since 2006</h3>
+                  <p className="standard-body-p">Twenty years of supplying staff to employers across Scotland and the UK.</p>
                 </div>
               </div>
             </section>
 
             <section className="team standard-section">
               <div className="team-intro">
-                <h2 className="standard-h1">YOUR RECRUITMENT TEAM</h2>
-                <p className="standard-body-p">Meet the people supporting clients and applicants every day.</p>
+                <h2 className="standard-h1">Your Recruitment Team</h2>
+                <p className="standard-body-p">The people looking after our clients and applicants every day.</p>
               </div>
 
               <div className="team-card standard-card">
@@ -449,7 +449,7 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                 <div>
                   <h3>Olia</h3>
                   <span>Consultant</span>
-                  <p className="standard-body-p">Applicant support and vacancy fulfilment.</p>
+                  <p className="standard-body-p">Applicant support and filling client vacancies.</p>
                 </div>
               </div>
             </section>
@@ -864,31 +864,36 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                 Trusted by businesses across the UK.
               </p>
 
+              <div className="rd-testimonial-grid">
               <div className="rd-testimonial-card standard-card">
-                <div className="rd-quote-mark">“</div>
+                <div className="rd-quote-mark" aria-hidden="true">“</div>
                 <p className="standard-body-p">
-                  “Professional, responsive and reliable. Recruitment Direct consistently delivers quality personnel when we need them.”
+                  Professional, responsive and reliable. Recruitment Direct consistently delivers quality personnel when we need them.
                 </p>
                 <div className="rd-card-line"></div>
-                <h3>John Henderson, Project Director — Civil Engineering</h3>
+                <p className="rd-testimonial-name">John Henderson</p>
+                <p className="rd-testimonial-role">Project Director, Civil Engineering</p>
               </div>
 
               <div className="rd-testimonial-card standard-card">
-                <div className="rd-quote-mark">“</div>
+                <div className="rd-quote-mark" aria-hidden="true">“</div>
                 <p className="standard-body-p">
-                  “A trusted recruitment partner that understands our industry and always provides an excellent service.”
+                  A trusted recruitment partner that understands our industry and always provides an excellent service.
                 </p>
                 <div className="rd-card-line"></div>
-                <h3>Adam Kowalski, Operations Manager — Manufacturing</h3>
+                <p className="rd-testimonial-name">Adam Kowalski</p>
+                <p className="rd-testimonial-role">Operations Manager, Manufacturing</p>
               </div>
 
               <div className="rd-testimonial-card standard-card">
-                <div className="rd-quote-mark">“</div>
+                <div className="rd-quote-mark" aria-hidden="true">“</div>
                 <p className="standard-body-p">
-                  “Easy to work with, highly responsive and committed to delivering results.”
+                  Easy to work with, highly responsive and committed to delivering results.
                 </p>
                 <div className="rd-card-line"></div>
-                <h3>Marcus Carter, Logistics &amp; Fleet Director — Logistics</h3>
+                <p className="rd-testimonial-name">Marcus Carter</p>
+                <p className="rd-testimonial-role">Logistics &amp; Fleet Director</p>
+              </div>
               </div>
             </div>
           </section>
@@ -1030,6 +1035,97 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
             </div>
           </div>
         </section> */}
+
+          <style dangerouslySetInnerHTML={{
+            __html: `
+        /* Layout tidy-up: consistent headings, equal boxes, symmetrical rows */
+        @media (min-width: 1024px) {
+          .rd-hero h1.standard-h1, .rd-hero .standard-body-p { text-align: left !important; }
+        }
+        .rd-team-page .process h2,
+        .rd-team-page .benefits h2,
+        .rd-team-page .team-intro h2,
+        .rd-testimonials-section .rd-testimonials-container h2 {
+          font-size: clamp(28px, 3.4vw, 42px) !important;
+          line-height: 1.2 !important;
+          font-weight: 800 !important;
+          text-transform: none !important;
+          letter-spacing: -0.02em !important;
+        }
+        .rd-team-page .benefit-card {
+          display: flex !important;
+          flex-direction: column !important;
+          align-items: center !important;
+          justify-content: flex-start !important;
+          text-align: center !important;
+          height: 100% !important;
+          min-height: 0 !important;
+          padding: 32px 24px !important;
+        }
+        .rd-team-page .benefit-card h3 {
+          font-size: 20px !important;
+          line-height: 1.25 !important;
+          font-weight: 800 !important;
+          white-space: nowrap;
+          margin: 0 0 14px !important;
+          min-height: 0 !important;
+        }
+        .rd-team-page .benefit-card p { font-size: 16px !important; line-height: 1.6 !important; }
+        .rd-team-page .process-flow div { font-size: 16px !important; line-height: 1.35 !important; }
+        @media (min-width: 1101px) {
+          .rd-team-page .team {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 65px 0 !important;
+            align-items: stretch !important;
+          }
+          .rd-team-page .team-intro { align-self: center; }
+        }
+        .rd-team-page .team-card { height: 100% !important; align-items: stretch !important; }
+        .rd-team-page .team-card img { height: 100% !important; min-height: 300px !important; }
+        .rd-team-page .team-card > div { display: flex; flex-direction: column; justify-content: flex-start; }
+        @media (min-width: 1101px) { .rd-team-page .team-intro { text-align: left; } }
+        .rd-team-page .team-card h3 { font-size: 26px !important; line-height: 1.2 !important; }
+        .rd-team-page .team-card span { font-size: 16px !important; }
+        .rd-testimonials-section .rd-testimonials-container { max-width: 1180px !important; }
+        .rd-testimonial-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 24px;
+          align-items: stretch;
+        }
+        .rd-testimonials-section .rd-testimonial-card {
+          display: flex !important;
+          flex-direction: column !important;
+          height: 100% !important;
+          margin: 0 !important;
+          padding: 32px 28px !important;
+        }
+        .rd-testimonials-section .rd-testimonial-card p.standard-body-p {
+          font-size: 17px !important;
+          line-height: 1.6 !important;
+          font-style: italic;
+          flex: 1 1 auto;
+        }
+        .rd-testimonials-section .rd-testimonial-card p.rd-testimonial-name {
+          font-size: 17px !important;
+          font-weight: 700 !important;
+          font-style: normal;
+          color: #111111 !important;
+          margin: 0 !important;
+          line-height: 1.4 !important;
+        }
+        .rd-testimonials-section .rd-testimonial-card p.rd-testimonial-role {
+          font-size: 15px !important;
+          font-style: normal !important;
+          color: #646464 !important;
+          margin: 2px 0 0 !important;
+          line-height: 1.4 !important;
+        }
+        @media (max-width: 900px) {
+          .rd-testimonial-grid { grid-template-columns: 1fr; }
+        }
+        ` }} />
         </main>
 
         {/* Previous all sections from components folder */}
