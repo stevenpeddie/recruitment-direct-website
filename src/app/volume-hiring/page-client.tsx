@@ -24,7 +24,7 @@ export default function AIVolumeHiringPage() {
             <p className="rd-kicker">VOLUME HIRING</p>
             <h1>Automated Screening.<br />Consultant Verified.</h1>
             <p>
-              automation handles applicant calls, screening, uploads and workflows — so consultants can deliver the right people, faster.
+              Automation handles applicant calls, screening, uploads and workflows — so consultants can deliver the right people, faster.
             </p>
 
             <div className="rd-actions">
@@ -34,7 +34,7 @@ export default function AIVolumeHiringPage() {
               >
                 ▶ Watch Screening Call Demo
               </a>
-              <a href="/contact" className="rd-btn page-btn">Start automation Journey →</a>
+              <a href="/contact" className="rd-btn page-btn">Talk to Our Team →</a>
             </div>
 
             <div className="rd-mini-benefits">

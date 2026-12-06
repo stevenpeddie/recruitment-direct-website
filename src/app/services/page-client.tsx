@@ -6,7 +6,7 @@ import {
   Clock,
   ShieldCheck,
   CheckCircle,
-  Cpu,
+  UserCheck,
   FileText,
   UserCheck,
   Users,
@@ -276,19 +276,13 @@ export default function ServicesPage() {
             
             <div className="space-y-4 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed text-left md:text-center">
               <p>
-                Hire Now allows employers to submit staffing requirements at any time, day or night.
+                Hire Now lets you send us a staffing requirement at any time, day or night.
               </p>
               <p>
-                Existing clients can place staff orders 24/7 by submitting the role details online, including the job title, location, start date, shift pattern, pay rate and any required skills, tickets, licences or experience.
+                Existing clients can place an order online with the job title, location, start date, shift pattern, pay rate and any tickets, licences or experience required.
               </p>
               <p>
-                New clients can also submit a staffing enquiry through Hire Now. Once received, one of our consultants will be in touch to confirm the requirement, pricing, terms and account setup before any recruitment activity or placement is confirmed.
-              </p>
-              <p>
-                The key benefit is speed. When an Hire Now order or enquiry is submitted, it triggers Automated Applicant Matching 24/7, helping identify suitable applicants from the database before a consultant reviews the requirement.
-              </p>
-              <p>
-                When a consultant picks up the request, they can review likely matches before contacting an Applicant, publishing an advert or continuing checks.
+                New clients can send an enquiry the same way. A consultant will then call to confirm the requirement, rates, terms and account set-up before any placement is made.
               </p>
             </div>
 
@@ -302,12 +296,12 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Technology-Assisted Process & Candidate Skill Search */}
+      {/* Applicant Screening & Matching */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             
-            {/* Technology-Assisted Recruitment Process */}
+            {/* Applicant Screening */}
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -315,29 +309,27 @@ export default function ServicesPage() {
               className="bg-gray-soft p-8 rounded-2xl"
             >
               <div className="w-12 h-12 rounded-xl bg-zinc-100 flex items-center justify-center mb-6">
-                <Cpu className="w-6 h-6 text-zinc-900" />
+                <UserCheck className="w-6 h-6 text-zinc-900" />
               </div>
               <h3 className="text-2xl font-bold mb-4 font-heading">
-                Technology-Assisted Recruitment Process
+                Applicant Screening
               </h3>
               <p className="text-base text-muted-dark mb-6 leading-relaxed">
-                RDUK uses technology-supported recruitment tools to improve speed, applicant contact and screening.
-                Our process can help contact applicants quickly, ask role-specific screening questions, organise responses and present the responses so consultants can review them.
-                This supports faster shortlisting while keeping consultants in control of the final recruitment decision.
+                We contact applicants quickly, ask the questions that matter for the role and collect their documents securely.
+                Your consultant reviews every applicant personally before anyone is put forward to you.
               </p>
               <div className="border-t border-gray-200 pt-6">
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Our technology-supported workflow can include:
+                  Screening can include:
                 </h4>
                 <ul className="space-y-3">
                   {[
-                    "Applicant contact after application",
-                    "Role-specific screening questions",
-                    "Traffic-light screening results",
-                    "WhatsApp and SMS communication",
-                    "Secure document upload links",
-                    "Document and response updates into the CRM",
-                    "Faster consultant review and client submission",
+                    "Prompt contact after an application",
+                    "Questions specific to the role",
+                    "Right-to-work and identity checks",
+                    "Ticket, licence and qualification checks",
+                    "Secure document upload",
+                    "Consultant review before submission",
                   ].map((item, idx) => (
                     <li key={idx} className="flex items-start gap-2.5 text-sm">
                       <CheckCircle className="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" />
@@ -348,7 +340,7 @@ export default function ServicesPage() {
               </div>
             </motion.div>
 
-            {/* Automated Applicant Matching */}
+            {/* Applicant Matching */}
             <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -359,25 +351,24 @@ export default function ServicesPage() {
                 <Search className="w-6 h-6 text-emerald-600" />
               </div>
               <h3 className="text-2xl font-bold mb-4 font-heading">
-                Automated Applicant Matching
+                Applicant Matching
               </h3>
               <p className="text-base text-muted-dark mb-6 leading-relaxed">
-                Automated Applicant Matching identifies suitable applicants faster by matching skills, experience, location and availability against a client’s staffing requirement.
-                When a staffing order or enquiry is submitted through Hire Now, it triggers Automated Applicant Matching 24/7. The requirement is matched against applicant data so consultants can quickly review potential matches.
-                This supports temporary, contract and permanent recruitment by helping the team identify suitable applicants earlier in the process.
+                When your requirement arrives, we search our applicant database for people with the right skills, experience and availability near your site.
+                This gives your consultant a head start on temporary, contract and permanent roles.
               </p>
               <div className="border-t border-gray-200 pt-6">
                 <h4 className="text-sm font-bold uppercase tracking-wider mb-4 text-muted-dark">
-                  Automated Applicant Matching helps with:
+                  Matching takes into account:
                 </h4>
                 <ul className="space-y-3">
                   {[
-                    "Matching applicants to role requirements",
-                    "Searching by skills, tickets, licences or experience",
-                    "Checking location and availability",
-                    "Supporting urgent staffing requests",
-                    "Preparing Applicant details so consultants can assess each match",
-                    "Helping consultants shortlist and submit faster",
+                    "The role and its requirements",
+                    "Skills, tickets and licences",
+                    "Relevant experience",
+                    "Location and travel to site",
+                    "Availability and start date",
+                    "Urgent and short-notice requests",
                   ].map((item, idx) => (
                     <li key={idx} className="flex items-start gap-2.5 text-sm">
                       <CheckCircle className="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" />
@@ -386,7 +377,7 @@ export default function ServicesPage() {
                   ))}
                 </ul>
                 <p className="text-xs text-muted-dark mt-4 italic">
-                  Consultants remain in control of the final review, screening and submission process.
+                  A consultant makes every final decision on who is put forward.
                 </p>
               </div>
             </motion.div>
@@ -494,13 +485,12 @@ export default function ServicesPage() {
               Submit a Staffing Requirement
             </h2>
             <h3 className="text-xl font-bold text-muted-dark mb-6">
-              Need temporary, contract or permanent staff?
+              Need Temporary, Contract or Permanent Staff?
             </h3>
             
             <p className="text-base text-muted-dark max-w-2xl mx-auto leading-relaxed mb-10">
-              Use Hire Now to submit your staffing requirement 24/7.
-              Existing clients can place staff orders online. New clients can submit an enquiry and our consultant team will contact you to confirm prices, terms and next steps.
-              Every Hire Now order or enquiry triggers Automated Applicant Matching 24/7, so consultants can review suitable Applicants sooner.
+              Send us your requirement through Hire Now at any time.
+              Existing clients can place orders online. New clients can submit an enquiry and a consultant will contact you to confirm rates, terms and next steps.
             </p>
 
             <div>

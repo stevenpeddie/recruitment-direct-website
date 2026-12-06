@@ -117,7 +117,7 @@ export default function HireStaffPage() {
                   <span className="text-[#d3a94a] block mt-2">Any Sector. Any Role. Fast.</span>
                 </h1>
                 <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
-                  From a x4 Pharmacist in Newcastle to 24 labourers in Liverpool — tell us who you need and we'll find them, fast. Backed by technology-supported screening, every candidate recruiter verified, and a UK-wide network built since 2006.
+                  From a single pharmacist in Newcastle to 24 labourers in Liverpool, tell us who you need and we will find them. Every candidate is checked by a consultant, backed by a UK-wide network built since 2006.
                 </p>
                 <div className="flex flex-wrap gap-4 pt-2">
                   <button

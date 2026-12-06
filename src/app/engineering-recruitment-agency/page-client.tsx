@@ -505,7 +505,7 @@ export default function EngineeringAgencyPage() {
               <Wrench className="text-[#F7D774] w-10 h-10 mb-4 animate-pulse" />
               <h3 className="text-white text-xl font-bold mb-2">Need Staff Now?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. automation screens our database to match qualified engineering specialists in minutes.
+                Submit staffing requests 24/7 and a consultant will come back to you with qualified engineering specialists.
               </p>
               <div className="flex justify-center">
                 <Link href="/hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

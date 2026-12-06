@@ -62,10 +62,10 @@ const reasons = [
 ];
 
 const aiSupport = [
-  "Applicant contact",
-  "Structured response capture",
-  "Reducing repetitive manual tasks",
-  "Improving communication speed",
+  "Prompt applicant contact",
+  "Clear records of every applicant",
+  "Less paperwork for clients",
+  "Faster communication",
 ];
 
 function Section({
@@ -235,10 +235,10 @@ export default function AboutPage() {
           <ListBlock items={reasons} />
         </Section>
 
-        <Section title="Technology-Assisted Recruitment">
+        <Section title="Modern, Efficient Systems">
           <p>
-            Recruitment Direct applies technology-supported processes within its recruitment
-            workflow to improve efficiency and enhance delivery.
+            Our systems help us respond quickly and keep clients informed, while every
+            decision about who is put forward is made by a consultant.
           </p>
           <ListBlock items={aiSupport} />
         </Section>

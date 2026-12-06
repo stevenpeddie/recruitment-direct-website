@@ -78,7 +78,7 @@ export default function AIRecruitmentPageClient() {
           >
             <Sparkles className="w-4 h-4 text-[#D4AF37]" />
             <span className="text-sm font-semibold text-primary">
-              Technology-Assisted Sourcing &amp; Screening
+              Sourcing &amp; Screening
             </span>
           </motion.div>
 

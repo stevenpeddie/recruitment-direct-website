@@ -46,7 +46,7 @@ export default function EducationAgencyPage() {
     },
     {
       question: "How does Hire Now work?",
-      answer: "Submit your vacancy details online 24/7. automation screens our database to match qualified candidates before an education consultant reviews the requirements and verifies the shortlist."
+      answer: "Submit your vacancy details online 24/7. We search our database to match qualified candidates before an education consultant reviews the requirements and verifies the shortlist."
     },
     {
       question: "Why choose Recruitment Direct UK Ltd?",
@@ -156,9 +156,9 @@ export default function EducationAgencyPage() {
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
-                  <h3 className="text-black font-bold text-lg mb-2">Technology-Assisted Supply</h3>
+                  <h3 className="text-black font-bold text-lg mb-2">Fast Supply Cover</h3>
                   <p className="text-slate-600 text-sm leading-relaxed">
-                    automation screening matches certified, available supply staff to your school quickly to cover sudden absences or emergencies.
+                    We match certified, available supply staff to your school quickly to cover sudden absences or emergencies.
                   </p>
                 </div>
               </div>
@@ -359,7 +359,7 @@ export default function EducationAgencyPage() {
               <GraduationCap className="text-[#F7D774] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Supply Cover?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit supply staffing requests 24/7. automation screens our database to match qualified teachers and classroom assistants in minutes.
+                Submit supply staffing requests 24/7 and a consultant will come back to you with qualified teachers and classroom assistants.
               </p>
               <div className="flex justify-center">
                 <Link href="/hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

@@ -42,11 +42,11 @@ export default function RenewableEnergyAgencyPage() {
     },
     {
       question: "How does Hire Now work?",
-      answer: "Submit your staffing requirement online 24 hours a day. automation instantly searches our database to match qualified candidates before one of our recruitment consultants contacts you."
+      answer: "Submit your staffing requirement online 24 hours a day. We search our database for qualified candidates before one of our recruitment consultants contacts you."
     },
     {
       question: "Why choose Recruitment Direct UK?",
-      answer: "Trusted since 2006, Recruitment Direct UK combines experienced recruitment consultants with technology-supported candidate search technology to help organisations recruit renewable energy professionals quickly and efficiently."
+      answer: "Trusted since 2006, Recruitment Direct UK combines experienced recruitment consultants with a well-maintained candidate database to help organisations recruit renewable energy professionals quickly and efficiently."
     }
   ];
 
@@ -80,7 +80,7 @@ export default function RenewableEnergyAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you require a single renewable energy specialist or a complete project workforce, Recruitment Direct UK delivers fast, reliable recruitment solutions supported by experienced consultants and technology-supported candidate search technology.
+                Whether you require a single renewable energy specialist or a complete project workforce, Recruitment Direct UK delivers fast, reliable recruitment solutions supported by experienced consultants and a well-maintained candidate database.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
@@ -295,7 +295,7 @@ export default function RenewableEnergyAgencyPage() {
               <Zap className="text-[#F7D774] w-10 h-10 mb-4 animate-pulse" />
               <h3 className="text-white text-xl font-bold mb-2">Need Staff Now?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. automation screens our database to match qualified renewable energy technicians in minutes.
+                Submit staffing requests 24/7 and a consultant will come back to you with qualified renewable energy technicians.
               </p>
               <div className="flex justify-center">
                 <Link href="/hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

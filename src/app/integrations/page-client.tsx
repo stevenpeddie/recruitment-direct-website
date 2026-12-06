@@ -386,11 +386,11 @@ export default function IntegrationsPage() {
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    automation Verify Supplier Integration
+                    Verify Supplier Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
                     RDUK uses technology-supported supplier verification workflows to help organise supplier information and support review.
-                    automation Verify Supplier integration is designed to improve visibility, reduce manual administration and help supplier information be checked in a more structured way.
+                    The Verify Supplier integration is designed to improve visibility, reduce manual administration and help supplier information be checked in a more structured way.
                   </p>
                 </div>
                 <div className="border-t border-gray-200 pt-4 mt-2">
@@ -408,7 +408,7 @@ export default function IntegrationsPage() {
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    automation GDPR Compliance Integration
+                    GDPR Compliance Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
                     RDUK uses technology-supported GDPR compliance workflows to help organise applicant, client and recruitment information within the process.
@@ -430,7 +430,7 @@ export default function IntegrationsPage() {
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    automation AWR Compliance Integration
+                    AWR Compliance Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
                     RDUK uses technology-supported AWR compliance workflows to help organise relevant assignment and worker information.
@@ -452,7 +452,7 @@ export default function IntegrationsPage() {
               <div className="bg-gray-soft p-6 rounded-2xl shadow-xs border border-gray-100 flex flex-col justify-between">
                 <div>
                   <h3 className="text-xl font-bold mb-3 font-heading">
-                    automation Document Checking Integration
+                    Document Checking Integration
                   </h3>
                   <p className="text-sm text-muted-dark mb-4 leading-relaxed">
                     RDUK uses technology-supported document checking to help organise and review applicant documents more efficiently.
@@ -545,7 +545,7 @@ export default function IntegrationsPage() {
           </div>
         </section>
 
-        {/* Consultant-Led, Technology-Assisted */}
+        {/* Consultant-Led Recruitment */}
         <section className="py-20 bg-gold-light border-y border-gray-100">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <motion.div
@@ -559,7 +559,7 @@ export default function IntegrationsPage() {
               </div>
               
               <h2 className="text-3xl sm:text-4xl font-extrabold mb-6 font-heading">
-                Consultant-Led, Technology-Assisted
+                Consultant-Led Recruitment
               </h2>
               
               <div className="space-y-6 text-base text-muted-dark max-w-3xl mx-auto leading-relaxed text-left md:text-center">
@@ -567,7 +567,7 @@ export default function IntegrationsPage() {
                   Our integrations are designed to support the consultant team, not replace it.
                 </p>
                 <p>
-                  automation helps speed up matching, communication, screening, document collection, compliance organisation and CRM updates, while consultants remain responsible for reviewing applicants, checking suitability, confirming compliance and managing client relationships.
+                  Automation helps speed up matching, communication, screening, document collection, compliance organisation and CRM updates, while consultants remain responsible for reviewing applicants, checking suitability, confirming compliance and managing client relationships.
                 </p>
                 <p>
                   This gives clients the benefit of faster technology while keeping recruitment decisions in experienced hands.

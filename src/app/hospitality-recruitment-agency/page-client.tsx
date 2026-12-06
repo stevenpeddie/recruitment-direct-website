@@ -46,11 +46,11 @@ export default function HospitalityAgencyPage() {
     },
     {
       question: "How does Hire Now work?",
-      answer: "Submit your staffing request online 24/7. automation screens our database to identify suitable candidates, and our recruitment team reviews and verifies the shortlist before introducing them."
+      answer: "Submit your staffing request online 24/7. We search our database to identify suitable candidates, and our recruitment team reviews and verifies the shortlist before introducing them."
     },
     {
       question: "Why choose Recruitment Direct UK Ltd?",
-      answer: "Since 2006, Recruitment Direct UK Ltd has provided flexible and reliable staffing. We combine automation technology with comprehensive human verification to supply skilled hospitality personnel quickly."
+      answer: "Since 2006, Recruitment Direct UK Ltd has provided flexible and reliable staffing. We combine a well-maintained candidate database with thorough consultant checks to supply skilled hospitality personnel quickly."
     }
   ];
 
@@ -84,7 +84,7 @@ export default function HospitalityAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-3">
-                Whether you need a single chef cover for a weekend shift or an entire bar and waiting team for a corporate event, we combine automation database searching with consultant verification to match candidates quickly.
+                Whether you need a single chef cover for a weekend shift or an entire bar and waiting team for a corporate event, we combine our candidate database with consultant checks to match candidates quickly.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-4">
@@ -128,7 +128,7 @@ export default function HospitalityAgencyPage() {
               </p>
 
               <p className="text-black text-[17.5px] leading-[1.8] mb-4">
-                Our automation recruitment software operates 24/7, tracking candidate availability and matching their certificates with shift demands. This allows our consultants to cover unexpected chef shortages or build event teams rapidly.
+                We keep track of candidate availability and certificates, so we can match the right people to each shift. This allows our consultants to cover unexpected chef shortages or build event teams rapidly.
               </p>
             </section>
 
@@ -361,7 +361,7 @@ export default function HospitalityAgencyPage() {
               <Utensils className="text-[#F7D774] w-10 h-10 mb-4" />
               <h3 className="text-white text-xl font-bold mb-2">Need Catering Staff?</h3>
               <p className="text-slate-200 text-sm leading-relaxed mb-6">
-                Submit staffing requests 24/7. automation screens our database to match qualified chefs, servers, and kitchen porters in minutes.
+                Submit staffing requests 24/7 and a consultant will come back to you with qualified chefs, servers, and kitchen porters.
               </p>
               <div className="flex justify-center">
                 <Link href="/hire-now" className={`${goldButtonDefaultClass} w-auto text-center`}>

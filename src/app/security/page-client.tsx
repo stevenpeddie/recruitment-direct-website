@@ -422,7 +422,7 @@ export default function SecurityPage() {
           </div>
         </section>
 
-        {/* Consultant-Led, Technology-Assisted */}
+        {/* Consultant-Led Recruitment */}
         <section className="py-20 bg-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -436,12 +436,12 @@ export default function SecurityPage() {
                   <UserCheck className="w-6 h-6 text-[#8a6417]" />
                 </div>
                 <h2 className="text-3xl font-bold font-heading mb-4 text-[#121212]">
-                  Consultant-Led, Technology-Assisted
+                  Consultant-Led Recruitment
                 </h2>
                 <p className="text-base text-muted-dark leading-relaxed">
                   Automated tools are used to improve speed, organisation and consistency across recruitment workflows.
                   It supports applicant matching, communication, screening, document collection, compliance organisation and CRM updates.
-                  However, Automation does not replace consultant judgement.
+                  However, automation does not replace consultant judgement.
                 </p>
               </motion.div>
 
