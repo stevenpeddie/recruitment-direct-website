@@ -248,6 +248,11 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           {/* HERO */}
           <section className="rd-hero">
             <div className="rd-overlay"></div>
+            <svg className="rd-hero-art" viewBox="0 0 1440 650" preserveAspectRatio="none" aria-hidden="true">
+              <path className="rd-art-line rd-art-blue" pathLength={100} d="M-40 520 C 240 420, 420 600, 720 470 S 1180 300, 1480 380" />
+              <path className="rd-art-line rd-art-mint" pathLength={100} d="M-40 560 C 280 470, 460 640, 760 510 S 1200 350, 1480 430" />
+              <path className="rd-art-line rd-art-red" pathLength={100} d="M-40 600 C 320 520, 500 680, 800 550 S 1220 400, 1480 480" />
+            </svg>
             <div className="rd-container relative z-10 w-full">
               <div className="rd-hero-inner">
                 <div className="rd-hero-text-col flex flex-col text-center items-center lg:text-left lg:items-start">
@@ -278,19 +283,24 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                   </div>
                 </div>
 
+                <div className="rd-hero-visual mx-auto w-full max-w-md">
                 <figure className="rd-hero-photo mx-auto w-full max-w-md">
-                  <Image
-                    src={stevenImg}
-                    alt="Steven Peddie, Director of Recruitment Direct UK"
-                    placeholder="blur"
-                    sizes="(max-width: 480px) 100vw, 448px"
-                    preload
-                    className="h-auto w-full rounded-xl object-cover"
-                  />
-                  <figcaption className="mt-3 text-center text-sm text-neutral-700">
-                    <strong className="text-neutral-900">Steven Peddie</strong> · Director
-                  </figcaption>
-                </figure>
+                    <Image
+                      src={stevenImg}
+                      alt="Steven Peddie, Director of Recruitment Direct UK"
+                      placeholder="blur"
+                      sizes="(max-width: 480px) 100vw, 448px"
+                      preload
+                      className="h-auto w-full rounded-xl object-cover"
+                    />
+                    <figcaption className="mt-3 text-center text-sm text-neutral-700">
+                      <strong className="text-neutral-900">Steven Peddie</strong> · Director
+                    </figcaption>
+                  </figure>
+                  <div className="rd-hero-chip rd-chip-1" aria-hidden="true"><strong>Since 2006</strong><span>Supplying UK Employers</span></div>
+                  <div className="rd-hero-chip rd-chip-2" aria-hidden="true"><strong>REC Member</strong><span>ISO 9001 Certified</span></div>
+                  <div className="rd-hero-chip rd-chip-3" aria-hidden="true"><strong>24/7</strong><span>Online Staff Ordering</span></div>
+                </div>
               </div>
             </div>
           </section>
@@ -299,9 +309,11 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           <StatsBand />
 
           {/* NATIONWIDE COVERAGE MAP (mounted only when scrolled near, so Mapbox JS stays off the initial load) */}
-          <LazyMount>
+          <div className="rd-map-slot">
+            <LazyMount minHeight={0}>
             <UKCoverageMap />
           </LazyMount>
+          </div>
 
           {/* SECTORS */}
           <section className="rd-sectors standard-section" id="sectors">
