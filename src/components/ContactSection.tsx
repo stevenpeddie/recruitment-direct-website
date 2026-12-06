@@ -154,11 +154,23 @@ export default function ContactSection({ onFindStaffClick }: ContactSectionProps
             box-sizing: border-box !important;
         }
 
-        .rd-contact-card-btn:hover {
-            background: var(--rd-black) !important;
-            border-color: var(--rd-black) !important;
-            color: #ffffff !important;
+        .rd-contact-card-btn:not(.rd-btn-gold) {
+            border: 2px solid #0A7CFF !important;
+            box-shadow: 0 0 0 4px rgba(62, 180, 137, 0.18) !important;
+        }
+
+        .rd-contact-card-btn:not(.rd-btn-gold):hover {
+            background: #E8F7F0 !important;
+            border-color: #3EB489 !important;
+            color: #0B63CE !important;
             transform: translateY(-2px) !important;
+            box-shadow: 0 0 0 4px rgba(10, 124, 255, 0.18), 0 14px 28px -14px rgba(10, 124, 255, 0.6) !important;
+        }
+
+        .rd-contact-card-btn:not(.rd-btn-gold):active {
+            transform: translateY(1px) scale(0.98) !important;
+            border-color: #E63946 !important;
+            box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.18) !important;
         }
 
         .rd-contact-card-btn.rd-btn-gold {
