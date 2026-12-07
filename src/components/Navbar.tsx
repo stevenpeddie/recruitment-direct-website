@@ -43,13 +43,6 @@ const aiProducts = [
   //   link: "/verify-supplier-form",
   //   isImage: false,
   // },
-  // {
-  //   title: "automation Verify CIS",
-  //   description: "Start CIS verification form",
-  //   icon: ShieldCheck,
-  //   link: "/verify-cis",
-  //   isImage: false,
-  // },
 ];
 
 const clientSubmenu = [

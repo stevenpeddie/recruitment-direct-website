@@ -29,7 +29,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/applicant-screening",
     "/screening-call-statement",
     "/screening-transparency-statement",
-    "/verify-cis",
     "/volume-hiring",
     "/anti-bribery-corruption-policy",
     "/anti-harassment-sexual-harassment-policy",

@@ -15,7 +15,6 @@ const PAGES: Record<string, { name: string; parent?: typeof POLICIES }> = {
   "/applicant-screening": { name: "Screening Technology" },
   "/screening-call-statement": { name: "Automated Screening Call Statement", parent: POLICIES },
   "/screening-transparency-statement": { name: "Screening Transparency Statement", parent: POLICIES },
-  "/verify-cis": { name: "automation Verify CIS" },
   "/volume-hiring": { name: "Volume Hiring" },
   "/bias-fairness-statement": { name: "Bias & Fairness Statement", parent: POLICIES },
   "/candidate-privacy-notice": { name: "Candidate Privacy Notice", parent: POLICIES },
