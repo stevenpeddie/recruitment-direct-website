@@ -6077,26 +6077,16 @@ html body :is(a, button).rd-tone.rd-tone.rd-on-dark:is(:hover, :active, :focus-v
    LOGO DRIVE-IN (first page of a visit) and HERO MOTION
    ===================================================================== */
 html:not(.rd-logo-seen) .logo-premium img {
-  animation: rd-drive-in 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both !important;
+  animation: rd-drive-in 1.3s cubic-bezier(0.25, 0.8, 0.3, 1) 0.1s both !important; transform-origin: 50% 50%;
 }
 @keyframes rd-drive-in {
-  0%   { transform: translate3d(-110vw, 0, 0) skewX(-18deg); filter: blur(8px); opacity: 0; }
-  55%  { transform: translate3d(14px, 0, 0) skewX(8deg); filter: blur(0); opacity: 1; }
-  75%  { transform: translate3d(-5px, 0, 0) skewX(-3deg); }
+  0%   { transform: translate3d(-100vw, 0, 0) rotate(-1080deg); filter: blur(4px); opacity: 0; }
+  10%  { opacity: 1; }
+  70%  { transform: translate3d(10px, 0, 0) rotate(12deg); filter: blur(0); }
+  85%  { transform: translate3d(-4px, 0, 0) rotate(-4deg); }
   100% { transform: none; filter: none; opacity: 1; }
 }
 .logo-premium { overflow: visible !important; }
-
-/* Hero line work: three brand lines draw across, then drift slowly */
-.rd-hero-art { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
-.rd-art-line { fill: none; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 100; vector-effect: non-scaling-stroke;
-  animation: rd-art-draw 1.6s cubic-bezier(0.65, 0, 0.35, 1) forwards, rd-art-drift 9s ease-in-out 1.8s infinite alternate; }
-.rd-art-blue { stroke: #0A7CFF; opacity: 0.55; animation-delay: 0.2s, 1.8s; }
-.rd-art-mint { stroke: #5EEBB4; opacity: 0.8; animation-delay: 0.35s, 2.2s; }
-.rd-art-red  { stroke: #E5484D; opacity: 0.45; animation-delay: 0.5s, 2.6s; }
-@keyframes rd-art-draw { to { stroke-dashoffset: 0; } }
-@keyframes rd-art-drift { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-40px, -18px, 0); } }
-.rd-hero .rd-container { position: relative; z-index: 1; }
 
 /* Photo with floating information cards */
 .rd-hero-visual { position: relative; }
@@ -6139,3 +6129,47 @@ html:not(.rd-logo-seen) .logo-premium img {
 .rd-map-slot { min-height: calc(127vw + 156px); }
 @media (min-width: 768px) { .rd-map-slot { min-height: min(calc(113vw - 56px), 1181px); } }
 @media (min-width: 1280px) { .rd-map-slot { min-height: 1181px; } }
+
+
+/* =====================================================================
+   HERO v3 (7 Dec 2026): no line work. Fast, clean motion in the style of
+   Steven's Sales Lane video: cards swipe in with a short motion blur and
+   the applicant checklist ticks off one item at a time.
+   ===================================================================== */
+.rd-hero-chip { animation: none; }
+.rd-chip-1 { left: -64px; top: 14%; right: auto; bottom: auto; animation: rd-swipe-l 0.55s cubic-bezier(0.2, 0.9, 0.1, 1) 0.75s both, rd-float 6s ease-in-out 1.5s infinite !important; }
+.rd-chip-3 { left: -44px; bottom: 12%; top: auto; right: auto; animation: rd-swipe-l 0.55s cubic-bezier(0.2, 0.9, 0.1, 1) 1.05s both, rd-float 6.5s ease-in-out 1.8s infinite !important; }
+.rd-chip-check { right: -70px; top: 38%; left: auto; bottom: auto; gap: 7px; padding: 14px 18px 14px 16px; min-width: 210px;
+  animation: rd-swipe-r 0.55s cubic-bezier(0.2, 0.9, 0.1, 1) 0.9s both, rd-float 7s ease-in-out 2.2s infinite reverse !important; }
+@keyframes rd-swipe-l { 0% { opacity: 0; transform: translate3d(-90px, 0, 0); filter: blur(10px); } 100% { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes rd-swipe-r { 0% { opacity: 0; transform: translate3d(90px, 0, 0); filter: blur(10px); } 100% { opacity: 1; transform: none; filter: blur(0); } }
+.rd-check-title { font-size: 13px !important; font-weight: 800; color: #0A0A0A !important; margin-bottom: 2px; }
+.rd-check-row { display: flex; align-items: center; gap: 9px; font-size: 13px !important; font-weight: 600; color: #2a2a2a !important; opacity: 0.35; animation: rd-row-on 0.3s ease forwards; }
+.rd-check-row i { position: relative; width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid #d4d4d4; flex: none; transition: none; animation: rd-tick-bg 0.3s ease forwards; }
+.rd-check-row i::after { content: ""; position: absolute; left: 5px; top: 2px; width: 5px; height: 9px; border: solid #0A0A0A; border-width: 0 2px 2px 0; transform: rotate(45deg) scale(0); transform-origin: center; animation: rd-tick 0.3s cubic-bezier(0.2, 0.9, 0.1, 1.4) forwards; }
+.rd-check-row:nth-of-type(2), .rd-check-row:nth-of-type(2) i, .rd-check-row:nth-of-type(2) i::after { animation-delay: 1.45s; }
+.rd-check-row:nth-of-type(3), .rd-check-row:nth-of-type(3) i, .rd-check-row:nth-of-type(3) i::after { animation-delay: 1.75s; }
+.rd-check-row:nth-of-type(4), .rd-check-row:nth-of-type(4) i, .rd-check-row:nth-of-type(4) i::after { animation-delay: 2.05s; }
+@keyframes rd-row-on { to { opacity: 1; } }
+@keyframes rd-tick-bg { to { background: #5EEBB4; border-color: #5EEBB4; } }
+@keyframes rd-tick { to { transform: rotate(45deg) scale(1); } }
+/* Light sweep across the photo once it is revealed */
+.rd-hero-photo::after { content: "" !important; position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.35) 50%, transparent 65%);
+  transform: translateX(-120%); animation: rd-sheen 0.9s ease-in-out 0.95s forwards; }
+@keyframes rd-sheen { to { transform: translateX(120%); } }
+@media (max-width: 1023px) {
+  .rd-chip-check { right: -8px; top: auto; bottom: 22%; min-width: 0; }
+}
+@media (max-width: 640px) {
+  .rd-chip-check { right: -6px; bottom: 40px; padding: 9px 12px; gap: 4px; }
+  .rd-check-title, .rd-check-row { font-size: 11px !important; }
+  .rd-check-row i { width: 14px; height: 14px; }
+  .rd-check-row i::after { left: 4px; top: 1px; width: 4px; height: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-check-row { opacity: 1; animation: none; }
+  .rd-check-row i { background: #5EEBB4; border-color: #5EEBB4; animation: none; }
+  .rd-check-row i::after { transform: rotate(45deg) scale(1); animation: none; }
+  .rd-hero-photo::after { display: none; }
+}

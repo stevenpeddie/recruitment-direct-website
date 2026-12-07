@@ -248,11 +248,6 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
           {/* HERO */}
           <section className="rd-hero">
             <div className="rd-overlay"></div>
-            <svg className="rd-hero-art" viewBox="0 0 1440 650" preserveAspectRatio="none" aria-hidden="true">
-              <path className="rd-art-line rd-art-blue" pathLength={100} d="M-40 520 C 240 420, 420 600, 720 470 S 1180 300, 1480 380" />
-              <path className="rd-art-line rd-art-mint" pathLength={100} d="M-40 560 C 280 470, 460 640, 760 510 S 1200 350, 1480 430" />
-              <path className="rd-art-line rd-art-red" pathLength={100} d="M-40 600 C 320 520, 500 680, 800 550 S 1220 400, 1480 480" />
-            </svg>
             <div className="rd-container relative z-10 w-full">
               <div className="rd-hero-inner">
                 <div className="rd-hero-text-col flex flex-col text-center items-center lg:text-left lg:items-start">
@@ -298,7 +293,12 @@ const Index = ({ seoSection }: { seoSection?: React.ReactNode }) => {
                     </figcaption>
                   </figure>
                   <div className="rd-hero-chip rd-chip-1" aria-hidden="true"><strong>Since 2006</strong><span>Supplying UK Employers</span></div>
-                  <div className="rd-hero-chip rd-chip-2" aria-hidden="true"><strong>REC Member</strong><span>ISO 9001 Certified</span></div>
+                  <div className="rd-hero-chip rd-chip-check" aria-hidden="true">
+                    <span className="rd-check-title">Every Applicant Checked</span>
+                    <span className="rd-check-row"><i /> Experience</span>
+                    <span className="rd-check-row"><i /> Qualifications</span>
+                    <span className="rd-check-row"><i /> Compliance</span>
+                  </div>
                   <div className="rd-hero-chip rd-chip-3" aria-hidden="true"><strong>24/7</strong><span>Online Staff Ordering</span></div>
                 </div>
               </div>
