@@ -47,7 +47,6 @@ const PAGES: Record<string, { name: string; parent?: typeof POLICIES }> = {
   "/services": { name: "Services" },
   "/temporary-staff": { name: "Temporary Staff" },
   "/terms-of-use": { name: "Terms of Use", parent: POLICIES },
-  "/verify-supplier": { name: "Verify Supplier" },
   "/why-choose-us": { name: "Why Choose Us" },
 };
 

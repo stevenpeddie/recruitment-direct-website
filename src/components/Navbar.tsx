@@ -36,13 +36,6 @@ const aiProducts = [
     link: "/",
     isImage: false,
   },
-  // {
-  //   title: "automation Verify Supplier",
-  //   description: "Start supplier verification form",
-  //   icon: ShieldCheck,
-  //   link: "/verify-supplier-form",
-  //   isImage: false,
-  // },
 ];
 
 const clientSubmenu = [

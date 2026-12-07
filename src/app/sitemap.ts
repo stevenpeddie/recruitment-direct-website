@@ -100,7 +100,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/terms-of-use",
     "/tupe-policy",
     "/umbrella-company-policy",
-    "/verify-supplier",
     "/whistleblowing-policy",
     "/why-choose-us",
     "/working-time-regulations-policy"
