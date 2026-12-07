@@ -60,8 +60,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Logo drive-in plays on the first page of a visit only */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "try{if(sessionStorage.getItem('rd-logo')){document.documentElement.classList.add('rd-logo-seen')}else{sessionStorage.setItem('rd-logo','1')}}catch(e){}",
+          }}
+        />
       </head>
       <body
         className={`${inter.variable} ${poppins.variable} ${openSans.variable} antialiased`}
