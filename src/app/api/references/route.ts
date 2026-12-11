@@ -1,20 +1,66 @@
 import { NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { promises as fs } from 'fs';
+import path from 'path';
 
 // ---------------------------------------------------------------------------
 // REFERENCE FORMS endpoint (/references and /reference-check).
 //
-// Emails each submission to REFERENCES_TO (default sales@rd1.co.uk). The AI
-// CONTACT AGENT reads that mailbox, saves the details to the candidate in
-// JobAdder and emails the referees. Uses the same SMTP_* settings as
-// /api/find-staff.
+// Saves each submission STRAIGHT INTO JOBADDER as a note on the candidate
+// (candidate id comes from the form link). Nothing is emailed.
+//
+// Server .env needs a JobAdder API app (developers.jobadder.com):
+//   JOBADDER_CLIENT_ID, JOBADDER_CLIENT_SECRET, JOBADDER_REFRESH_TOKEN
+// JobAdder rotates the refresh token on every use, so the newest one is kept
+// in JOBADDER_TOKEN_FILE (default ./.jobadder-token.json, gitignored).
 // ---------------------------------------------------------------------------
 
-const TO = process.env.REFERENCES_TO || process.env.ENQUIRY_TO || 'sales@rd1.co.uk';
+const TOKEN_URL = 'https://id.jobadder.com/connect/token';
+const TOKEN_FILE = process.env.JOBADDER_TOKEN_FILE || path.join(process.cwd(), '.jobadder-token.json');
+
+type Tok = { access_token: string; refresh_token: string; api: string; expires_at: number };
+let cached: Tok | null = null;
+
+async function loadTok(): Promise<Partial<Tok>> {
+  if (cached) return cached;
+  try { return JSON.parse(await fs.readFile(TOKEN_FILE, 'utf8')); } catch { return {}; }
+}
+
+async function token(): Promise<Tok> {
+  const saved = await loadTok();
+  if (saved.access_token && saved.api && saved.expires_at && saved.expires_at > Date.now() + 60_000) return saved as Tok;
+  const refresh = saved.refresh_token || process.env.JOBADDER_REFRESH_TOKEN;
+  if (!refresh || !process.env.JOBADDER_CLIENT_ID || !process.env.JOBADDER_CLIENT_SECRET) throw new Error('JobAdder not configured');
+  const res = await fetch(TOKEN_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({
+      grant_type: 'refresh_token', refresh_token: refresh,
+      client_id: process.env.JOBADDER_CLIENT_ID, client_secret: process.env.JOBADDER_CLIENT_SECRET,
+    }),
+  });
+  if (!res.ok) throw new Error(`JobAdder token ${res.status}`);
+  const j = await res.json();
+  const tok: Tok = {
+    access_token: j.access_token, refresh_token: j.refresh_token || refresh,
+    api: String(j.api || 'https://api.jobadder.com/v2').replace(/\/$/, ''),
+    expires_at: Date.now() + (Number(j.expires_in) || 3600) * 1000,
+  };
+  cached = tok;
+  await fs.writeFile(TOKEN_FILE, JSON.stringify(tok), { mode: 0o600 });
+  return tok;
+}
+
+async function addCandidateNote(candidateId: string, text: string) {
+  const tok = await token();
+  const res = await fetch(`${tok.api}/candidates/${candidateId}/notes`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${tok.access_token}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ type: 'Reference', text }),
+  });
+  if (!res.ok) throw new Error(`JobAdder note ${res.status}: ${(await res.text()).slice(0, 300)}`);
+}
 
 const clean = (v: unknown, max = 200) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
-const esc = (v: string) =>
-  v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export async function POST(request: Request) {
   let body: Record<string, unknown>;
@@ -83,23 +129,16 @@ export async function POST(request: Request) {
   const wa = (body.whatsapp || {}) as Record<string, unknown>;
   lines.push(['WHATSAPP OK', wa.ok === true ? `YES - ${clean(wa.mobile, 40)}` : 'NO']);
   lines.push(['RECEIVED', new Date().toLocaleString('en-GB', { timeZone: 'Europe/London' })]);
-  const text = [subject, '', ...lines.map(([k, v]) => `${k}: ${v}`)].join('\n');
-  const html = `<h2 style="font-family:system-ui,sans-serif;margin:0 0 14px">${esc(subject)}</h2>
-<table style="font-family:system-ui,sans-serif;font-size:15px;border-collapse:collapse">${lines
-    .map(([k, v]) => `<tr><td style="padding:4px 16px 4px 0;color:#666;white-space:nowrap">${esc(k)}</td><td style="padding:4px 0"><strong>${esc(v)}</strong></td></tr>`)
-    .join('')}</table>`;
+  const text = [subject, '', ...lines.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`)].join('\n');
 
+  if (!candidateId) {
+    return NextResponse.json({ ok: false, error: 'This link is incomplete. Please call 01324 613198.' }, { status: 400 });
+  }
   try {
-    const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST,
-      port: Number(process.env.SMTP_PORT || 587),
-      secure: Number(process.env.SMTP_PORT) === 465,
-      auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS },
-    });
-    await transporter.sendMail({ from: process.env.ENQUIRY_FROM || process.env.SMTP_USER, to: TO, subject, text, html });
+    await addCandidateNote(candidateId, text);
     return NextResponse.json({ ok: true });
   } catch (err) {
-    console.error('Reference form send failed:', err);
-    return NextResponse.json({ ok: false, error: 'Could not send. Please call 01324 613198.' }, { status: 500 });
+    console.error('Reference save to JobAdder failed:', err, '\n', text);
+    return NextResponse.json({ ok: false, error: 'Could not save. Please try again or call 01324 613198.' }, { status: 502 });
   }
 }
