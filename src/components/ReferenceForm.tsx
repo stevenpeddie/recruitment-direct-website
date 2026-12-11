@@ -262,7 +262,6 @@ export default function ReferenceForm({ kind, d }: { kind: "candidate" | "refere
               <input type="text" value={hp} onChange={(e) => setHp(e.target.value)} tabIndex={-1} aria-hidden="true" autoComplete="off" style={{ position: "absolute", left: "-9999px" }} />
               {err && <div className="rf-err" role="alert">{err}</div>}
               <div className="rf-actions">
-                <a className="rf-btn" href="tel:01324613198">NEED HELP?</a>
                 <button className="rf-btn p" disabled={busy}>{busy ? "SENDING…" : kind === "candidate" ? "SUBMIT REFERENCES" : "SEND REFERENCE"}</button>
               </div>
             </form>
