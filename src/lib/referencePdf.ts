@@ -40,7 +40,7 @@ export async function buildReferencePdf(opts: {
   const reg = await pdf.embedFont(StandardFonts.Helvetica);
   const bold = await pdf.embedFont(StandardFonts.HelveticaBold);
   let logo = null;
-  try { logo = await pdf.embedPng(await fs.readFile(path.join(process.cwd(), 'public', 'logo.png'))); } catch { /* no logo */ }
+  try { logo = await pdf.embedPng(await fs.readFile(path.join(process.cwd(), 'public', 'logo-pdf.png'))); } catch { /* no logo */ }
 
   let page: PDFPage = pdf.addPage([W, H]);
   let y = 0;
