@@ -1,11 +1,13 @@
 import { NextResponse } from 'next/server';
 import { promises as fs } from 'fs';
+import { buildReferencePdf, type PdfSection } from '@/lib/referencePdf';
 import path from 'path';
 
 // ---------------------------------------------------------------------------
 // REFERENCE FORMS endpoint (/references and /reference-check).
 //
-// Saves each submission STRAIGHT INTO JOBADDER as a note on the candidate
+// Saves each submission STRAIGHT INTO JOBADDER as a branded PDF in the
+// candidate's DOCUMENTS (attachment type Reference)
 // (candidate id comes from the form link). Nothing is emailed.
 //
 // Server .env needs a JobAdder API app (developers.jobadder.com):
@@ -50,15 +52,19 @@ async function token(): Promise<Tok> {
   return tok;
 }
 
-async function addCandidateNote(candidateId: string, text: string) {
+async function uploadReferenceDoc(candidateId: string, fileName: string, pdf: Uint8Array) {
   const tok = await token();
-  const res = await fetch(`${tok.api}/candidates/${candidateId}/notes`, {
+  const form = new FormData();
+  form.append('fileData', new Blob([pdf as BlobPart], { type: 'application/pdf' }), fileName);
+  const res = await fetch(`${tok.api}/candidates/${candidateId}/attachments/Reference`, {
     method: 'POST',
-    headers: { Authorization: `Bearer ${tok.access_token}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ type: 'Reference', text }),
+    headers: { Authorization: `Bearer ${tok.access_token}` },
+    body: form,
   });
-  if (!res.ok) throw new Error(`JobAdder note ${res.status}: ${(await res.text()).slice(0, 300)}`);
+  if (!res.ok) throw new Error(`JobAdder upload ${res.status}: ${(await res.text()).slice(0, 300)}`);
 }
+
+const safeName = (v: string) => v.replace(/[^A-Za-z0-9 .\-]/g, '').replace(/\s+/g, ' ').trim().slice(0, 80) || 'Candidate';
 
 const clean = (v: unknown, max = 200) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
@@ -76,10 +82,17 @@ export async function POST(request: Request) {
   const candidateName = clean(body.candidateName, 120);
   const jobTitle = clean(body.jobTitle, 100);
   const placementType = clean(body.placementType, 30);
-  const idTag = candidateId ? ` (JA ${candidateId})` : '';
+  if (!candidateId) {
+    return NextResponse.json({ ok: false, error: 'This link is incomplete. Please call 01324 613198.' }, { status: 400 });
+  }
+  const wa = (body.whatsapp || {}) as Record<string, unknown>;
+  const waLine = wa.ok === true ? `YES - ${clean(wa.mobile, 40)}` : 'NO';
+  const received = new Date().toLocaleString('en-GB', { timeZone: 'Europe/London' });
+  const boxes: [string, string][] = [['CANDIDATE', candidateName || '-'], ['JOB TITLE', jobTitle || '-'], ['PLACEMENT TYPE', placementType || '-']];
+  const stamp = new Date().toISOString().slice(0, 10);
 
-  let subject: string;
-  let lines: [string, string][] = [];
+  let title: string, fileName: string, intro: string;
+  let sections: PdfSection[];
 
   if (kind === 'candidate') {
     const refs = Array.isArray(body.referees) ? body.referees.slice(0, 2) : [];
@@ -93,14 +106,17 @@ export async function POST(request: Request) {
     if (rows.length < 2 || rows.some((r) => !r.name || !r.company || (!r.email && !r.phone))) {
       return NextResponse.json({ ok: false, error: 'Please complete both referees.' }, { status: 422 });
     }
-    subject = `REFERENCES RETURNED - ${candidateName || 'Candidate'}${idTag}`;
-    lines.push(['CANDIDATE', candidateName], ['JOB TITLE', jobTitle], ['PLACEMENT TYPE', placementType]);
-    rows.forEach((r, i) => {
-      const n = i + 1;
-      lines.push([`REFEREE ${n} NAME`, r.name], [`REFEREE ${n} COMPANY`, r.company], [`REFEREE ${n} EMAIL`, r.email || 'NONE - NEED A CALL'],
-        [`REFEREE ${n} MOBILE/OFFICE`, r.phone], [`REFEREE ${n} LOCATION`, r.location], [`REFEREE ${n} WEBSITE`, r.website]);
-    });
-    lines.push(['AUTHORISED', 'YES - candidate authorised contact with referees']);
+    title = 'REFEREE DETAILS';
+    fileName = `Referee Details - ${safeName(candidateName)} - ${stamp}.pdf`;
+    intro = `Referee details submitted online by ${candidateName || 'the candidate'} on ${received}.`;
+    sections = rows.map((r, i) => ({
+      title: `REFEREE ${i + 1}`,
+      rows: [['NAME', r.name], ['COMPANY', r.company], ['EMAIL', r.email || 'NONE - NEED A CALL'],
+        ['MOBILE / OFFICE', r.phone || '-'], ['LOCATION', r.location || '-'], ['WEBSITE', r.website || '-']] as [string, string][],
+    }));
+    sections.push({ title: 'AUTHORISATION', rows: [
+      ['AUTHORISED', 'YES - the candidate authorised Recruitment Direct UK Limited to contact these referees.'],
+      ['WHATSAPP OK', waLine], ['RECEIVED', received]] });
   } else {
     const o = (body.reference || {}) as Record<string, unknown>;
     const r = {
@@ -114,31 +130,28 @@ export async function POST(request: Request) {
     if (!r.refereeName || !r.from || !r.timekeeping || !r.reliability || !r.quality || !r.conduct || !r.reemploy) {
       return NextResponse.json({ ok: false, error: 'Please complete the required fields.' }, { status: 422 });
     }
-    subject = `REFERENCE RECEIVED - ${candidateName || 'Candidate'}${idTag} - from ${r.refereeName}`;
-    lines = [
-      ['CANDIDATE', candidateName], ['JOB TITLE (PLACEMENT)', jobTitle], ['REFEREE', r.refereeName],
-      ['COMPANY', r.refereeCompany], ['REFEREE EMAIL', r.refereeEmail], ['REFEREE JOB TITLE', r.refereeJobTitle],
-      ['REFEREE PHONE', r.refereePhone], ['CANDIDATE JOB TITLE', r.candidateJobTitle], ['EMPLOYED FROM', r.from],
-      ['EMPLOYED TO', r.to || 'STILL EMPLOYED / NOT GIVEN'], ['REASON FOR LEAVING', r.leaving],
-      ['ATTENDANCE AND TIMEKEEPING', r.timekeeping], ['RELIABILITY', r.reliability], ['QUALITY OF WORK', r.quality],
-      ['CONDUCT OR DISCIPLINARY ISSUES', r.conduct], ['WOULD RE-EMPLOY', r.reemploy],
-      ['COMMENTS', r.comments], ['CONFIRMED ACCURATE', 'YES'],
+    const ym = (v: string) => { const m = /^(\d{4})-(\d{2})$/.exec(v); return m ? new Date(+m[1], +m[2] - 1, 1).toLocaleString('en-GB', { month: 'short', year: 'numeric' }) : v; };
+    title = 'REFERENCE';
+    fileName = `Reference - ${safeName(candidateName)} - ${safeName(r.refereeName)} - ${stamp}.pdf`;
+    intro = `Reference given online by ${r.refereeName}${r.refereeCompany ? ', ' + r.refereeCompany : ''}, on ${received}.`;
+    sections = [
+      { title: 'REFEREE', rows: [['NAME', r.refereeName], ['COMPANY', r.refereeCompany || '-'], ['JOB TITLE', r.refereeJobTitle || '-'],
+        ['EMAIL', r.refereeEmail || '-'], ['MOBILE / OFFICE', r.refereePhone || '-']] },
+      { title: 'EMPLOYMENT', rows: [['JOB TITLE', r.candidateJobTitle || '-'], ['DATES', `${ym(r.from)} to ${r.to ? ym(r.to) : 'still employed / not given'}`],
+        ['REASON FOR LEAVING', r.leaving || '-']] },
+      { title: 'REFERENCE', rows: [['ATTENDANCE AND TIMEKEEPING', r.timekeeping], ['RELIABILITY', r.reliability], ['QUALITY OF WORK', r.quality],
+        ['CONDUCT OR DISCIPLINARY ISSUES', r.conduct], ['WOULD RE-EMPLOY', r.reemploy], ['COMMENTS', r.comments || '-']] },
+      { title: 'CONFIRMATION', rows: [['CONFIRMED ACCURATE', 'YES - the referee confirmed this reference is accurate to the best of their knowledge.'],
+        ['WHATSAPP OK', waLine], ['RECEIVED', received]] },
     ];
   }
 
-  const wa = (body.whatsapp || {}) as Record<string, unknown>;
-  lines.push(['WHATSAPP OK', wa.ok === true ? `YES - ${clean(wa.mobile, 40)}` : 'NO']);
-  lines.push(['RECEIVED', new Date().toLocaleString('en-GB', { timeZone: 'Europe/London' })]);
-  const text = [subject, '', ...lines.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`)].join('\n');
-
-  if (!candidateId) {
-    return NextResponse.json({ ok: false, error: 'This link is incomplete. Please call 01324 613198.' }, { status: 400 });
-  }
   try {
-    await addCandidateNote(candidateId, text);
+    const pdf = await buildReferencePdf({ title, boxes, intro, sections });
+    await uploadReferenceDoc(candidateId, fileName, pdf);
     return NextResponse.json({ ok: true });
   } catch (err) {
-    console.error('Reference save to JobAdder failed:', err, '\n', text);
+    console.error('Reference save to JobAdder failed:', err, JSON.stringify({ candidateId, title, sections }));
     return NextResponse.json({ ok: false, error: 'Could not save. Please try again or call 01324 613198.' }, { status: 502 });
   }
 }
