@@ -80,6 +80,8 @@ export async function POST(request: Request) {
     ];
   }
 
+  const wa = (body.whatsapp || {}) as Record<string, unknown>;
+  lines.push(['WHATSAPP OK', wa.ok === true ? `YES - ${clean(wa.mobile, 40)}` : 'NO']);
   lines.push(['RECEIVED', new Date().toLocaleString('en-GB', { timeZone: 'Europe/London' })]);
   const text = [subject, '', ...lines.map(([k, v]) => `${k}: ${v}`)].join('\n');
   const html = `<h2 style="font-family:system-ui,sans-serif;margin:0 0 14px">${esc(subject)}</h2>

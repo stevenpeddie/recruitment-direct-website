@@ -7,7 +7,7 @@ import { useMemo, useState } from "react";
  *
  * Links are sent by the AI CONTACT AGENT when a worker moves to PLACED.
  * Pre-filled details travel in the `d` query parameter as base64url JSON:
- *   candidate: { id, n, j, t, r: [{ name, company, email, phone, location, website }] }
+ *   candidate: { id, n, j, t, m (candidate mobile), r: [{ name, company, email, phone, location, website }] }
  *   referee:   { id, n, j, t, rn, rc, re, cj, cf, ct }
  *     id/n = JobAdder candidate id + name, j = job title, t = placement type,
  *     rn/rc/re = referee name/company/email, cj/cf/ct = candidate job title, from, to (YYYY-MM).
@@ -67,7 +67,8 @@ const css = `
 .rf-pills input:checked+span{background:#1f6feb;border-color:#1f6feb;color:#fff;font-weight:700}
 .rf-pills input:focus-visible+span{box-shadow:0 0 0 3px #1f6feb40}
 .rf-consent{display:flex;gap:12px;align-items:flex-start;background:#f8fafc;padding:14px;font-size:14px;line-height:1.5;border-bottom:1px solid #e6eaf0}
-.rf-consent input{width:20px;height:20px;margin-top:2px;flex:none}
+.rf-consent input[type=checkbox]{width:20px;height:20px;margin-top:2px;flex:none}
+.rf-wa{align-items:center;flex-wrap:wrap;font-size:13px}.rf .rf-wa input[type=tel]{width:200px;min-height:38px;padding:6px 10px}
 .rf-actions{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
 .rf-btn{display:block;text-align:center;text-decoration:none;border-radius:10px;padding:15px;font:700 17px Poppins,Inter,sans-serif;cursor:pointer;border:2px solid #0e1726;background:#fff;color:#0e1726}
 .rf .rf-btn.p{background:#1f6feb!important;border-color:#1f6feb;color:#fff;box-shadow:none}
@@ -121,6 +122,8 @@ export default function ReferenceForm({ kind, d }: { kind: "candidate" | "refere
   const up = (k: keyof typeof ref) => (v: string) => setRef((r) => ({ ...r, [k]: v }));
 
   const [consent, setConsent] = useState(false);
+  const [waOk, setWaOk] = useState(false);
+  const [waMobile, setWaMobile] = useState(s(data.m, 40));
   const [hp, setHp] = useState("");
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
@@ -140,14 +143,15 @@ export default function ReferenceForm({ kind, d }: { kind: "candidate" | "refere
       if (!ref.timekeeping || !ref.reliability || !ref.quality || !ref.conduct || !ref.reemploy) return setErr("Please answer each REFERENCE question (one tap each).");
     }
     if (!consent) return setErr("Please tick the box to confirm.");
+    if (waOk && !waMobile.trim()) return setErr("Please add your MOBILE for WHATSAPP, or untick the WHATSAPP box.");
     setBusy(true);
     try {
       const res = await fetch("/api/references", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(kind === "candidate"
-          ? { kind, candidateId, candidateName, jobTitle, placementType, referees: refs, hp }
-          : { kind, candidateId, candidateName, jobTitle, placementType, reference: ref, hp }),
+          ? { kind, candidateId, candidateName, jobTitle, placementType, referees: refs, whatsapp: { ok: waOk, mobile: waOk ? waMobile : "" }, hp }
+          : { kind, candidateId, candidateName, jobTitle, placementType, reference: ref, whatsapp: { ok: waOk, mobile: waOk ? waMobile : "" }, hp }),
       });
       const j = await res.json().catch(() => ({}));
       if (!res.ok || !j.ok) throw new Error(j.error || "Could not send. Please call 01324 613198.");
@@ -250,6 +254,11 @@ export default function ReferenceForm({ kind, d }: { kind: "candidate" | "refere
                   </label>
                 </>
               )}
+              <label className="rf-consent rf-wa">
+                <input type="checkbox" checked={waOk} onChange={(e) => setWaOk(e.target.checked)} />
+                <span>I am happy for Recruitment Direct to contact me by <b>WHATSAPP</b>.</span>
+                {waOk && <input type="tel" aria-label="WhatsApp mobile" placeholder="Mobile" value={waMobile} onChange={(e) => setWaMobile(e.target.value)} />}
+              </label>
               <input type="text" value={hp} onChange={(e) => setHp(e.target.value)} tabIndex={-1} aria-hidden="true" autoComplete="off" style={{ position: "absolute", left: "-9999px" }} />
               {err && <div className="rf-err" role="alert">{err}</div>}
               <div className="rf-actions">
