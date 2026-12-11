@@ -14,7 +14,7 @@ export default async function Page({ searchParams }: Props) {
   const p = await searchParams;
   const d = typeof p?.d === 'string' ? p.d : undefined;
   return (
-    <main style={{ minHeight: '100vh', background: '#050505', padding: '40px 14px' }}>
+    <main>
       <ReferenceForm kind="candidate" d={d} />
     </main>
   );

@@ -28,6 +28,8 @@ export async function POST(request: Request) {
   const kind = body.kind === 'referee' ? 'referee' : 'candidate';
   const candidateId = clean(body.candidateId, 20).replace(/[^0-9]/g, '');
   const candidateName = clean(body.candidateName, 120);
+  const jobTitle = clean(body.jobTitle, 100);
+  const placementType = clean(body.placementType, 30);
   const idTag = candidateId ? ` (JA ${candidateId})` : '';
 
   let subject: string;
@@ -42,13 +44,14 @@ export async function POST(request: Request) {
         phone: clean(o.phone, 40), location: clean(o.location, 100), website: clean(o.website, 200),
       };
     });
-    if (rows.length < 2 || rows.some((r) => !r.name || !r.company || !r.email || !r.phone)) {
+    if (rows.length < 2 || rows.some((r) => !r.name || !r.company || (!r.email && !r.phone))) {
       return NextResponse.json({ ok: false, error: 'Please complete both referees.' }, { status: 422 });
     }
     subject = `REFERENCES RETURNED - ${candidateName || 'Candidate'}${idTag}`;
+    lines.push(['CANDIDATE', candidateName], ['JOB TITLE', jobTitle], ['PLACEMENT TYPE', placementType]);
     rows.forEach((r, i) => {
       const n = i + 1;
-      lines.push([`REFEREE ${n} NAME`, r.name], [`REFEREE ${n} COMPANY`, r.company], [`REFEREE ${n} EMAIL`, r.email],
+      lines.push([`REFEREE ${n} NAME`, r.name], [`REFEREE ${n} COMPANY`, r.company], [`REFEREE ${n} EMAIL`, r.email || 'NONE - NEED A CALL'],
         [`REFEREE ${n} MOBILE/OFFICE`, r.phone], [`REFEREE ${n} LOCATION`, r.location], [`REFEREE ${n} WEBSITE`, r.website]);
     });
     lines.push(['AUTHORISED', 'YES - candidate authorised contact with referees']);
@@ -56,20 +59,23 @@ export async function POST(request: Request) {
     const o = (body.reference || {}) as Record<string, unknown>;
     const r = {
       refereeName: clean(o.refereeName, 100), refereeCompany: clean(o.refereeCompany, 150),
-      refereeJobTitle: clean(o.refereeJobTitle, 100), refereePhone: clean(o.refereePhone, 40),
-      candidateJobTitle: clean(o.candidateJobTitle, 100), from: clean(o.from, 20), to: clean(o.to, 20),
-      timekeeping: clean(o.timekeeping, 20), quality: clean(o.quality, 20), reemploy: clean(o.reemploy, 5),
-      comments: clean(o.comments, 2000),
+      refereeEmail: clean(o.refereeEmail, 150), refereeJobTitle: clean(o.refereeJobTitle, 100),
+      refereePhone: clean(o.refereePhone, 40), candidateJobTitle: clean(o.candidateJobTitle, 100),
+      from: clean(o.from, 20), to: clean(o.to, 20), leaving: clean(o.leaving, 30),
+      timekeeping: clean(o.timekeeping, 20), reliability: clean(o.reliability, 20), quality: clean(o.quality, 20),
+      conduct: clean(o.conduct, 20), reemploy: clean(o.reemploy, 20), comments: clean(o.comments, 2000),
     };
-    if (!r.refereeName || !r.from || !r.reemploy) {
+    if (!r.refereeName || !r.from || !r.timekeeping || !r.reliability || !r.quality || !r.conduct || !r.reemploy) {
       return NextResponse.json({ ok: false, error: 'Please complete the required fields.' }, { status: 422 });
     }
     subject = `REFERENCE RECEIVED - ${candidateName || 'Candidate'}${idTag} - from ${r.refereeName}`;
     lines = [
-      ['CANDIDATE', candidateName], ['REFEREE', r.refereeName], ['COMPANY', r.refereeCompany],
-      ['REFEREE JOB TITLE', r.refereeJobTitle], ['REFEREE PHONE', r.refereePhone],
-      ['CANDIDATE JOB TITLE', r.candidateJobTitle], ['EMPLOYED FROM', r.from], ['EMPLOYED TO', r.to],
-      ['TIMEKEEPING', r.timekeeping], ['QUALITY OF WORK', r.quality], ['WOULD RE-EMPLOY', r.reemploy],
+      ['CANDIDATE', candidateName], ['JOB TITLE (PLACEMENT)', jobTitle], ['REFEREE', r.refereeName],
+      ['COMPANY', r.refereeCompany], ['REFEREE EMAIL', r.refereeEmail], ['REFEREE JOB TITLE', r.refereeJobTitle],
+      ['REFEREE PHONE', r.refereePhone], ['CANDIDATE JOB TITLE', r.candidateJobTitle], ['EMPLOYED FROM', r.from],
+      ['EMPLOYED TO', r.to || 'STILL EMPLOYED / NOT GIVEN'], ['REASON FOR LEAVING', r.leaving],
+      ['ATTENDANCE AND TIMEKEEPING', r.timekeeping], ['RELIABILITY', r.reliability], ['QUALITY OF WORK', r.quality],
+      ['CONDUCT OR DISCIPLINARY ISSUES', r.conduct], ['WOULD RE-EMPLOY', r.reemploy],
       ['COMMENTS', r.comments], ['CONFIRMED ACCURATE', 'YES'],
     ];
   }
